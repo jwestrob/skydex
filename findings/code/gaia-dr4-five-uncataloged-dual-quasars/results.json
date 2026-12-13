@@ -1,0 +1,234 @@
+{
+  "finding_id": "gaia-dr4-five-uncataloged-dual-quasars",
+  "pairs": [
+    {
+      "jname": "J0311-6717",
+      "gravlens_name": "DR4Gaia031139.676-671721.51",
+      "ra_deg": 47.915983,
+      "dec_deg": -67.289405,
+      "sep_arcsec": 1.975983,
+      "compA_dr4_id": "4671392214235417728",
+      "compB_dr4_id": "4671392218530121472",
+      "G_A": 17.714111,
+      "G_B": 18.739918,
+      "bprp_A": 0.334438,
+      "bprp_B": 0.412033,
+      "z_qsoc_A": 0.706924,
+      "z_qsoc_B": 0.705927,
+      "dz_qsoc": 0.000997,
+      "Pqso_A": 1.0,
+      "Pqso_B": 0.999996,
+      "vari_agn_A": 0.763071,
+      "vari_agn_B": 0.889775,
+      "pm_snr_A": 1.840842,
+      "pm_snr_B": 1.387935,
+      "plx_snr_A": 2.135912,
+      "plx_snr_B": 0.374044,
+      "ipd_A": 0,
+      "ipd_B": 0,
+      "chi2r_xp": 1.09784,
+      "wasserstein_xp": 0.204165,
+      "W1_mag": 13.236,
+      "W2_mag": 12.063,
+      "W1_W2": 1.173,
+      "dr3_note": "2 sources in DR3; newly matched as z=0.707/0.706 QSO pair in DR4",
+      "ztf": {
+        "coverage": "south_of_ztf"
+      }
+    },
+    {
+      "jname": "J0447-0753",
+      "gravlens_name": "DR4Gaia044729.715-075345.77",
+      "ra_deg": 71.873869,
+      "dec_deg": -7.896092,
+      "sep_arcsec": 0.505527,
+      "compA_dr4_id": "3187475722067416832",
+      "compB_dr4_id": "3187475726362773376",
+      "G_A": 20.427502,
+      "G_B": 20.631374,
+      "bprp_A": 1.010586,
+      "bprp_B": 0.374193,
+      "z_qsoc_A": 2.027075,
+      "z_qsoc_B": 1.452395,
+      "dz_qsoc": 0.57468,
+      "Pqso_A": 0.998922,
+      "Pqso_B": 0.989152,
+      "vari_agn_A": null,
+      "vari_agn_B": null,
+      "pm_snr_A": 0.42307,
+      "pm_snr_B": 1.225608,
+      "plx_snr_A": 0.305845,
+      "plx_snr_B": 0.091641,
+      "ipd_A": 0,
+      "ipd_B": 6,
+      "chi2r_xp": 1.238931,
+      "wasserstein_xp": 0.039267,
+      "W1_mag": 16.126,
+      "W2_mag": 14.768,
+      "W1_W2": 1.358,
+      "dr3_note": "1 single source in DR3 (3187475722067417088); newly split at 0.402\" in DR4",
+      "ztf": {
+        "coverage": "ztf",
+        "total_pts": 75,
+        "zg_n": 27,
+        "zg_med": 20.112885,
+        "zg_amp90": 0.733981,
+        "zr_n": 48,
+        "zr_med": 19.927664,
+        "zr_amp90": 0.606174
+      }
+    },
+    {
+      "jname": "J2358-5216",
+      "gravlens_name": "DR4Gaia235833.040-521644.64",
+      "ra_deg": 359.638186,
+      "dec_deg": -52.27908,
+      "sep_arcsec": 2.291051,
+      "compA_dr4_id": "6521792463269705088",
+      "compB_dr4_id": "6521792463271909760",
+      "G_A": 19.298342,
+      "G_B": 20.013968,
+      "bprp_A": 0.586262,
+      "bprp_B": 0.573795,
+      "z_qsoc_A": 1.984715,
+      "z_qsoc_B": 1.9895,
+      "dz_qsoc": 0.004785,
+      "Pqso_A": 1.0,
+      "Pqso_B": 0.999997,
+      "vari_agn_A": 0.831819,
+      "vari_agn_B": 0.879188,
+      "pm_snr_A": 1.742387,
+      "pm_snr_B": 1.262543,
+      "plx_snr_A": 1.292947,
+      "plx_snr_B": 0.595417,
+      "ipd_A": 0,
+      "ipd_B": 0,
+      "chi2r_xp": 1.27345,
+      "wasserstein_xp": 0.030346,
+      "W1_mag": 15.574,
+      "W2_mag": 14.253,
+      "W1_W2": 1.321,
+      "dr3_note": "2 sources in DR3; newly paired & z=1.985/1.990 matched in DR4",
+      "ztf": {
+        "coverage": "south_of_ztf"
+      }
+    },
+    {
+      "jname": "J0519-5329",
+      "gravlens_name": "DR4Gaia051909.750-532915.50",
+      "ra_deg": 79.79046,
+      "dec_deg": -53.487936,
+      "sep_arcsec": 2.254627,
+      "compA_dr4_id": "4770403962167229312",
+      "compB_dr4_id": "4770403957871646208",
+      "G_A": 20.145287,
+      "G_B": 20.457972,
+      "bprp_A": 0.435278,
+      "bprp_B": 0.659979,
+      "z_qsoc_A": 2.858082,
+      "z_qsoc_B": 2.88064,
+      "dz_qsoc": 0.022558,
+      "Pqso_A": 0.999973,
+      "Pqso_B": 0.99995,
+      "vari_agn_A": 0.875205,
+      "vari_agn_B": 0.889109,
+      "pm_snr_A": 1.38185,
+      "pm_snr_B": 1.974041,
+      "plx_snr_A": 0.624997,
+      "plx_snr_B": 0.11023,
+      "ipd_A": 0,
+      "ipd_B": 0,
+      "chi2r_xp": 1.121588,
+      "wasserstein_xp": 0.084538,
+      "W1_mag": 16.627,
+      "W2_mag": 15.706,
+      "W1_W2": 0.921,
+      "dr3_note": "2 sources in DR3; newly paired & z=2.858/2.881 matched in DR4",
+      "ztf": {
+        "coverage": "south_of_ztf"
+      }
+    },
+    {
+      "jname": "J1240+2113",
+      "gravlens_name": "DR4Gaia124042.483+211330.99",
+      "ra_deg": 190.176954,
+      "dec_deg": 21.225328,
+      "sep_arcsec": 0.553938,
+      "compA_dr4_id": "3955326749728189184",
+      "compB_dr4_id": "3955326749726075264",
+      "G_A": 20.245049,
+      "G_B": 20.515806,
+      "bprp_A": 0.766224,
+      "bprp_B": 0.761124,
+      "z_qsoc_A": 0.489057,
+      "z_qsoc_B": 0.907068,
+      "dz_qsoc": 0.418012,
+      "Pqso_A": 0.955503,
+      "Pqso_B": 0.876658,
+      "vari_agn_A": null,
+      "vari_agn_B": null,
+      "pm_snr_A": 2.471816,
+      "pm_snr_B": 1.598556,
+      "plx_snr_A": 1.750761,
+      "plx_snr_B": 1.641617,
+      "ipd_A": 0,
+      "ipd_B": 18,
+      "chi2r_xp": 1.246141,
+      "wasserstein_xp": 0.026283,
+      "W1_mag": 15.994,
+      "W2_mag": 15.257,
+      "W1_W2": 0.737,
+      "dr3_note": "DR3 Comp B had G=NaN & no astrometry; newly measured at 0.430\" in DR4",
+      "ztf": {
+        "coverage": "ztf",
+        "total_pts": 1094,
+        "zg_n": 430,
+        "zg_med": 20.232599,
+        "zg_amp90": 0.82652,
+        "zr_n": 543,
+        "zr_med": 19.734287,
+        "zr_amp90": 0.511885,
+        "zi_n": 121,
+        "zi_med": 19.664383,
+        "zi_amp90": 0.434469
+      }
+    }
+  ],
+  "viewer_series": {
+    "identity_line": [
+      [
+        0.4,
+        0.4
+      ],
+      [
+        3.0,
+        3.0
+      ]
+    ],
+    "wide_matched_z_pairs": [
+      [
+        0.7069,
+        0.7059
+      ],
+      [
+        1.9847,
+        1.9895
+      ],
+      [
+        2.8581,
+        2.8806
+      ]
+    ],
+    "sub_half_arcsec_dr4_splits": [
+      [
+        2.0271,
+        1.4524
+      ],
+      [
+        0.4891,
+        0.9071
+      ]
+    ]
+  },
+  "figure_bytes": 134502
+}
