@@ -1,0 +1,138 @@
+{
+  "target": {
+    "name": "2MASS J06205440+0700503",
+    "wdj": "WDJ062054.41+070050.21",
+    "tic": 167394689,
+    "gaia_dr4_source_id": "3324963367588643968",
+    "ra_deg": 95.227035,
+    "dec_deg": 7.013536,
+    "parallax_mas": 11.3269,
+    "parallax_error_mas": 0.064,
+    "distance_pc": 88.29,
+    "phot_g_mean_mag": 16.3,
+    "bp_rp": 0.138,
+    "m_g_abs": 11.57,
+    "gaia_rms_pct": 2.95,
+    "gf21_teff_k": 10347.0,
+    "gf21_logg": 7.63,
+    "gf21_mass_msun": 0.43
+  },
+  "gaia_dr4_orbit": {
+    "solution_type": "Orbital",
+    "period_d": 22.1808,
+    "period_error_d": 0.01609,
+    "t_periastron_btjd": 930.19,
+    "eccentricity": 0.407,
+    "eccentricity_error": 0.177,
+    "inclination_deg": 137.65,
+    "inclination_error_deg": 11.45,
+    "semi_major_axis_mas": 0.6339,
+    "semi_major_axis_error_mas": 0.0986,
+    "semi_major_axis_au": 0.05596,
+    "significance": 6.43,
+    "gof": 1.75,
+    "n_good_obs_al": 547,
+    "alt_significance": 7.92,
+    "astrometric_mass_func_msun": 0.0475,
+    "astrometric_mass_func_err_msun": 0.0222,
+    "m2_min_dark_gf21_msun": 0.291,
+    "m2_min_dark_gf21_1sig_lo_msun": 0.22,
+    "m2_min_dark_gaia_prior_msun": 0.366,
+    "gaia_nss_m1_msun": 0.65,
+    "gaia_nss_m2_lower_msun": 0.277,
+    "gaia_nss_m2_upper_msun": 2.511
+  },
+  "ztf": {
+    "n_total_clean": 1062,
+    "baseline_yr": 7.56,
+    "bands": {
+      "zg": {
+        "n": 413,
+        "mjd_min": 58206.131,
+        "mjd_max": 60966.373,
+        "median_mag": 16.2864,
+        "std_mag": 0.0405,
+        "amp_5_95_mag": 0.1405,
+        "chi2_red": 8.2,
+        "skewness": -1.13
+      },
+      "zr": {
+        "n": 615,
+        "mjd_min": 58216.179,
+        "mjd_max": 60968.448,
+        "median_mag": 16.4054,
+        "std_mag": 0.0303,
+        "amp_5_95_mag": 0.1031,
+        "chi2_red": 3.76,
+        "skewness": -0.44
+      },
+      "zi": {
+        "n": 34,
+        "mjd_min": 59140.44,
+        "mjd_max": 59182.349,
+        "median_mag": 16.5692,
+        "std_mag": 0.0387,
+        "amp_5_95_mag": 0.1057,
+        "chi2_red": 9.63,
+        "skewness": 0.328
+      }
+    },
+    "amp_ratio_g_over_r": 1.363
+  },
+  "tess_s87": {
+    "lc_uri": "mast:TESS/product/tess2024353092137-s0087-0000000167394689-0284-s_lc.fits",
+    "tpf_uri": "mast:TESS/product/tess2024353092137-s0087-0000000167394689-0284-s_tp.fits",
+    "n_cadences": 14444,
+    "f_peak_cd": 98.36061,
+    "period_peak_s": 878.4,
+    "amp_peak_pct": 1.61,
+    "noise_median_pct": 0.217,
+    "snr_amp": 7.42,
+    "baluev_fap": 1.5379690880381927e-10,
+    "second_peak_s": 359.35,
+    "second_peak_snr": 4.06,
+    "split_half": {
+      "first_half": {
+        "n": 7778,
+        "amp_pct": 1.482,
+        "snr": 4.64
+      },
+      "second_half": {
+        "n": 6666,
+        "amp_pct": 1.768,
+        "snr": 5.15
+      }
+    },
+    "fourier_map_peak_snr": 6.63,
+    "fourier_map_peak_amp_es": 0.141,
+    "fourier_map_peak_in_aperture": 1,
+    "wd_pixel_xy": [
+      5.58,
+      5.15
+    ],
+    "peak_pixel_xy": [
+      6,
+      5
+    ],
+    "centroid_xy": [
+      5.77,
+      5.17
+    ],
+    "sep_peak_px": 0.44,
+    "sep_centroid_px": 0.18,
+    "null_freq_target_snrs": [
+      0.65,
+      0.25,
+      1.56,
+      3.4,
+      0.98,
+      0.16
+    ]
+  },
+  "neighbors_60as": {
+    "n_within_21as": 4,
+    "n_within_60as": 54,
+    "nearest_sep_arcsec": 7.1,
+    "nearest_g_mag": 16.23
+  }
+}

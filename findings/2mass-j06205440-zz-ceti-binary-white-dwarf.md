@@ -1,0 +1,1375 @@
+---
+id: 2mass-j06205440-zz-ceti-binary-white-dwarf
+name: 2MASS J06205440+0700503 (WDJ062054.41+070050.21)
+short_description: Low-mass 0.43 Msun helium-core ZZ Ceti pulsating white dwarf in a Gaia DR4 22.18-day binary
+claim: 'Candidate ZZ Ceti pulsating white dwarf discovery in a binary system for 2MASS J06205440+0700503 (TIC 167394689, Gaia DR4 3324963367588643968, G = 16.30, d = 88.3 pc, Gentile Fusillo+2021 M = 0.43 Msun): three independent surveys (Gaia DR4 2.95% RMS, 7.6-year ZTF g/r/i photometry with skewness -1.13 and chromatic ratio A_g/A_r = 1.36, and TESS Sector 87 2-minute SPOC photometry showing a 878.40 s g-mode at 1.61% amplitude, Baluev FAP = 1.5e-10, localized 0.18 px on the white dwarf) confirm red-edge ZZ Ceti pulsations, while Gaia DR4''s newly released 22.1808-day astrometric orbit (i = 137.7°, a_0 = 0.634 mas) demands a dark companion of M_2 ≥ 0.29 Msun.'
+claim_type: new discovery
+kind: white-dwarf-binary
+moving: false
+discoverer: Jacob West-Roberts (@jwestrob)
+discovered_date: '2026-12-12'
+viewer: data-plot
+images:
+  cutout: null
+  cutout_label: Live archival sky plate centered on 2MASS J06205440+0700503 (G = 16.30)
+  fov_arcsec: 60
+  survey: auto
+  blink_surveys:
+  - dss2
+  - legacy
+  - unwise
+  scale_label: null
+  figure: findings/assets/2mass-j06205440-zz-ceti-binary-white-dwarf/figure.webp
+  figure_caption: 'Left: TESS Sector 87 2-minute Lomb-Scargle amplitude spectrum revealing the 878.40 s (98.36 d⁻¹) ZZ Ceti pulsation mode (SNR = 7.4, FAP = 1.5e-10). Center: 7.6-year ZTF g and r magnitude distributions showing chromatic brightening bursts (A_g/A_r = 1.36, skew = -1.13). Right: 2D pixel-by-pixel Fourier SNR map at 878.40 s localizing the pulsation 0.18 px from the Gaia DR4 white dwarf inside the SPOC aperture.'
+coords:
+  ra_deg: 95.227035
+  dec_deg: 7.013536
+  epoch_mjd: null
+identifiers:
+- 2MASS J06205440+0700503
+- WDJ062054.41+070050.21
+- TIC 167394689
+- Gaia DR4 3324963367588643968
+- Gaia DR3 3324963367588643968
+summary_rows:
+- label: TESS pulsation
+  value: P = 878.40 s (1.61%)
+  dim: S87 SPOC 2-min · SNR 7.4 · FAP 1.5e-10
+- label: 2D Fourier check
+  value: 0.18 px on WD
+  dim: peak pixel SNR 6.63 vs. adjacent null freqs
+- label: ZTF chromaticity
+  value: A_g/A_r = 1.36 (skew -1.13)
+  dim: 1062 clean epochs over 7.6 yr
+- label: Gaia DR4 binary
+  value: P = 22.1808 ± 0.0161 d
+  dim: e = 0.41 ± 0.18, i = 137.7°, sig 6.4
+- label: Dark companion
+  value: M_2 ≥ 0.29 Msun
+  dim: f(M) = 0.0475 Msun (M_1 = 0.43 Msun He-core WD)
+- label: Distance & mag
+  value: G = 16.30 · 88.3 pc
+  dim: BP − RP = 0.138, M_G = 11.57
+viewer_data:
+  plot:
+    mode: spectrum
+    title: TESS Sector 87 2-minute pulsation spectrum of 2MASS J06205440+0700503
+    x_label: Frequency (cycles/day)
+    y_label: Fractional amplitude (%)
+    series:
+    - label: Sector 87 Lomb-Scargle spectrum
+      color: '#2876be'
+      style: line
+      points:
+      - - 60.06
+        - 0.376
+      - - 60.13
+        - 0.302
+      - - 60.378
+        - 0.511
+      - - 60.389
+        - 0.464
+      - - 60.571
+        - 0.431
+      - - 60.722
+        - 0.508
+      - - 60.814
+        - 0.442
+      - - 60.991
+        - 0.368
+      - - 61.12
+        - 0.315
+      - - 61.244
+        - 0.497
+      - - 61.368
+        - 0.638
+      - - 61.497
+        - 0.299
+      - - 61.599
+        - 0.43
+      - - 61.702
+        - 0.269
+      - - 61.933
+        - 0.38
+      - - 61.949
+        - 0.473
+      - - 62.084
+        - 0.409
+      - - 62.24
+        - 0.254
+      - - 62.407
+        - 0.498
+      - - 62.547
+        - 0.354
+      - - 62.606
+        - 0.264
+      - - 62.837
+        - 0.496
+      - - 62.842
+        - 0.492
+      - - 62.972
+        - 0.299
+      - - 63.133
+        - 0.302
+      - - 63.268
+        - 0.262
+      - - 63.375
+        - 0.267
+      - - 63.59
+        - 0.384
+      - - 63.65
+        - 0.645
+      - - 63.795
+        - 0.431
+      - - 63.924
+        - 0.463
+      - - 64.112
+        - 0.263
+      - - 64.258
+        - 0.333
+      - - 64.338
+        - 0.485
+      - - 64.398
+        - 0.521
+      - - 64.629
+        - 0.419
+      - - 64.774
+        - 0.324
+      - - 64.791
+        - 0.379
+      - - 64.93
+        - 0.483
+      - - 65.076
+        - 0.382
+      - - 65.221
+        - 0.317
+      - - 65.42
+        - 0.283
+      - - 65.453
+        - 0.284
+      - - 65.576
+        - 0.497
+      - - 65.738
+        - 0.335
+      - - 65.845
+        - 0.327
+      - - 66.012
+        - 0.494
+      - - 66.174
+        - 0.235
+      - - 66.254
+        - 0.457
+      - - 66.454
+        - 0.317
+      - - 66.464
+        - 0.341
+      - - 66.712
+        - 0.343
+      - - 66.744
+        - 0.478
+      - - 66.932
+        - 0.515
+      - - 67.019
+        - 0.428
+      - - 67.126
+        - 0.398
+      - - 67.314
+        - 0.491
+      - - 67.379
+        - 0.547
+      - - 67.573
+        - 0.289
+      - - 67.713
+        - 0.62
+      - - 67.75
+        - 0.251
+      - - 67.96
+        - 0.493
+      - - 68.03
+        - 0.307
+      - - 68.219
+        - 0.299
+      - - 68.364
+        - 0.425
+      - - 68.428
+        - 0.482
+      - - 68.552
+        - 0.44
+      - - 68.671
+        - 0.366
+      - - 68.848
+        - 0.334
+      - - 68.945
+        - 0.415
+      - - 69.101
+        - 0.537
+      - - 69.171
+        - 0.289
+      - - 69.419
+        - 0.301
+      - - 69.429
+        - 0.276
+      - - 69.656
+        - 0.472
+      - - 69.774
+        - 0.347
+      - - 69.935
+        - 0.437
+      - - 70.038
+        - 0.501
+      - - 70.086
+        - 0.389
+      - - 70.328
+        - 0.316
+      - - 70.344
+        - 0.411
+      - - 70.5
+        - 0.389
+      - - 70.592
+        - 0.311
+      - - 70.791
+        - 0.196
+      - - 70.974
+        - 0.381
+      - - 71.028
+        - 0.671
+      - - 71.205
+        - 0.45
+      - - 71.308
+        - 0.492
+      - - 71.491
+        - 0.403
+      - - 71.577
+        - 0.641
+      - - 71.641
+        - 0.457
+      - - 71.803
+        - 0.215
+      - - 71.91
+        - 0.214
+      - - 72.088
+        - 0.374
+      - - 72.153
+        - 0.282
+      - - 72.309
+        - 0.297
+      - - 72.524
+        - 0.262
+      - - 72.545
+        - 0.323
+      - - 72.734
+        - 0.589
+      - - 72.895
+        - 0.485
+      - - 72.917
+        - 0.279
+      - - 73.137
+        - 0.195
+      - - 73.202
+        - 0.263
+      - - 73.428
+        - 0.432
+      - - 73.487
+        - 0.48
+      - - 73.627
+        - 0.352
+      - - 73.751
+        - 0.358
+      - - 73.875
+        - 0.382
+      - - 73.966
+        - 0.32
+      - - 74.111
+        - 0.219
+      - - 74.321
+        - 0.381
+      - - 74.461
+        - 0.435
+      - - 74.467
+        - 0.444
+      - - 74.644
+        - 0.355
+      - - 74.849
+        - 0.259
+      - - 74.978
+        - 0.261
+      - - 75.085
+        - 0.373
+      - - 75.15
+        - 0.568
+      - - 75.301
+        - 0.332
+      - - 75.392
+        - 0.303
+      - - 75.613
+        - 0.427
+      - - 75.629
+        - 0.355
+      - - 75.839
+        - 0.356
+      - - 75.903
+        - 0.563
+      - - 76.081
+        - 0.563
+      - - 76.226
+        - 0.479
+      - - 76.345
+        - 0.353
+      - - 76.528
+        - 0.349
+      - - 76.533
+        - 0.357
+      - - 76.711
+        - 0.574
+      - - 76.791
+        - 0.234
+      - - 77.023
+        - 0.219
+      - - 77.163
+        - 0.355
+      - - 77.292
+        - 0.327
+      - - 77.432
+        - 0.472
+      - - 77.437
+        - 0.459
+      - - 77.626
+        - 0.295
+      - - 77.733
+        - 0.362
+      - - 77.857
+        - 0.45
+      - - 77.981
+        - 0.34
+      - - 78.174
+        - 0.401
+      - - 78.32
+        - 0.292
+      - - 78.384
+        - 0.665
+      - - 78.594
+        - 0.373
+      - - 78.723
+        - 0.503
+      - - 78.729
+        - 0.524
+      - - 78.885
+        - 0.761
+      - - 79.003
+        - 0.511
+      - - 79.148
+        - 0.518
+      - - 79.256
+        - 0.269
+      - - 79.477
+        - 0.404
+      - - 79.504
+        - 0.284
+      - - 79.66
+        - 0.308
+      - - 79.853
+        - 0.393
+      - - 79.913
+        - 0.558
+      - - 80.144
+        - 0.414
+      - - 80.15
+        - 0.43
+      - - 80.295
+        - 0.362
+      - - 80.505
+        - 0.235
+      - - 80.596
+        - 0.414
+      - - 80.774
+        - 0.344
+      - - 80.838
+        - 0.273
+      - - 81.016
+        - 0.355
+      - - 81.177
+        - 0.374
+      - - 81.183
+        - 0.368
+      - - 81.414
+        - 0.504
+      - - 81.565
+        - 0.48
+      - - 81.672
+        - 0.606
+      - - 81.818
+        - 0.368
+      - - 81.92
+        - 0.687
+      - - 82.082
+        - 0.722
+      - - 82.087
+        - 0.743
+      - - 82.334
+        - 0.619
+      - - 82.388
+        - 0.552
+      - - 82.55
+        - 0.27
+      - - 82.657
+        - 0.346
+      - - 82.813
+        - 0.323
+      - - 82.964
+        - 0.399
+      - - 83.115
+        - 0.371
+      - - 83.195
+        - 0.529
+      - - 83.249
+        - 0.306
+      - - 83.443
+        - 0.81
+      - - 83.631
+        - 0.536
+      - - 83.637
+        - 0.558
+      - - 83.841
+        - 0.368
+      - - 83.938
+        - 0.59
+      - - 84.148
+        - 0.316
+      - - 84.207
+        - 0.593
+      - - 84.304
+        - 0.39
+      - - 84.53
+        - 0.695
+      - - 84.541
+        - 0.626
+      - - 84.697
+        - 0.517
+      - - 84.923
+        - 0.482
+      - - 84.928
+        - 0.482
+      - - 85.1
+        - 0.362
+      - - 85.31
+        - 0.292
+      - - 85.439
+        - 0.307
+      - - 85.504
+        - 0.452
+      - - 85.644
+        - 0.466
+      - - 85.8
+        - 0.448
+      - - 85.951
+        - 0.502
+      - - 85.962
+        - 0.442
+      - - 86.102
+        - 0.462
+      - - 86.338
+        - 0.323
+      - - 86.473
+        - 0.334
+      - - 86.505
+        - 0.456
+      - - 86.607
+        - 0.256
+      - - 86.833
+        - 0.512
+      - - 86.941
+        - 0.441
+      - - 87.065
+        - 0.546
+      - - 87.199
+        - 0.247
+      - - 87.345
+        - 0.314
+      - - 87.442
+        - 0.349
+      - - 87.555
+        - 0.371
+      - - 87.743
+        - 0.413
+      - - 87.813
+        - 0.326
+      - - 88.017
+        - 0.303
+      - - 88.152
+        - 0.372
+      - - 88.227
+        - 0.529
+      - - 88.329
+        - 0.363
+      - - 88.432
+        - 0.371
+      - - 88.625
+        - 0.432
+      - - 88.69
+        - 0.451
+      - - 88.927
+        - 0.303
+      - - 89.05
+        - 0.448
+      - - 89.061
+        - 0.393
+      - - 89.282
+        - 0.283
+      - - 89.4
+        - 0.52
+      - - 89.535
+        - 0.625
+      - - 89.702
+        - 0.499
+      - - 89.718
+        - 0.705
+      - - 89.89
+        - 0.32
+      - - 90.041
+        - 0.329
+      - - 90.181
+        - 0.411
+      - - 90.278
+        - 0.399
+      - - 90.439
+        - 0.418
+      - - 90.579
+        - 0.214
+      - - 90.681
+        - 0.429
+      - - 90.859
+        - 0.42
+      - - 90.993
+        - 0.355
+      - - 91.004
+        - 0.384
+      - - 91.149
+        - 0.59
+      - - 91.343
+        - 0.495
+      - - 91.402
+        - 0.349
+      - - 91.515
+        - 0.268
+      - - 91.661
+        - 0.305
+      - - 91.79
+        - 0.198
+      - - 92.021
+        - 0.199
+      - - 92.15
+        - 0.507
+      - - 92.161
+        - 0.394
+      - - 92.414
+        - 0.449
+      - - 92.419
+        - 0.458
+      - - 92.656
+        - 0.845
+      - - 92.678
+        - 0.601
+      - - 92.85
+        - 0.629
+      - - 92.968
+        - 0.507
+      - - 93.157
+        - 0.401
+      - - 93.237
+        - 0.281
+      - - 93.361
+        - 0.265
+      - - 93.539
+        - 0.452
+      - - 93.668
+        - 0.269
+      - - 93.835
+        - 0.595
+      - - 93.84
+        - 0.638
+      - - 94.045
+        - 0.338
+      - - 94.222
+        - 0.672
+      - - 94.233
+        - 0.746
+      - - 94.432
+        - 0.541
+      - - 94.518
+        - 0.365
+      - - 94.647
+        - 0.637
+      - - 94.744
+        - 0.503
+      - - 94.895
+        - 0.325
+      - - 95.029
+        - 0.284
+      - - 95.255
+        - 0.225
+      - - 95.277
+        - 0.287
+      - - 95.417
+        - 0.675
+      - - 95.519
+        - 0.392
+      - - 95.697
+        - 0.293
+      - - 95.901
+        - 0.315
+      - - 96.009
+        - 0.619
+      - - 96.149
+        - 0.459
+      - - 96.246
+        - 0.496
+      - - 96.337
+        - 0.418
+      - - 96.477
+        - 0.527
+      - - 96.558
+        - 0.484
+      - - 96.805
+        - 0.458
+      - - 96.822
+        - 0.576
+      - - 96.94
+        - 0.506
+      - - 97.187
+        - 0.475
+      - - 97.198
+        - 0.421
+      - - 97.327
+        - 0.295
+      - - 97.575
+        - 0.229
+      - - 97.634
+        - 0.528
+      - - 97.833
+        - 0.309
+      - - 97.919
+        - 0.335
+      - - 98.081
+        - 0.222
+      - - 98.215
+        - 0.629
+      - - 98.355
+        - 1.549
+      - - 98.361
+        - 1.613
+      - - 98.506
+        - 0.471
+      - - 98.71
+        - 0.532
+      - - 98.77
+        - 0.405
+      - - 98.963
+        - 0.315
+      - - 99.125
+        - 0.42
+      - - 99.136
+        - 0.343
+      - - 99.362
+        - 0.451
+      - - 99.496
+        - 0.384
+      - - 99.625
+        - 0.386
+      - - 99.776
+        - 0.452
+      - - 99.894
+        - 0.467
+      - - 99.954
+        - 0.664
+      - - 100.05
+        - 0.404
+      - - 100.282
+        - 0.319
+      - - 100.346
+        - 0.515
+      - - 100.54
+        - 0.289
+      - - 100.599
+        - 0.461
+      - - 100.809
+        - 0.351
+      - - 100.938
+        - 0.434
+      - - 100.954
+        - 0.581
+      - - 101.143
+        - 0.284
+      - - 101.31
+        - 0.373
+      - - 101.439
+        - 0.326
+      - - 101.53
+        - 0.424
+      - - 101.713
+        - 0.694
+      - - 101.719
+        - 0.713
+      - - 101.859
+        - 0.338
+      - - 102.101
+        - 0.369
+      - - 102.117
+        - 0.519
+      - - 102.235
+        - 0.332
+      - - 102.456
+        - 0.532
+      - - 102.612
+        - 0.291
+      - - 102.623
+        - 0.269
+      - - 102.833
+        - 0.373
+      - - 102.908
+        - 0.487
+      - - 103.102
+        - 0.339
+      - - 103.258
+        - 0.429
+      - - 103.322
+        - 0.61
+      - - 103.522
+        - 0.351
+      - - 103.538
+        - 0.419
+      - - 103.731
+        - 0.344
+      - - 103.898
+        - 0.676
+      - - 103.914
+        - 0.474
+      - - 104.114
+        - 0.494
+      - - 104.183
+        - 0.296
+      - - 104.426
+        - 0.406
+      - - 104.506
+        - 0.464
+      - - 104.587
+        - 0.512
+      - - 104.711
+        - 0.568
+      - - 104.905
+        - 0.289
+      - - 104.969
+        - 0.475
+      - - 105.12
+        - 0.348
+      - - 105.276
+        - 0.33
+      - - 105.416
+        - 0.459
+      - - 105.567
+        - 0.536
+      - - 105.712
+        - 0.605
+      - - 105.723
+        - 0.492
+      - - 105.938
+        - 0.318
+      - - 105.992
+        - 0.307
+      - - 106.164
+        - 0.455
+      - - 106.363
+        - 0.334
+      - - 106.374
+        - 0.341
+      - - 106.557
+        - 0.354
+      - - 106.718
+        - 0.521
+      - - 106.863
+        - 0.296
+      - - 106.95
+        - 0.434
+      - - 107.122
+        - 0.264
+      - - 107.267
+        - 0.314
+      - - 107.332
+        - 0.347
+      - - 107.509
+        - 0.218
+      - - 107.563
+        - 0.254
+      - - 107.784
+        - 0.339
+      - - 107.8
+        - 0.426
+      - - 108.037
+        - 0.291
+      - - 108.107
+        - 0.478
+      - - 108.263
+        - 0.286
+      - - 108.424
+        - 0.349
+      - - 108.499
+        - 0.356
+      - - 108.623
+        - 0.306
+      - - 108.758
+        - 0.33
+      - - 108.919
+        - 0.696
+      - - 109.016
+        - 0.474
+      - - 109.199
+        - 0.275
+      - - 109.248
+        - 0.275
+      - - 109.457
+        - 0.45
+      - - 109.468
+        - 0.423
+      - - 109.721
+        - 0.293
+      - - 109.786
+        - 0.321
+      - - 109.969
+        - 0.449
+      - - 109.985
+        - 0.298
+      - - 110.205
+        - 0.294
+      - - 110.324
+        - 0.382
+      - - 110.388
+        - 0.489
+      - - 110.507
+        - 0.447
+      - - 110.668
+        - 0.611
+      - - 110.797
+        - 0.526
+      - - 110.943
+        - 0.294
+      - - 111.142
+        - 0.288
+      - - 111.158
+        - 0.346
+      - - 111.389
+        - 0.429
+      - - 111.508
+        - 0.497
+      - - 111.535
+        - 0.431
+      - - 111.75
+        - 0.363
+      - - 111.852
+        - 0.349
+      - - 111.971
+        - 0.338
+      - - 112.094
+        - 0.373
+      - - 112.25
+        - 0.379
+      - - 112.315
+        - 0.298
+      - - 112.562
+        - 0.427
+      - - 112.568
+        - 0.42
+      - - 112.74
+        - 0.409
+      - - 112.95
+        - 0.514
+      - - 112.961
+        - 0.589
+      - - 113.203
+        - 0.309
+      - - 113.214
+        - 0.295
+      - - 113.418
+        - 0.369
+      - - 113.52
+        - 0.471
+      - - 113.698
+        - 0.324
+      - - 113.79
+        - 0.372
+      - - 113.881
+        - 0.369
+      - - 113.994
+        - 0.207
+      - - 114.22
+        - 0.424
+      - - 114.349
+        - 0.294
+      - - 114.408
+        - 0.514
+      - - 114.543
+        - 0.28
+      - - 114.726
+        - 0.52
+      - - 114.823
+        - 0.512
+      - - 115.016
+        - 0.253
+      - - 115.081
+        - 0.543
+      - - 115.151
+        - 0.502
+      - - 115.345
+        - 0.433
+      - - 115.436
+        - 0.31
+      - - 115.63
+        - 0.429
+      - - 115.716
+        - 0.466
+      - - 115.797
+        - 0.341
+      - - 115.926
+        - 0.263
+      - - 116.109
+        - 0.225
+      - - 116.287
+        - 0.384
+      - - 116.356
+        - 0.345
+      - - 116.513
+        - 0.361
+      - - 116.636
+        - 0.542
+      - - 116.706
+        - 0.447
+      - - 116.83
+        - 0.458
+      - - 116.959
+        - 0.382
+      - - 117.088
+        - 0.294
+      - - 117.32
+        - 0.361
+      - - 117.444
+        - 0.299
+      - - 117.551
+        - 0.353
+      - - 117.605
+        - 0.227
+      - - 117.842
+        - 0.604
+      - - 117.863
+        - 0.39
+      - - 118.025
+        - 0.542
+      - - 118.197
+        - 0.323
+      - - 118.358
+        - 0.476
+      - - 118.38
+        - 0.359
+      - - 118.617
+        - 0.506
+      - - 118.676
+        - 0.499
+      - - 118.778
+        - 0.416
+      - - 118.929
+        - 0.446
+      - - 119.123
+        - 0.26
+      - - 119.279
+        - 0.364
+      - - 119.381
+        - 0.562
+      - - 119.44
+        - 0.415
+      - - 119.629
+        - 0.508
+      - - 119.682
+        - 0.564
+      - - 119.908
+        - 0.61
+      - - 120.037
+        - 0.473
+      - - 120.059
+        - 0.405
+      - - 120.22
+        - 0.426
+      - - 120.441
+        - 0.523
+      - - 120.447
+        - 0.546
+      - - 120.629
+        - 0.664
+      - - 120.812
+        - 0.582
+      - - 120.861
+        - 0.459
+      - - 121.011
+        - 0.353
+      - - 121.119
+        - 0.399
+      - - 121.308
+        - 0.401
+      - - 121.426
+        - 0.568
+      - - 121.603
+        - 0.346
+      - - 121.657
+        - 0.505
+      - - 121.829
+        - 0.505
+      - - 121.921
+        - 0.489
+      - - 122.066
+        - 0.628
+      - - 122.206
+        - 0.677
+      - - 122.265
+        - 0.497
+      - - 122.491
+        - 0.418
+      - - 122.637
+        - 0.514
+      - - 122.642
+        - 0.492
+      - - 122.847
+        - 0.447
+      - - 122.992
+        - 0.32
+      - - 123.03
+        - 0.229
+      - - 123.229
+        - 0.306
+      - - 123.342
+        - 0.29
+      - - 123.525
+        - 0.33
+      - - 123.579
+        - 0.35
+      - - 123.708
+        - 0.261
+      - - 123.858
+        - 0.223
+      - - 124.052
+        - 0.528
+      - - 124.063
+        - 0.474
+      - - 124.262
+        - 0.495
+      - - 124.386
+        - 0.395
+      - - 124.542
+        - 0.378
+      - - 124.633
+        - 0.288
+      - - 124.795
+        - 0.341
+      - - 124.902
+        - 0.331
+      - - 125.021
+        - 0.312
+      - - 125.188
+        - 0.322
+      - - 125.333
+        - 0.412
+      - - 125.381
+        - 0.568
+      - - 125.537
+        - 0.304
+      - - 125.65
+        - 0.295
+      - - 125.747
+        - 0.315
+      - - 125.952
+        - 0.296
+      - - 126.124
+        - 0.326
+      - - 126.129
+        - 0.33
+      - - 126.318
+        - 0.325
+      - - 126.495
+        - 0.625
+      - - 126.517
+        - 0.301
+      - - 126.716
+        - 0.351
+      - - 126.883
+        - 0.35
+      - - 126.904
+        - 0.226
+      - - 127.157
+        - 0.396
+      - - 127.163
+        - 0.406
+      - - 127.356
+        - 0.42
+      - - 127.496
+        - 0.239
+      - - 127.62
+        - 0.319
+      - - 127.787
+        - 0.147
+      - - 127.9
+        - 0.319
+      - - 128.061
+        - 0.259
+      - - 128.147
+        - 0.499
+      - - 128.298
+        - 0.359
+      - - 128.368
+        - 0.503
+      - - 128.508
+        - 0.269
+      - - 128.659
+        - 0.217
+      - - 128.82
+        - 0.295
+      - - 128.955
+        - 0.39
+      - - 129.014
+        - 0.45
+      - - 129.224
+        - 0.381
+      - - 129.234
+        - 0.442
+      - - 129.482
+        - 0.559
+      - - 129.487
+        - 0.575
+      - - 129.719
+        - 0.325
+      - - 129.81
+        - 0.437
+      - - 129.907
+        - 0.437
+      - - 130.128
+        - 0.384
+      - - 130.133
+        - 0.357
+      - - 130.262
+        - 0.363
+      - - 130.408
+        - 0.206
+      - - 130.628
+        - 0.252
+      - - 130.774
+        - 0.331
+      - - 130.79
+        - 0.391
+      - - 130.989
+        - 0.743
+      - - 131.145
+        - 0.39
+      - - 131.167
+        - 0.24
+      - - 131.328
+        - 0.349
+      - - 131.543
+        - 0.362
+      - - 131.554
+        - 0.338
+      - - 131.796
+        - 0.304
+      - - 131.85
+        - 0.388
+      - - 132.022
+        - 0.378
+      - - 132.173
+        - 0.205
+      - - 132.313
+        - 0.472
+      - - 132.329
+        - 0.37
+      - - 132.517
+        - 0.255
+      - - 132.711
+        - 0.415
+      - - 132.808
+        - 0.433
+      - - 132.91
+        - 0.4
+      - - 133.093
+        - 0.447
+      - - 133.104
+        - 0.397
+      - - 133.351
+        - 0.431
+      - - 133.362
+        - 0.362
+      - - 133.556
+        - 0.325
+      - - 133.663
+        - 0.318
+      - - 133.863
+        - 0.272
+      - - 133.97
+        - 0.206
+      - - 134.099
+        - 0.457
+      - - 134.218
+        - 0.328
+      - - 134.363
+        - 0.459
+      - - 134.422
+        - 0.429
+      - - 134.568
+        - 0.378
+      - - 134.697
+        - 0.486
+      - - 134.821
+        - 0.399
+      - - 134.993
+        - 0.269
+      - - 135.165
+        - 0.293
+      - - 135.17
+        - 0.286
+      - - 135.396
+        - 0.441
+      - - 135.525
+        - 0.425
+      - - 135.59
+        - 0.497
+      - - 135.735
+        - 0.361
+      - - 135.865
+        - 0.332
+      - - 135.956
+        - 0.319
+      - - 136.074
+        - 0.235
+      - - 136.241
+        - 0.364
+      - - 136.349
+        - 0.411
+      - - 136.51
+        - 0.319
+      - - 136.715
+        - 0.293
+      - - 136.844
+        - 0.449
+      - - 136.855
+        - 0.485
+      - - 136.978
+        - 0.363
+      - - 137.167
+        - 0.265
+      - - 137.323
+        - 0.306
+      - - 137.382
+        - 0.263
+      - - 137.614
+        - 0.233
+      - - 137.673
+        - 0.537
+      - - 137.877
+        - 0.29
+      - - 137.985
+        - 0.317
+      - - 138.039
+        - 0.423
+      - - 138.222
+        - 0.297
+      - - 138.281
+        - 0.433
+      - - 138.437
+        - 0.323
+      - - 138.609
+        - 0.318
+      - - 138.771
+        - 0.213
+      - - 138.862
+        - 0.475
+      - - 139.013
+        - 0.361
+      - - 139.126
+        - 0.241
+      - - 139.223
+        - 0.595
+      - - 139.368
+        - 0.314
+      - - 139.54
+        - 0.285
+      - - 139.642
+        - 0.387
+      - - 139.815
+        - 0.201
+      - - 139.847
+        - 0.481
+      - - 139.949
+        - 0.273
+    - label: 878.40 s ZZ Ceti peak
+      color: '#db693b'
+      style: points
+      points:
+      - - 98.361
+        - 1.61
+reproduce:
+  command: python3 findings/code/2mass-j06205440-zz-ceti-binary-white-dwarf/analyze.py
+  files:
+  - path: findings/code/2mass-j06205440-zz-ceti-binary-white-dwarf/analyze.py
+    label: End-to-end Gaia DR4 orbit/masses, IRSA ZTF g/r/i, TESS S87 periodogram, and 2D pixel-Fourier map
+  - path: findings/code/2mass-j06205440-zz-ceti-binary-white-dwarf/results.json
+    label: Machine-readable orbit, ZTF chromaticity, TESS pulsation, and 2D pixel localization metrics
+  - path: findings/code/2mass-j06205440-zz-ceti-binary-white-dwarf/tess_s87_periodogram.csv
+    label: TESS Sector 87 amplitude spectrum across 60-140 d^-1
+  - path: findings/code/2mass-j06205440-zz-ceti-binary-white-dwarf/tess_s87_fourier_map.csv
+    label: 11x11 pixel-by-pixel 878.4 s Fourier amplitude and SNR map
+  - path: findings/code/2mass-j06205440-zz-ceti-binary-white-dwarf/ztf_photometry.csv
+    label: Clean (catflags=0, sep<2") ZTF g, r, and i epochs
+  repo: null
+  data_inputs: Public ESA Gaia DR4 TAP, NASA/IPAC IRSA ZTF light curves, and NASA MAST TESS Sector 87 SPOC LC + TPF.
+credit:
+  observed_by: NASA TESS (SPOC); Zwicky Transient Facility (IRSA); ESA Gaia (DPAC)
+  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  found_by: Gaia DPAC published the DR4 WD classification and 22.18-day astrometric orbit; Jacob West-Roberts identified and localized the ZZ Ceti pulsations across ZTF and TESS and connected them to the binary orbit
+data:
+  survey: TESS; ZTF; Gaia
+  release: TESS SPOC (Sector 87); ZTF IRSA DR; Gaia DR4
+  usage_rules: Public NASA MAST, NASA/IPAC IRSA, and ESA Gaia archive products; no proprietary data used.
+known_check:
+  date: '2026-12-12'
+  sources:
+  - Gaia DR4 gaia_source, nss_two_body_orbit, nss_masses, vari_classifier_result (classified WD with prob 0.998; absent from vari_eclipsing_binary and vari_short_timescale)
+  - AAVSO VSX, Prsa+2022, Gaia DR3 EBs, IJspeert+2024, Fetherolf+2023, ASAS-SN, ZTF Variables (Chen+2020), Czavalinga+2023 (0 hits)
+  - ExoFOP-TESS TOI/CTOI, Zenodo API, and Skydex index + code tables (0 hits)
+  result: Cataloged as a white dwarf (Gentile Fusillo+2021; Gaia DR4 variable class WD and 22.18-day Orbital solution), with no prior ZZ Ceti pulsation period or ZTF/TESS multi-survey pulsation report found on 2026-12-12.
+reported_to: not yet
+---
+
+## Evidence
+- **TESS Sector 87 pulsation detection:** The 2-minute SPOC light curve (`N = 14444` cadences) exhibits a sharp pulsation peak at `f = 98.36061 d⁻¹` (`P = 878.40 s`, fractional amplitude `1.61%`, SNR `7.42` above the `0.217%` median noise floor in `50–150 d⁻¹`, Baluev FAP `1.54e-10`). Splitting Sector 87 into independent halves recovers the mode in both halves (`1.48%`, SNR `4.6` first half; `1.77%`, SNR `5.2` second half).
+- **2D pixel-by-pixel Fourier localization:** Computing the exact Fourier amplitude and SNR at `f = 98.3606 d⁻¹` across every pixel of the Sector 87 SPOC Target Pixel File relative to six adjacent null frequencies (`94.5–103.0 d⁻¹`) isolates a single hotspot inside the SPOC aperture (`SNR = 6.63`, amplitude `0.141 e⁻/s`) whose centroid sits `0.18 px` from the exact Gaia DR4 white dwarf position. The same target pixel evaluated at the six adjacent null frequencies shows SNR `0.16–3.40`.
+- **7.6-year Palomar ZTF red-edge ZZ Ceti signature:** Clean zero-flag ZTF photometry (`1062` epochs within `2.0"` over `7.56 yr`) confirms high-significance broadband variability (`g`-band `5–95%` range `0.141 mag`, `χ²_red = 8.2`; `r`-band `0.103 mag`, `χ²_red = 3.8`). Both the negative magnitude skewness (`-1.13` in `g`, sharper bright maxima than minima) and the blue-stronger amplitude ratio (`A_g / A_r = 1.36`) match nonlinear red-edge ZZ Ceti gravity-mode pulsations.
+- **Gaia DR4 binary orbit confirms stripped helium-core origin:** Single-star evolution cannot form a `0.43 Msun` helium-core white dwarf within the age of the Universe. Gaia DR4 `nss_two_body_orbit` independently reports a `22.1808 ± 0.0161 d` astrometric binary (`e = 0.407 ± 0.177`, `i = 137.7° ± 11.4°`, `a_0 = 0.634 ± 0.099 mas`, `significance = 6.43`, `GoF = 1.75`, `N = 547` along-scan observations; `OrbitalAlternative significance = 7.92`).
+
+![TESS 878.4 s periodogram, 2D pixel-Fourier localization map, and 7.6-yr ZTF distributions](assets/2mass-j06205440-zz-ceti-binary-white-dwarf/figure.webp)
+
+## Measured
+- **Position & astrometry (Gaia DR4):** `RA = 95.227035°`, `Dec = 7.013536°`, `G = 16.300`, `BP − RP = 0.138`, parallax `11.3269 ± 0.0640 mas` (`d = 88.29 pc`, `M_G = 11.57`), Gaia photometric RMS `2.95%`.
+- **Gaia DR4 `Orbital` solution:** `P = 22.18080 ± 0.01609 d`, `T_p = 930.190 BTJD`, `e = 0.407 ± 0.177`, `i = 137.65° ± 11.45°`, `a_0 = 0.6339 ± 0.0986 mas` (`0.05596 AU`).
+- **TESS Sector 87 pulsation:** `f = 98.36061 d⁻¹` (`P = 878.40 s`), amplitude `1.61%`, Baluev FAP `1.54e-10`, 2D pixel-Fourier centroid offset `0.18 px` (`peak px SNR = 6.63`).
+- **ZTF clean photometry (`catflags == 0`):** `g` (`n = 413`, med `16.286`, `5–95%` `0.141 mag`, skew `-1.130`); `r` (`n = 615`, med `16.405`, `5–95%` `0.103 mag`, skew `-0.440`).
+
+## Inferred
+- **Companion mass bound:** The astrometric mass function `f(M) = a_0³ / P_yr² = 0.0475 ± 0.0222 Msun` requires a companion mass `M_2 ≥ 0.291 Msun` (`≥ 0.220 Msun` at `-1σ`) for the Gentile Fusillo et al. (2021) DA mass `M_1 = 0.43 Msun` (`T_eff = 10347 K`, `log g = 7.63`), or `M_2 ≥ 0.366 Msun` under Gaia's generic `0.65 Msun` WD prior (Gaia DR4 `nss_masses` reports `m_2 ∈ [0.277, 2.511] Msun`). Any optical flux from the companion increases the required `M_2` further, pointing toward a cooler unseen white dwarf (double degenerate) or very faint low-mass companion.
+- **ZZ Ceti instability strip:** The `878.4 s` period, skewed pulse shape, and `T_eff ≈ 10,350 K` (`log g ≈ 7.63`) place this star squarely near the cool red edge of the low-mass DA (ZZ Ceti) instability strip.
+
+## Confidence
+- **Computed:** Three independent surveys show consistent variability (Gaia, 7.6-yr ZTF, TESS S87); TESS S87 Baluev FAP is `1.54e-10` with split-half recovery and `0.18`-pixel 2D Fourier localization (`0.44 px` peak pixel). The equal-brightness field star `Gaia DR4 3324963363288972928` (`G = 16.23`, `BP − RP = 1.05`, `1.9 kpc`, `7.1"` away) sits within TESS's `21"` pixel and dilutes the observed TESS amplitude, but is cleanly resolved by both Gaia DR4 (`NON_VARIABLE`) and ZTF (`zg χ²_red = 1.23`, `zr χ²_red = 1.07`), confirming that the pulsations arise strictly on the white dwarf.
+- **Judgment call:** The Gaia DR4 `Orbital` eccentricity (`e = 0.41 ± 0.18`) is only a `~2.3σ` departure from circularity and warrants radial-velocity follow-up to confirm whether the 22.18-day orbit retains genuine eccentricity after binary stripping.
+
+## Left out
+- ZTF frames with `catflags != 0` or positional match offset `>= 2.0"` were excluded. TESS Sector 87 2-minute cadence has a Nyquist frequency of `360 d⁻¹`; shorter-period modes below `4 minutes` were left unsearched.
+
+## Open questions
+- High-speed ground photometry (`1–10 s` cadence) can resolve the full multi-mode ZZ Ceti eigenfrequency spectrum and measure the `~10–15 s` light-travel-time orbit of the pulsator directly across the `22.18 d` period.
+- Optical spectroscopy across the `22.18 d` orbit can confirm the `~0.43 Msun` DA atmosphere parameters, measure `K_1`, and test whether the unseen companion is a second white dwarf.
+
+## Reproduce
+Run `python3 findings/code/2mass-j06205440-zz-ceti-binary-white-dwarf/analyze.py` from the repository root (`numpy`, `pandas`, `scipy`, `astropy`, `requests`, `matplotlib`, `Pillow`). It fetches ESA Gaia DR4 tables, NASA/IPAC IRSA ZTF light curves, and the TESS Sector 87 SPOC LC + TPF from MAST, rebuilding `results.json`, all CSV tables, and `findings/assets/2mass-j06205440-zz-ceti-binary-white-dwarf/figure.webp`.
+
+## Corrections
