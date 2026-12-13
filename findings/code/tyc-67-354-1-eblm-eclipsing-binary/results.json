@@ -1,0 +1,69 @@
+{
+  "target": {
+    "name": "TYC 67-354-1",
+    "tic": 374827241,
+    "gaia_dr4_source_id": "3271271569100507904",
+    "ra_deg": 54.790301,
+    "dec_deg": 3.093655,
+    "parallax_mas": 3.3496,
+    "distance_pc": 298.5,
+    "phot_g_mean_mag": 11.43,
+    "bp_rp": 0.834,
+    "ruwe": 0.979,
+    "neighbor_flux_42as_pct": 91.32,
+    "neighbor_flux_60as_pct": 122.15
+  },
+  "gaia_dr4_sb1": {
+    "period_d": 3.580701,
+    "period_err_d": 0.00011,
+    "t_periastron_btjd": 935.858,
+    "eccentricity": 0.0642,
+    "arg_periastron_deg": 250.63,
+    "k1_kms": 25.52,
+    "k1_err_kms": 0.86,
+    "significance": 29.8,
+    "gof": 2.01,
+    "m1_msun": 1.061,
+    "m2_min_msun": 0.206
+  },
+  "tess_transits": {
+    "n_transits": 11,
+    "sectors": [
+      31,
+      109
+    ],
+    "span_cycles": 613,
+    "baseline_yr": 6.01,
+    "p_tess_d": 3.580669,
+    "p_tess_err_d": 6e-07,
+    "t0_btjd": 2148.09235,
+    "dp_vs_gaia_sigma": -0.29,
+    "gaia_conjunction_match": "superior",
+    "gaia_conjunction_offset_phase": -0.014,
+    "gaia_conjunction_offset_d": -0.051,
+    "median_depth_pct": 3.14,
+    "median_t14_hr": 3.48,
+    "median_t23_hr": 2.11,
+    "oc_rms_min": 0.82,
+    "secondary_phase05_drop_pct": 0.101,
+    "oot_rms_pct": 0.261,
+    "r2_est_rsun": 0.19
+  },
+  "tpf_localization": {
+    "sector": 109,
+    "sep_px": 0.048,
+    "sep_brightest_nbr_px": 1.793,
+    "brightest_nbr_sep_arcsec": 36.21,
+    "brightest_nbr_g_mag": 11.54,
+    "target_xy": [
+      5.16,
+      5.88
+    ],
+    "centroid_xy": [
+      5.13,
+      5.92
+    ],
+    "max_loss_es": 55.8,
+    "min_diff_es": -3.7
+  }
+}
