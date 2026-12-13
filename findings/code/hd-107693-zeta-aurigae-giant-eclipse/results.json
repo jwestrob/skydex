@@ -1,0 +1,83 @@
+{
+  "target": "HD 107693",
+  "hip": "HIP 60372",
+  "tic": 22757937,
+  "gaia_dr4_source_id": "6143750850629510272",
+  "ra_deg": 185.687933,
+  "dec_deg": -44.380779,
+  "g_mag": 8.621,
+  "bp_rp": 1.094,
+  "parallax_mas": 1.8757,
+  "distance_pc": 533.1,
+  "gaia_dr4_orbit": {
+    "solution_type": "AstroSpectroSB1",
+    "period_d": 68.62646,
+    "period_err_d": 0.003271,
+    "eccentricity": 0.0033,
+    "eccentricity_err": 0.0025,
+    "inclination_deg": 91.6,
+    "inclination_err_deg": 2.03,
+    "k1_kms": 25.8,
+    "k1_err_kms": 0.17,
+    "m1_msun": 2.355,
+    "m1_lo": 2.128,
+    "m1_hi": 2.585,
+    "m2_msun": 1.144,
+    "m2_lo": 1.08,
+    "m2_hi": 1.209,
+    "fluxratio_g": 0.0248
+  },
+  "eclipse": {
+    "s37_ingress_btjd": 2316.552,
+    "s37_ingress_dur_hr": 12.75,
+    "s37_depth_pct": 2.45,
+    "s101_egress_btjd": 4103.0896,
+    "s101_egress_dur_hr": 3.57,
+    "s101_depth_pdc_pct": 2.48,
+    "s101_depth_sap_pct": 2.81,
+    "stitched_mid_s101_btjd": 4101.9648,
+    "dr4_predicted_conj_btjd": 4101.8643,
+    "dr4_conj_type": "conj_B_270",
+    "oc_vs_dr4_d": 0.1,
+    "fwhm_duration_d": 2.25,
+    "t14_duration_d": 2.4,
+    "t23_totality_d": 1.72,
+    "orbits_between_s37_s101": 26
+  },
+  "pixel_and_controls": {
+    "s101_tpf_centroid_sep_px": 0.545,
+    "s101_tpf_peak_pos_eps": 874.6,
+    "s101_tpf_peak_neg_eps": -99.1,
+    "s101_crowdsap": 0.9926,
+    "n_gaia_neighbors_60arcsec": 24,
+    "brightest_neighbor_g": 14.42,
+    "brightest_neighbor_sep_arcsec": 34.0,
+    "total_neighbor_flux_pct_within_60arcsec": 0.7206,
+    "sector_checks": [
+      {
+        "sector": 101,
+        "cadence_min": 2.0,
+        "span_d": 24.26,
+        "out_of_eclipse_p005_pct": -1.234,
+        "out_of_eclipse_p995_pct": 0.261,
+        "note": "Captures flat totality (4101.15..4102.85) and full +3.0% egress (4102.98); quiet afterwards"
+      },
+      {
+        "sector": 10,
+        "t_min": 1570.49,
+        "t_max": 1595.66,
+        "min_flux_pct": -0.618,
+        "max_flux_pct": 0.502,
+        "dr4_conj_inside": []
+      },
+      {
+        "sector": 64,
+        "t_min": 3041.12,
+        "t_max": 3067.79,
+        "min_flux_pct": -0.511,
+        "max_flux_pct": 0.247,
+        "dr4_conj_inside": []
+      }
+    ]
+  }
+}

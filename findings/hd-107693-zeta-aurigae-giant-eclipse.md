@@ -1,0 +1,974 @@
+---
+id: hd-107693-zeta-aurigae-giant-eclipse
+name: HD 107693 (HIP 60372)
+short_description: 8.6-mag giant's 58-hour total eclipse stitched across five years of split TESS sectors
+claim: 'Candidate Zeta Aurigae-type total-eclipsing giant binary discovery for HD 107693 (TIC 22757937, Gaia DR4 6143750850629510272, G = 8.62): stitching the 2021 Sector 37 ingress and 2026 Sector 101 egress across 26 orbits of Gaia DR4''s edge-on 68.62646-day orbit (i = 91.6°) assembles a 57.6-hour, 2.48%-deep total occultation matching Gaia DR4''s predicted conjunction within +0.10 days and its optical flux ratio (2.48%).'
+claim_type: new discovery
+kind: eclipsing-binary
+moving: false
+discoverer: Jacob West-Roberts (@jwestrob)
+discovered_date: '2026-12-12'
+viewer: data-plot
+images:
+  cutout: null
+  cutout_label: Live archival sky plate centered on HD 107693 (G = 8.62)
+  fov_arcsec: 60
+  survey: auto
+  blink_surveys:
+  - dss2
+  - unwise
+  scale_label: null
+  figure: findings/assets/hd-107693-zeta-aurigae-giant-eclipse/figure.webp
+  figure_caption: 'Left: 2021 Sector 37 FFI ingress (blue) and 2026 Sector 101 SPOC egress (orange) phased across 26 Gaia DR4 orbits around the predicted conjunction (teal dashed line, O − C = +0.10 d). Right: Sector 101 2D SPOC TPF difference image across egress confirming the flux change centers 0.55 px from HD 107693.'
+coords:
+  ra_deg: 185.687933
+  dec_deg: -44.380779
+  epoch_mjd: null
+identifiers:
+- HD 107693
+- HIP 60372
+- TIC 22757937
+- Gaia DR4 6143750850629510272
+- Gaia DR3 6143750850629510272
+summary_rows:
+- label: orbital period
+  value: 68.62646 d
+  dim: ±0.00327 d; e = 0.0033, i = 91.6° ± 2.0°
+- label: eclipse depth
+  value: 2.48% (S101) / 2.45% (S37)
+  dim: matches Gaia DR4 G-band flux ratio (2.48%)
+- label: eclipse duration
+  value: T14 = 57.6 hr
+  dim: flat totality T23 = 41.3 hr (26 orbits stitched)
+- label: Gaia DR4 timing
+  value: O − C = +0.10 d
+  dim: stitched mid-eclipse BTJD 4101.96 vs. DR4 4101.86
+- label: component masses
+  value: 2.35 + 1.14 Msun
+  dim: Gaia DR4 AstroSpectroSB1 + nss_masses
+- label: pixel check
+  value: 0.55 px on star
+  dim: summed 60" Gaia neighbor flux = 0.72%
+viewer_data:
+  plot:
+    mode: timeseries
+    title: HD 107693 stitched 58-hour total eclipse (2021 S37 + 2026 S101)
+    x_label: Days from stitched mid-eclipse (P = 68.6265 d)
+    y_label: Relative TESS flux change (%)
+    series:
+    - label: 2021 ingress (Sector 37 FFI, +26 orbits)
+      color: '#2876be'
+      style: points
+      points:
+      - - -4.1875
+        - 0.3061
+      - - -4.1667
+        - -0.0595
+      - - -4.1458
+        - 0.0863
+      - - -4.125
+        - 0.0472
+      - - -4.1042
+        - -0.3575
+      - - -4.0833
+        - 0.2544
+      - - -4.0625
+        - 0.0052
+      - - -4.0417
+        - -0.0612
+      - - -4.0208
+        - -0.2401
+      - - -4.0
+        - 0.0878
+      - - -3.9792
+        - -0.1426
+      - - -3.9583
+        - -0.1066
+      - - -3.9375
+        - -0.0381
+      - - -3.9167
+        - 0.0781
+      - - -3.8958
+        - -0.0867
+      - - -3.875
+        - -0.2764
+      - - -3.8542
+        - -0.1701
+      - - -3.8333
+        - -0.004
+      - - -3.8125
+        - -0.2275
+      - - -3.7917
+        - -0.1126
+      - - -3.7708
+        - 0.4275
+      - - -3.75
+        - -0.0507
+      - - -3.7292
+        - -0.269
+      - - -3.7083
+        - -0.2435
+      - - -3.6875
+        - 0.1991
+      - - -3.6667
+        - -0.2589
+      - - -3.6458
+        - -0.2818
+      - - -3.625
+        - -0.0076
+      - - -3.6042
+        - 0.127
+      - - -3.5833
+        - -0.1265
+      - - -3.5625
+        - -0.2941
+      - - -3.5417
+        - -0.2036
+      - - -3.5208
+        - -0.0731
+      - - -3.5
+        - -0.0743
+      - - -3.4792
+        - -0.201
+      - - -3.4583
+        - 0.2161
+      - - -3.4375
+        - -0.1941
+      - - -3.4167
+        - -0.124
+      - - -3.3958
+        - -0.0118
+      - - -3.375
+        - -0.0307
+      - - -3.3542
+        - -0.2254
+      - - -3.3333
+        - -0.3775
+      - - -3.3125
+        - -0.0897
+      - - -3.2917
+        - 0.1244
+      - - -3.2708
+        - -0.1337
+      - - -3.25
+        - -0.2987
+      - - -3.2292
+        - -0.1169
+      - - -3.2083
+        - -0.1599
+      - - -3.1875
+        - -0.2791
+      - - -3.1667
+        - -0.3882
+      - - -3.1458
+        - 0.0077
+      - - -3.125
+        - 0.1255
+      - - -3.1042
+        - -0.3155
+      - - -3.0833
+        - -0.0887
+      - - -3.0625
+        - -0.0832
+      - - -3.0417
+        - -0.0693
+      - - -3.0208
+        - -0.1874
+      - - -3.0
+        - -0.207
+      - - -2.9792
+        - 0.3656
+      - - -2.9583
+        - -0.0135
+      - - -2.9375
+        - -0.0148
+      - - -2.9167
+        - -0.0875
+      - - -2.8958
+        - -0.069
+      - - -2.875
+        - -0.0368
+      - - -2.8542
+        - -0.4179
+      - - -2.8333
+        - 0.0688
+      - - -2.8125
+        - 0.2264
+      - - -2.7917
+        - -0.1011
+      - - -2.7708
+        - -0.1425
+      - - -2.75
+        - 0.4345
+      - - -2.7292
+        - -0.0376
+      - - -2.7083
+        - -0.1863
+      - - -2.6875
+        - -0.0203
+      - - -2.6667
+        - 0.3422
+      - - -2.6458
+        - -0.2172
+      - - -2.625
+        - -0.2156
+      - - -2.6042
+        - 0.1275
+      - - -2.5833
+        - 0.0988
+      - - -2.5625
+        - -0.0396
+      - - -2.5417
+        - 0.0286
+      - - -2.5208
+        - 0.4019
+      - - -2.5
+        - 0.0383
+      - - -2.4792
+        - -0.2263
+      - - -2.4583
+        - -0.1784
+      - - -2.4375
+        - 0.3275
+      - - -2.4167
+        - -0.1938
+      - - -2.3958
+        - -0.2477
+      - - -2.375
+        - 0.3224
+      - - -2.3542
+        - 0.0663
+      - - -2.3333
+        - -0.1018
+      - - -2.3125
+        - -0.198
+      - - -2.2917
+        - 0.541
+      - - -2.2708
+        - -0.144
+      - - -2.25
+        - -0.0908
+      - - -2.2292
+        - -0.1309
+      - - -2.2083
+        - 0.4096
+      - - -2.1875
+        - -0.049
+      - - -2.1667
+        - -0.3484
+      - - -2.1458
+        - 0.0641
+      - - -2.125
+        - 0.2014
+      - - -2.1042
+        - -0.1799
+      - - -2.0833
+        - 0.0101
+      - - -2.0625
+        - 0.2472
+      - - -2.0417
+        - -0.1869
+      - - -2.0208
+        - -0.0747
+      - - -2.0
+        - 0.1862
+      - - -1.9792
+        - 0.116
+      - - -1.9583
+        - -0.0603
+      - - -1.9375
+        - -0.1531
+      - - -1.9167
+        - 0.5216
+      - - -1.8958
+        - -0.0742
+      - - -1.875
+        - -0.2581
+      - - -1.8542
+        - 0.0492
+      - - -1.8333
+        - 0.0536
+      - - -1.8125
+        - 0.0084
+      - - -1.7917
+        - -0.0829
+      - - -1.7708
+        - 0.4035
+      - - -1.75
+        - 0.0914
+      - - -1.7292
+        - -0.0171
+      - - -1.7083
+        - 0.4049
+      - - -1.6875
+        - 0.1268
+      - - -1.6667
+        - -0.1686
+      - - -1.6458
+        - 0.038
+      - - -1.625
+        - 0.2546
+      - - -1.6042
+        - 0.3235
+      - - -1.5833
+        - -0.3202
+      - - -1.5625
+        - 0.5081
+      - - -1.5417
+        - -0.0139
+      - - -1.5208
+        - 0.2138
+      - - -1.5
+        - 0.0161
+      - - -1.4792
+        - 0.1204
+      - - -1.4583
+        - 0.1591
+      - - -1.4375
+        - -0.1149
+      - - -1.4167
+        - 0.1744
+      - - -1.3958
+        - 0.1563
+      - - -1.375
+        - -0.1498
+      - - -1.3542
+        - 0.0158
+      - - -1.3333
+        - 0.3542
+      - - -1.3125
+        - -0.0921
+      - - -1.2917
+        - -0.0319
+      - - -1.2708
+        - 0.3645
+      - - -1.25
+        - 0.0977
+      - - -1.2292
+        - -0.2036
+      - - -1.2083
+        - -0.2372
+      - - -1.1875
+        - -0.7023
+      - - -1.1667
+        - -1.0282
+      - - -1.1458
+        - -1.2402
+      - - -1.125
+        - -1.0827
+      - - -1.1042
+        - -1.8554
+      - - -1.0833
+        - -2.4216
+      - - -1.0625
+        - -1.718
+      - - -1.0417
+        - -2.282
+      - - -1.0208
+        - -2.6176
+      - - -1.0
+        - -2.7021
+      - - -0.9792
+        - -2.5535
+      - - -0.9583
+        - -2.7098
+      - - -0.9375
+        - -2.6399
+      - - -0.9167
+        - -2.5179
+      - - -0.8958
+        - -2.7686
+      - - -0.875
+        - -2.7946
+      - - -0.8542
+        - -2.3742
+      - - -0.8333
+        - -2.4388
+      - - -0.8125
+        - -2.6484
+      - - -0.7917
+        - -2.0236
+      - - -0.7708
+        - -2.5083
+      - - -0.75
+        - -2.3099
+      - - -0.7292
+        - -2.3622
+      - - -0.7083
+        - -2.6416
+      - - -0.6875
+        - -2.4702
+      - - -0.6667
+        - -2.4517
+      - - -0.6458
+        - -2.6539
+      - - -0.625
+        - -2.3267
+      - - -0.6042
+        - -2.2137
+      - - -0.5833
+        - -2.7338
+      - - -0.5625
+        - -2.3747
+      - - -0.5417
+        - -2.3713
+      - - -0.5208
+        - -2.506
+      - - -0.5
+        - -2.4476
+      - - -0.4792
+        - -2.3096
+      - - -0.4583
+        - -2.603
+    - label: 2026 egress (Sector 101 SPOC)
+      color: '#db693b'
+      style: points
+      points:
+      - - -0.8125
+        - -2.8912
+      - - -0.7917
+        - -2.8468
+      - - -0.7708
+        - -2.7476
+      - - -0.75
+        - -2.6273
+      - - -0.7292
+        - -2.6025
+      - - -0.7083
+        - -2.5257
+      - - -0.6875
+        - -2.4945
+      - - -0.6667
+        - -2.4862
+      - - -0.6458
+        - -2.4788
+      - - -0.625
+        - -2.4263
+      - - -0.6042
+        - -2.423
+      - - -0.5833
+        - -2.4472
+      - - -0.5625
+        - -2.4363
+      - - -0.5417
+        - -2.4147
+      - - -0.5208
+        - -2.4258
+      - - -0.5
+        - -2.4469
+      - - -0.4792
+        - -2.4519
+      - - -0.4583
+        - -2.4275
+      - - -0.4375
+        - -2.4734
+      - - -0.4167
+        - -2.4646
+      - - -0.3958
+        - -2.4519
+      - - -0.375
+        - -2.4101
+      - - -0.3542
+        - -2.3696
+      - - -0.3333
+        - -2.3789
+      - - -0.3125
+        - -2.3714
+      - - -0.2917
+        - -2.3701
+      - - -0.2708
+        - -2.3425
+      - - -0.25
+        - -2.3718
+      - - -0.2292
+        - -2.4101
+      - - -0.2083
+        - -2.4334
+      - - -0.1875
+        - -2.4051
+      - - -0.1667
+        - -2.4178
+      - - -0.1458
+        - -2.4135
+      - - -0.125
+        - -2.4209
+      - - -0.1042
+        - -2.4676
+      - - -0.0833
+        - -2.4674
+      - - -0.0625
+        - -2.424
+      - - -0.0417
+        - -2.4202
+      - - -0.0208
+        - -2.4462
+      - - -0.0
+        - -2.4335
+      - - 0.0208
+        - -2.467
+      - - 0.0417
+        - -2.451
+      - - 0.0625
+        - -2.4565
+      - - 0.0833
+        - -2.4953
+      - - 0.1042
+        - -2.4773
+      - - 0.125
+        - -2.452
+      - - 0.1458
+        - -2.4764
+      - - 0.1667
+        - -2.4596
+      - - 0.1875
+        - -2.4656
+      - - 0.2083
+        - -2.5385
+      - - 0.2292
+        - -2.4841
+      - - 0.25
+        - -2.4832
+      - - 0.2708
+        - -2.5129
+      - - 0.2917
+        - -2.5596
+      - - 0.3125
+        - -2.5377
+      - - 0.3333
+        - -2.5249
+      - - 0.3542
+        - -2.5247
+      - - 0.375
+        - -2.5377
+      - - 0.3958
+        - -2.4949
+      - - 0.4167
+        - -2.5194
+      - - 0.4375
+        - -2.524
+      - - 0.4583
+        - -2.5272
+      - - 0.4792
+        - -2.5357
+      - - 0.5
+        - -2.5315
+      - - 0.5208
+        - -2.5334
+      - - 0.5417
+        - -2.5316
+      - - 0.5625
+        - -2.5313
+      - - 0.5833
+        - -2.5427
+      - - 0.6042
+        - -2.5658
+      - - 0.625
+        - -2.5313
+      - - 0.6458
+        - -2.525
+      - - 0.6667
+        - -2.5325
+      - - 0.6875
+        - -2.5135
+      - - 0.7083
+        - -2.5501
+      - - 0.7292
+        - -2.5663
+      - - 0.75
+        - -2.5873
+      - - 0.7708
+        - -2.588
+      - - 0.7917
+        - -2.5766
+      - - 0.8125
+        - -2.5957
+      - - 0.8333
+        - -2.5924
+      - - 0.8542
+        - -2.5178
+      - - 0.875
+        - -2.5393
+      - - 0.8958
+        - -2.5542
+      - - 0.9167
+        - -2.5251
+      - - 0.9375
+        - -2.5941
+      - - 0.9583
+        - -2.6028
+      - - 0.9792
+        - -2.5617
+      - - 1.0
+        - -2.5994
+      - - 1.0208
+        - -2.4763
+      - - 1.0417
+        - -2.2972
+      - - 1.0625
+        - -2.1129
+      - - 1.0833
+        - -1.8535
+      - - 1.1042
+        - -1.5595
+      - - 1.125
+        - -1.2386
+      - - 1.1458
+        - -0.9681
+      - - 1.1667
+        - -0.619
+      - - 1.1875
+        - -0.3758
+      - - 1.2083
+        - -0.1274
+      - - 1.2292
+        - 0.098
+      - - 1.25
+        - 0.1508
+      - - 1.2708
+        - 0.19
+      - - 1.2917
+        - 0.2359
+      - - 1.3125
+        - 0.1955
+      - - 1.3333
+        - 0.2281
+      - - 1.3542
+        - 0.2756
+      - - 1.375
+        - 0.1898
+      - - 1.3958
+        - 0.223
+      - - 1.4167
+        - 0.2544
+      - - 1.4375
+        - 0.2298
+      - - 1.4583
+        - 0.2228
+      - - 1.4792
+        - 0.2267
+      - - 1.5
+        - 0.2177
+      - - 1.5208
+        - 0.1828
+      - - 1.5417
+        - 0.2508
+      - - 1.5625
+        - 0.2557
+      - - 1.5833
+        - 0.2147
+      - - 1.6042
+        - 0.2268
+      - - 1.625
+        - 0.2371
+      - - 1.6458
+        - 0.2258
+      - - 1.6667
+        - 0.2134
+      - - 1.6875
+        - 0.2152
+      - - 1.7083
+        - 0.157
+      - - 1.7292
+        - 0.1736
+      - - 1.75
+        - 0.1828
+      - - 1.7708
+        - 0.1547
+      - - 1.7917
+        - 0.1618
+      - - 1.8125
+        - 0.1272
+      - - 1.8333
+        - 0.1774
+      - - 1.8542
+        - 0.1932
+      - - 1.875
+        - 0.2004
+      - - 1.8958
+        - 0.1446
+      - - 1.9167
+        - 0.1522
+      - - 1.9375
+        - 0.2077
+      - - 1.9583
+        - 0.176
+      - - 1.9792
+        - 0.178
+      - - 2.0
+        - 0.1971
+      - - 2.0208
+        - 0.1909
+      - - 2.0417
+        - 0.1548
+      - - 2.0625
+        - 0.1985
+      - - 2.0833
+        - 0.1743
+      - - 2.1042
+        - 0.1516
+      - - 2.125
+        - 0.144
+      - - 2.1458
+        - 0.0745
+      - - 2.1667
+        - 0.0748
+      - - 2.1875
+        - 0.1441
+      - - 2.2083
+        - 0.1328
+      - - 2.2292
+        - 0.1454
+      - - 2.25
+        - 0.1582
+      - - 2.2708
+        - 0.1148
+      - - 2.2917
+        - 0.132
+      - - 2.3125
+        - 0.1469
+      - - 2.3333
+        - 0.1298
+      - - 2.3542
+        - 0.1323
+      - - 2.375
+        - 0.1546
+      - - 2.3958
+        - 0.1463
+      - - 2.4167
+        - 0.1325
+      - - 2.4375
+        - 0.1427
+      - - 2.4583
+        - 0.1145
+      - - 2.4792
+        - 0.1317
+      - - 2.5
+        - 0.1272
+      - - 2.5208
+        - 0.1486
+      - - 2.5417
+        - 0.1643
+      - - 2.5625
+        - 0.1351
+      - - 2.5833
+        - 0.102
+      - - 2.6042
+        - 0.0921
+      - - 2.625
+        - 0.0747
+      - - 2.6458
+        - 0.0887
+      - - 2.6667
+        - 0.1018
+      - - 2.6875
+        - 0.0875
+      - - 2.7083
+        - 0.0816
+      - - 2.7292
+        - 0.1183
+      - - 2.75
+        - 0.0862
+      - - 2.7708
+        - 0.0999
+      - - 2.7917
+        - 0.1208
+      - - 2.8125
+        - 0.0675
+      - - 2.8333
+        - 0.0636
+      - - 2.8542
+        - 0.1275
+      - - 2.875
+        - 0.0805
+      - - 2.8958
+        - 0.0926
+      - - 2.9167
+        - 0.1349
+      - - 2.9375
+        - 0.1049
+      - - 2.9583
+        - 0.0869
+      - - 2.9792
+        - 0.0722
+      - - 3.0
+        - 0.0401
+      - - 3.0208
+        - 0.0275
+      - - 3.0417
+        - 0.0577
+      - - 3.0625
+        - 0.0439
+      - - 3.0833
+        - 0.0623
+      - - 3.1042
+        - 0.0895
+      - - 3.125
+        - 0.0506
+      - - 3.1458
+        - -0.0051
+      - - 3.1667
+        - 0.0693
+      - - 3.1875
+        - 0.0246
+      - - 3.2083
+        - 0.0007
+      - - 3.2292
+        - 0.1002
+      - - 3.25
+        - 0.0762
+      - - 3.2708
+        - 0.0581
+      - - 3.2917
+        - 0.0926
+      - - 3.3125
+        - 0.0628
+      - - 3.3333
+        - 0.0557
+      - - 3.3542
+        - 0.0956
+      - - 3.375
+        - 0.0257
+      - - 3.3958
+        - -0.0277
+      - - 3.4167
+        - 0.0706
+      - - 3.4375
+        - -0.0114
+      - - 3.4583
+        - 0.0245
+      - - 3.4792
+        - -0.0024
+      - - 3.5
+        - -0.0302
+      - - 3.5208
+        - -0.0268
+      - - 3.5417
+        - 0.019
+      - - 3.5625
+        - -0.056
+      - - 3.5833
+        - -0.0208
+      - - 3.6042
+        - -0.0112
+      - - 3.625
+        - -0.0392
+      - - 3.6458
+        - -0.0583
+      - - 3.6667
+        - -0.0253
+      - - 3.6875
+        - -0.0357
+      - - 3.7083
+        - 0.033
+      - - 3.7292
+        - 0.0186
+      - - 3.75
+        - -0.043
+      - - 3.7708
+        - -0.0353
+      - - 3.7917
+        - -0.0101
+      - - 3.8125
+        - 0.016
+      - - 3.8333
+        - -0.0096
+      - - 3.8542
+        - -0.0199
+      - - 3.875
+        - -0.0565
+      - - 3.8958
+        - -0.0232
+      - - 3.9167
+        - -0.022
+      - - 3.9375
+        - -0.0683
+      - - 3.9583
+        - 0.0017
+      - - 3.9792
+        - -0.0596
+      - - 4.0
+        - -0.0186
+      - - 4.0208
+        - -0.0342
+      - - 4.0417
+        - -0.0634
+      - - 4.0625
+        - -0.0285
+      - - 4.0833
+        - -0.0593
+      - - 4.1042
+        - -0.0402
+      - - 4.125
+        - -0.016
+      - - 4.1458
+        - -0.0565
+      - - 4.1667
+        - -0.04
+      - - 4.1875
+        - -0.0088
+reproduce:
+  command: python3 findings/code/hd-107693-zeta-aurigae-giant-eclipse/analyze.py
+  files:
+  - path: findings/code/hd-107693-zeta-aurigae-giant-eclipse/analyze.py
+    label: End-to-end Gaia DR4 conjunction prediction, S37+S101 stitching, 2D TPF diff, and controls
+  - path: findings/code/hd-107693-zeta-aurigae-giant-eclipse/results.json
+    label: Machine-readable eclipse timings, durations, pixel check, and out-of-conjunction controls
+  - path: findings/code/hd-107693-zeta-aurigae-giant-eclipse/stitched_eclipse.csv
+    label: 30-minute binned S37 ingress and S101 egress flux curves
+  repo: null
+  data_inputs: Public NASA MAST TESS SPOC Sector 101 light curve + TPF, MAST TESScut FFI cutouts (Sectors 10, 37, 64), and ESA Gaia DR4 TAP.
+credit:
+  observed_by: NASA TESS (SPOC / FFI); ESA Gaia (DPAC)
+  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  found_by: Gaia DPAC published the DR4 orbital solution; Jacob West-Roberts detected the Sector 101 egress step, recovered the matching Sector 37 ingress 26 orbits earlier, and verified the eclipse localization
+data:
+  survey: TESS; Gaia
+  release: TESS SPOC (Sector 101) + FFI TESScut (Sectors 10, 37, 64); Gaia DR4
+  usage_rules: Public NASA MAST and ESA Gaia archive products; no proprietary data used.
+known_check:
+  date: '2026-12-12'
+  sources:
+  - SIMBAD TAP (exact Gaia DR4 coords; classified SB*, 13 refs, no EB*/V* classification)
+  - AAVSO VSX, GCVS, Prsa+2022, Gaia DR3 EBs, Gaia DR4 vari_eclipsing_binary & vari_classifier_result (0 hits)
+  - IJspeert+2021, IJspeert+2024, Fetherolf+2023, ASAS-SN, Rowan+2022, ATLAS, ZTF (Dec -44.4 deg outside ZTF), Czavalinga+2023, Tokovinin MSC, Kostov+2022/2024 (0 hits)
+  - ExoFOP-TESS TOI/CTOI, Zenodo API, and Skydex index + code tables (0 hits; a spurious Zenodo ID collision with an unrelated pressure-reconstruction record 22757937 was inspected and excluded)
+  result: HD 107693 is a known spectroscopic binary (SB* in SIMBAD, AstroSpectroSB1 in Gaia DR4), but no prior eclipse or eclipsing-binary report was found across any checked catalog on 2026-12-12.
+reported_to: not yet
+---
+
+## Evidence
+- **Why standard transit pipelines missed it:** No single TESS sector captured a complete U-shaped eclipse. Sector 101 starts mid-totality (`BTJD 4101.15`), holds a flat floor for 1.7 days, and rises by `+2.48%` (`PDCSAP`; `+2.81%` in `SAP_FLUX`) at `BTJD 4103.0896`. Phasing backward 26 orbits (`5.0 yr`) using Gaia DR4's `P = 68.62646 d` recovers the matching `-2.45%` ingress in Sector 37 FFI photometry (`BTJD 2316.5520`, right before an end-of-orbit Earthshine ramp).
+- **Agreement with Gaia DR4 conjunction & flux ratio:** The stitched mid-eclipse (`BTJD 4101.9648`) lands `+0.100 d` (`2.4 hr`, `0.15%` of an orbit) from Gaia DR4's independently predicted inferior conjunction (`BTJD 4101.8643`), and the eclipse depth (`2.48%` in S101, `2.45%` in S37) matches Gaia DR4's optical flux ratio (`2.48%`).
+- **2D pixel localization & neighbor light budget:** Differencing the Sector 101 SPOC Target Pixel File across egress (`BTJD 4103.5–4107.0` minus `4101.2–4102.7`) produces a positive flux monopole (`+874.6 e⁻/s` peak vs. `-99.1 e⁻/s` minimum) centered `0.545 px` from HD 107693 (`CROWDSAP = 0.9926`). The summed optical light of all `24` Gaia DR4 neighbors within 60 arcseconds (brightest `G = 14.42` at `34.0"`) is only `0.721%` — more than 3× too faint to produce the `2.48%` eclipse.
+- **Out-of-conjunction null control:** Outside eclipse, Sector 101 (22 remaining days), Sector 10 (`BTJD 1570.5–1595.7`), and Sector 64 (`BTJD 3041.1–3067.8`, both devoid of predicted conjunctions) show no comparable `~2.5%` steps or multi-day dips.
+
+![Stitched Sector 37 + Sector 101 Zeta Aurigae eclipse and 2D TPF localization](assets/hd-107693-zeta-aurigae-giant-eclipse/figure.webp)
+
+## Measured
+- **Position & brightness (Gaia DR4):** `RA = 185.687933°`, `Dec = -44.380779°`, `G = 8.621`, `BP − RP = 1.094`, parallax `1.8757 mas`.
+- **Gaia DR4 `AstroSpectroSB1` orbit:** `P = 68.626460 ± 0.003271 d`, `e = 0.0033 ± 0.0025`, `i = 91.60° ± 2.03°`, `K_1 = 25.80 ± 0.17 km/s`.
+- **Stitched eclipse timings & depths:**
+  - Sector 37 FFI ingress midpoint: `BTJD 2316.5520`, depth `2.45%` (after linear pre-ingress ramp removal across `BTJD 2312.5–2316.15`).
+  - Sector 101 SPOC egress midpoint: `BTJD 4103.0896`, depth `2.48%` (`PDCSAP`), `2.81%` (`SAP`), 10–90% egress duration `3.57 hr`.
+  - Combined across 26 orbits: `T_mid(S101) = 4101.9648 BTJD`, `FWHM = 2.250 d` (`54.0 hr`), `T_14 = 2.400 d` (`57.6 hr`), flat totality `T_23 = 1.720 d` (`41.3 hr`).
+
+## Inferred
+- **Distance & masses:** Parallax implies `d ≈ 533.1 pc`. Gaia DR4 `nss_masses` gives `m_1 = 2.355` (`[2.128, 2.585] Msun`) and `m_2 = 1.144` (`[1.080, 1.209] Msun`) with optical `G`-band flux ratio `0.0248`.
+- **Zeta Aurigae giant-occultation geometry:** Because the `~2.48%` total-eclipse depth matches the Gaia DR4 companion-to-primary optical light ratio and the eclipse exhibits a `~41 hr` flat bottom bounded by a sharp `3.6 hr` egress, the event is consistent with total occultation of a `~1.14 Msun` main-sequence star behind a `~2.36 Msun` evolved G/K giant (`R_1 ~ 10–14 Rsun` for an orbital separation of `~0.50 AU`).
+
+## Confidence
+- **Computed:** Conjunction phase alignment (`+0.10 d` over 5 years), exact depth match to Gaia DR4's independent optical flux ratio (`2.48%` vs. `2.48%`), Sector 101 2D pixel centroid (`0.545 px`), and neighbor light budget (`0.72%`).
+- **Judgment call:** The Sector 37 FFI ingress duration (`12.8 hr`) is noisier than the 2-minute SPOC egress (`3.6 hr`) due to end-of-orbit scattered light in Sector 37; capturing an uninterrupted single-epoch eclipse is needed to measure atmospheric limb asymmetry cleanly.
+
+## Left out
+- Sector 37 FFI cadences after `BTJD 2317.22` were dropped because strong end-of-orbit Earthshine swamps the 3×3 cutout aperture.
+- Sectors 99 and 100 (examined during triage; Sector 100 spans `BTJD 4074.00–4099.38` with `< 0.2%` scatter) were omitted from the stitched eclipse plot because they fall outside the primary occultation window.
+
+## Open questions
+- Observing one full uninterrupted eclipse from the ground (`G = 8.6`, next primary occultation every `68.6265 d` from `BTJD 4101.965`) in blue/UV (`B`/`U`) and red (`I`) bands would confirm the expected deeper blue eclipse depth of a hotter G/F companion and probe chromospheric absorption lines during ingress and egress.
+- Checking the opposite conjunction (`T_mid + 34.31 d`) in future high-precision photometry can search for the shallower secondary transit of the dwarf across the giant's disk.
+
+## Reproduce
+Run `python3 findings/code/hd-107693-zeta-aurigae-giant-eclipse/analyze.py` from the repository root (`numpy`, `pandas`, `astropy`, `requests`, `matplotlib`, `Pillow`). It queries ESA Gaia DR4 TAP, downloads Sector 101 SPOC LC/TPF and Sector 10/37/64 TESScut cutouts from MAST, and rebuilds `results.json`, `stitched_eclipse.csv`, and `findings/assets/hd-107693-zeta-aurigae-giant-eclipse/figure.webp`.
+
+## Corrections
