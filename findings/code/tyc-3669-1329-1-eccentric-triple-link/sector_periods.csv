@@ -1,0 +1,3 @@
+sector,prov,n_ecl,t_mid_btjd,outer_phase_mid,p_half_d,p_half_err_d,rms_min,pred_vz2_kms,pred_dpp_ppm,even_depth_pct,odd_depth_pct
+58,SPOC,83,2896.793,0.3252,0.28630414978402996,3.358977236350359e-06,1.204,-3.27,-10.92,2.092,2.088
+85,TESS-SPOC,57,3623.751,0.6063,0.2862863438929537,3.130376198516322e-06,0.88,-12.16,-40.57,2.286,2.367

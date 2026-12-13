@@ -1,0 +1,96 @@
+{
+  "target": {
+    "name": "TYC 3669-1329-1",
+    "tic": 240881302,
+    "gaia_dr4_source_id": "404926870968499072",
+    "ra_deg": 17.109932,
+    "dec_deg": 52.52445,
+    "parallax_mas": 2.3624,
+    "distance_pc": 423.3,
+    "phot_g_mean_mag": 10.547,
+    "bp_rp": 0.836
+  },
+  "gaia_dr4_outer_orbit": {
+    "solution_type": "AstroSpectroSB1",
+    "period_d": 169.80537,
+    "period_err_d": 0.05572,
+    "t_periastron_btjd": 973.714,
+    "eccentricity": 0.7021,
+    "eccentricity_err": 0.0108,
+    "inclination_deg": 107.31,
+    "arg_periastron_deg": 152.01,
+    "k1_kms": 38.84,
+    "k2_implied_kms": 37.19,
+    "significance": 69.9,
+    "gof": 1.78,
+    "m1_msun": 1.57,
+    "m2_msun": 1.639,
+    "fluxratio_pct": 5.96,
+    "nss_mass_flag": "M"
+  },
+  "gaia_dr4_eb": {
+    "period_d": 0.572612,
+    "half_period_d": 0.286306,
+    "rv_consistency_flag": 0
+  },
+  "timing_link": {
+    "n_eclipses": 140,
+    "sectors": [
+      58,
+      85
+    ],
+    "chi2_constant_period": 154.06,
+    "chi2_fixed_dr4_antiphase": 144.72,
+    "chi2_fixed_dr4_inphase_reversed": 170.76,
+    "delta_chi2_fixed_dr4": 9.34,
+    "free_scale_A": 1.769,
+    "free_scale_A_err": 0.534,
+    "f_stat": 10.99,
+    "p_value": 0.0011742581893735488,
+    "controls_beating_fixed_dr4": 38,
+    "controls_total": 200,
+    "s85_minus_s58_dpp_obs_ppm": -62.2,
+    "s85_minus_s58_dpp_err_ppm": 16.0,
+    "s85_minus_s58_dpp_sigma": -3.88,
+    "s85_minus_s58_dpp_pred_ppm": -29.6,
+    "sector_ephemerides": [
+      {
+        "sector": 58,
+        "prov": "SPOC",
+        "n_ecl": 83,
+        "t_mid_btjd": 2896.793,
+        "outer_phase_mid": 0.3252,
+        "p_half_d": 0.28630414978402996,
+        "p_half_err_d": 3.358977236350359e-06,
+        "rms_min": 1.204,
+        "pred_vz2_kms": -3.27,
+        "pred_dpp_ppm": -10.92,
+        "even_depth_pct": 2.092,
+        "odd_depth_pct": 2.088
+      },
+      {
+        "sector": 85,
+        "prov": "TESS-SPOC",
+        "n_ecl": 57,
+        "t_mid_btjd": 3623.751,
+        "outer_phase_mid": 0.6063,
+        "p_half_d": 0.2862863438929537,
+        "p_half_err_d": 3.130376198516322e-06,
+        "rms_min": 0.88,
+        "pred_vz2_kms": -12.16,
+        "pred_dpp_ppm": -40.57,
+        "even_depth_pct": 2.286,
+        "odd_depth_pct": 2.367
+      }
+    ]
+  },
+  "tpf_s58": {
+    "sep_target_px": 0.11,
+    "sep_16as_neighbor_px": 0.884,
+    "brightest_neighbor_sep_arcsec": 16.03,
+    "brightest_neighbor_g_mag": 13.45,
+    "brightest_neighbor_flux_pct": 6.93,
+    "max_loss_es": 61.3,
+    "min_diff_es": -0.3
+  }
+}
