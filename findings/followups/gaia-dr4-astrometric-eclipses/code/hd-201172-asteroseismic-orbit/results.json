@@ -1,0 +1,79 @@
+{
+  "target": {
+    "name": "HD 201172",
+    "hip": "HIP 104525",
+    "tic": 231632822,
+    "gaia_dr4_source_id": "6453022649518870912",
+    "ra_deg": 317.602372,
+    "dec_deg": -59.407791,
+    "distance_pc": 181.3,
+    "phot_g_mean_mag": 6.941,
+    "bp_rp": 0.288
+  },
+  "gaia_dr4_orbit": {
+    "period_d": 109.39626,
+    "period_err_d": 0.05126,
+    "eccentricity": 0.501,
+    "eccentricity_err": 0.058,
+    "inclination_deg": 90.96,
+    "arg_periastron_deg": 126.12,
+    "semi_major_axis_mas": 1.024,
+    "significance": 16.62,
+    "m1_msun": 2.094,
+    "gaia_m2_msun": null,
+    "gaia_m2_range_msun": [
+      0.778,
+      3.249
+    ]
+  },
+  "pulsation_timing": {
+    "sectors": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "n_5d_bins": 26,
+    "top_3_modes_cd": [
+      14.57966,
+      12.94077,
+      27.43076
+    ],
+    "top_3_amps_ppm": [
+      1214.0,
+      617.9,
+      346.1
+    ],
+    "fixed_dr4_a1_sini_s": 153.2,
+    "fixed_dr4_a1_sini_err_s": 8.3,
+    "fixed_dr4_a1_sini_au": 0.3069,
+    "fixed_dr4_chi2_null": 950.3,
+    "fixed_dr4_chi2": 163.1,
+    "fixed_dr4_F": 342.7,
+    "fixed_dr4_p": 6.954797722993281e-29,
+    "controls_beating_fixed_dr4": 2,
+    "controls_total": 200,
+    "free_fit_e": 0.574,
+    "free_fit_e_err": 0.114,
+    "free_fit_a1_s": 161.6,
+    "free_fit_a1_err_s": 16.5,
+    "free_fit_F": 83.2,
+    "free_fit_p": 1.8926014664030483e-25,
+    "mode_corr_f1_f2": 0.77,
+    "mode_corr_f1_f3": 0.936,
+    "mode_corr_f2_f3": 0.77,
+    "mass_function_msun": 0.322,
+    "mass_function_err_msun": 0.052,
+    "m2_dynamic_msun": 1.65,
+    "m2_dynamic_range_msun": [
+      1.42,
+      1.81
+    ],
+    "m2_free_fit_msun": 1.79,
+    "a1_implied_mas": 1.69
+  },
+  "tpf_s103": {
+    "sep_px": 0.083
+  }
+}
