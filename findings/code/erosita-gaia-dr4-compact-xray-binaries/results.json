@@ -1,0 +1,488 @@
+{
+  "finding_id": "erosita-gaia-dr4-compact-xray-binaries",
+  "records": [
+    {
+      "role": "tier1_discovery",
+      "erass_name": "1eRASS J160601.2-400651",
+      "label": "1eRASS J160601.2-400651",
+      "alt_name": "Gaia DR4 5996887295822366976",
+      "gaia_dr4_source_id": "5996887295822366976",
+      "ra_deg": 241.50421102,
+      "dec_deg": -40.11442579,
+      "distance_pc": 201.73618982,
+      "g_mag": 12.84756,
+      "M_G": 6.32364093,
+      "bp_rp": 1.3564415,
+      "solution_types": "OrbitalAlternative+SB1",
+      "period_d": 2.75127222,
+      "period_sb1_d": 2.75127222,
+      "period_orb_d": 2.75159553,
+      "dual_orbit_diff_sec": 27.93422579,
+      "eccentricity": 0.02142712,
+      "k1_kms": 117.41579377,
+      "incl_deg": 92.19800512,
+      "incl_err_deg": 3.2624664,
+      "significance": 55.142162,
+      "m1_msun": 0.83218926,
+      "m2_msun": 1.2678653,
+      "m2_lower_msun": 1.224093,
+      "m2_upper_msun": 1.3169395,
+      "fluxratio": 0.0202131,
+      "fluxratio_lower": -0.03237203,
+      "fluxratio_upper": 0.08664929,
+      "xray_flux_erg_s_cm2": 1.46185188e-13,
+      "xray_hard_flux_erg_s_cm2": 1.10728985e-13,
+      "xray_hard_fraction": 0.43099602,
+      "b3_over_b2": null,
+      "Lx_erg_s": 7.118392864384565e+29,
+      "tess": {
+        "product": "QLP:hlsp_qlp_tess_ffi_s0012-0000000069884655_tess_v01_llc.fits",
+        "n_points": 607,
+        "span_days": 22.97888398,
+        "amp_p5_p95": 0.04853105,
+        "min_flux_p05": 0.95985289,
+        "ls_best_period_d": 3.04480568,
+        "ls_best_power": 0.81673034,
+        "kspsap_amp_p5_p95": 0.00594305,
+        "kspsap_min_flux_p05": 0.99601726
+      },
+      "class_desc": "Ultra-massive ONe WD or low-mass NS + active K-dwarf (202 pc)"
+    },
+    {
+      "role": "tier1_discovery",
+      "erass_name": "1eRASS J092639.2-471919",
+      "label": "1eRASS J092639.2-471919",
+      "alt_name": "2MASS J09263914-4719218",
+      "gaia_dr4_source_id": "5422389996390004096",
+      "ra_deg": 141.66305629,
+      "dec_deg": -47.32272675,
+      "distance_pc": 2457.81861965,
+      "g_mag": 13.032167,
+      "M_G": 1.07941785,
+      "bp_rp": 2.7408075,
+      "solution_types": "AstroSpectroSB1",
+      "period_d": 204.90168902,
+      "period_sb1_d": 204.90168902,
+      "period_orb_d": 204.90168902,
+      "dual_orbit_diff_sec": null,
+      "eccentricity": 0.40457251,
+      "k1_kms": 27.04617154,
+      "incl_deg": 70.92248906,
+      "incl_err_deg": 4.0236654,
+      "significance": 15.796055,
+      "m1_msun": 1.6086632,
+      "m2_msun": 1.565009,
+      "m2_lower_msun": 1.3979287,
+      "m2_upper_msun": 1.7776053,
+      "fluxratio": 0.20587175,
+      "fluxratio_lower": 0.1481663,
+      "fluxratio_upper": 0.27290395,
+      "xray_flux_erg_s_cm2": 1.143674131e-12,
+      "xray_hard_flux_erg_s_cm2": 8.94633922e-13,
+      "xray_hard_fraction": 0.78224548,
+      "b3_over_b2": 3.59232722,
+      "Lx_erg_s": 8.266333299607054e+32,
+      "tess": null,
+      "class_desc": "Symbiotic X-ray binary candidate (NS twin of IGR J16194-2810, 2.46 kpc)"
+    },
+    {
+      "role": "tier1_discovery",
+      "erass_name": "1eRASS J035351.7-125506",
+      "label": "1eRASS J035351.7-125506",
+      "alt_name": "Gaia DR4 5111424640348386944",
+      "gaia_dr4_source_id": "5111424640348386944",
+      "ra_deg": 58.46624565,
+      "dec_deg": -12.91888368,
+      "distance_pc": 40.72090463,
+      "g_mag": 13.621215,
+      "M_G": 10.57212791,
+      "bp_rp": 2.6059027,
+      "solution_types": "OrbitalAlternative+SB1",
+      "period_d": 2.04976656,
+      "period_sb1_d": 2.04976656,
+      "period_orb_d": 2.04970777,
+      "dual_orbit_diff_sec": 5.07945473,
+      "eccentricity": 0.02112714,
+      "k1_kms": 104.58012486,
+      "incl_deg": 71.04121481,
+      "incl_err_deg": 3.1718144,
+      "significance": 96.809166,
+      "m1_msun": 0.28818253,
+      "m2_msun": 0.61736465,
+      "m2_lower_msun": 0.5925064,
+      "m2_upper_msun": 0.6449017,
+      "fluxratio": 0.05885662,
+      "fluxratio_lower": 0.02454486,
+      "fluxratio_upper": 0.09830806,
+      "xray_flux_erg_s_cm2": 2.15536573e-13,
+      "xray_hard_flux_erg_s_cm2": 0.0,
+      "xray_hard_fraction": 0.0,
+      "b3_over_b2": null,
+      "Lx_erg_s": 4.276286189868262e+28,
+      "tess": {
+        "product": "QLP:hlsp_qlp_tess_ffi_s0005-0000000279455062_tess_v01_llc.fits",
+        "n_points": 1075,
+        "span_days": 25.3328283,
+        "amp_p5_p95": 0.01820423,
+        "min_flux_p05": 0.99182032,
+        "ls_best_period_d": 2.33489747,
+        "ls_best_power": 0.45334058,
+        "kspsap_amp_p5_p95": 0.00426143,
+        "kspsap_min_flux_p05": 0.99576226
+      },
+      "class_desc": "Post-common-envelope dark CO white dwarf + active M-dwarf (40.7 pc)"
+    },
+    {
+      "role": "tier1_discovery",
+      "erass_name": "1eRASS J111212.6-523943",
+      "label": "1eRASS J111212.6-523943",
+      "alt_name": "HD 97448",
+      "gaia_dr4_source_id": "5347712609748531200",
+      "ra_deg": 168.05272696,
+      "dec_deg": -52.66203958,
+      "distance_pc": 358.82647559,
+      "g_mag": 8.647218,
+      "M_G": 0.8727956,
+      "bp_rp": 1.2817969,
+      "solution_types": "Orbital+SB1",
+      "period_d": 18.72658596,
+      "period_sb1_d": 18.72658596,
+      "period_orb_d": 18.73074671,
+      "dual_orbit_diff_sec": 359.48805554,
+      "eccentricity": 0.01851566,
+      "k1_kms": 51.34293957,
+      "incl_deg": 105.8109873,
+      "incl_err_deg": 2.8606374,
+      "significance": 177.55254,
+      "m1_msun": 1.0425462,
+      "m2_msun": 1.1090282,
+      "m2_lower_msun": 1.0268652,
+      "m2_upper_msun": 1.192512,
+      "fluxratio": 0.05341424,
+      "fluxratio_lower": 0.02681181,
+      "fluxratio_upper": 0.08233219,
+      "xray_flux_erg_s_cm2": 2.409097986e-12,
+      "xray_hard_flux_erg_s_cm2": 5.66115243e-13,
+      "xray_hard_fraction": 0.23499054,
+      "b3_over_b2": 0.37490693,
+      "Lx_erg_s": 3.7113710673613355e+31,
+      "tess": {
+        "product": "QLP:hlsp_qlp_tess_ffi_s0063-0000000081788977_tess_v01_llc.fits",
+        "n_points": 10478,
+        "span_days": 25.09767525,
+        "amp_p5_p95": 0.029675,
+        "min_flux_p05": 0.98232418,
+        "ls_best_period_d": 9.15378982,
+        "ls_best_power": 0.71545255
+      },
+      "class_desc": "Dark massive white dwarf + tidally distorted hard-X-ray giant (359 pc)"
+    },
+    {
+      "role": "positive_control",
+      "erass_name": "1eRASS J161933.3-280738",
+      "label": "IGR J16194-2810",
+      "alt_name": "1eRASS J161933.3-280738",
+      "gaia_dr4_source_id": "6039227323926220544",
+      "ra_deg": 244.88892509,
+      "dec_deg": -28.12777605,
+      "distance_pc": 2315.37830679,
+      "g_mag": 11.454838,
+      "M_G": -0.3682718,
+      "bp_rp": 2.761468,
+      "solution_types": "SB1",
+      "period_d": 192.53884183,
+      "period_sb1_d": 192.53884183,
+      "period_orb_d": null,
+      "dual_orbit_diff_sec": null,
+      "eccentricity": 0.02681759,
+      "k1_kms": 27.09129485,
+      "incl_deg": null,
+      "incl_err_deg": null,
+      "significance": 93.500374,
+      "m1_msun": 1.0649973,
+      "m2_msun": null,
+      "m2_lower_msun": 1.277805,
+      "m2_upper_msun": null,
+      "fluxratio": null,
+      "fluxratio_lower": null,
+      "fluxratio_upper": null,
+      "xray_flux_erg_s_cm2": 2.7442874589e-12,
+      "xray_hard_flux_erg_s_cm2": 1.78972624e-12,
+      "xray_hard_fraction": 0.65216427,
+      "b3_over_b2": 1.90713643,
+      "Lx_erg_s": 1.7602910272394952e+33,
+      "tess": null,
+      "class_desc": "Confirmed neutron-star symbiotic X-ray binary (positive control)"
+    },
+    {
+      "role": "rejected_triple_control",
+      "erass_name": "1eRASS J151934.7-141629",
+      "label": "1eRASS J151934.7-141629",
+      "alt_name": "TYC 5606-953-1",
+      "gaia_dr4_source_id": "6308107498013839360",
+      "ra_deg": 229.8955812,
+      "dec_deg": -14.27413987,
+      "distance_pc": 142.62346209,
+      "g_mag": 10.63387,
+      "M_G": 4.86291513,
+      "bp_rp": 1.1081982,
+      "solution_types": "AstroSpectroSB1+OrbitalAlternative",
+      "period_d": 2393.63840827,
+      "period_sb1_d": 2393.63840827,
+      "period_orb_d": 2393.63840827,
+      "dual_orbit_diff_sec": 0.0,
+      "eccentricity": 0.36808345,
+      "k1_kms": 11.93043139,
+      "incl_deg": 60.62905184,
+      "incl_err_deg": 0.59973973,
+      "significance": 51.755966,
+      "m1_msun": 1.0974079,
+      "m2_msun": 1.5182064,
+      "m2_lower_msun": 1.3887764,
+      "m2_upper_msun": 1.6474863,
+      "fluxratio": 0.11767914,
+      "fluxratio_lower": 0.0860602,
+      "fluxratio_upper": 0.1493378,
+      "xray_flux_erg_s_cm2": 1.23376759e-13,
+      "xray_hard_flux_erg_s_cm2": 0.0,
+      "xray_hard_fraction": 0.0,
+      "b3_over_b2": null,
+      "Lx_erg_s": 3.002798987439264e+29,
+      "tess": {
+        "product": "QLP:hlsp_qlp_tess_ffi_s0091-0000000308378173_tess_v01_llc.fits",
+        "n_points": 7622,
+        "span_days": 24.78785437,
+        "amp_p5_p95": 0.00633169,
+        "min_flux_p05": 0.99548247,
+        "ls_best_period_d": 1.83935605,
+        "ls_best_power": 0.67412755
+      },
+      "class_desc": "Rejected inner K+K hierarchical triple (1.839 d TESS modulation)"
+    }
+  ],
+  "viewer_series": {
+    "tier1_compact_binaries": [
+      [
+        1.268,
+        0.0202
+      ],
+      [
+        1.565,
+        0.2059
+      ],
+      [
+        0.617,
+        0.0589
+      ],
+      [
+        1.109,
+        0.0534
+      ]
+    ],
+    "single_ms_prediction": [
+      [
+        0.45,
+        0.0786
+      ],
+      [
+        0.467,
+        0.0909
+      ],
+      [
+        0.483,
+        0.1045
+      ],
+      [
+        0.5,
+        0.1197
+      ],
+      [
+        0.517,
+        0.1365
+      ],
+      [
+        0.533,
+        0.155
+      ],
+      [
+        0.55,
+        0.1753
+      ],
+      [
+        0.567,
+        0.1975
+      ],
+      [
+        0.583,
+        0.2218
+      ],
+      [
+        0.6,
+        0.2483
+      ],
+      [
+        0.617,
+        0.277
+      ],
+      [
+        0.633,
+        0.3082
+      ],
+      [
+        0.65,
+        0.342
+      ],
+      [
+        0.667,
+        0.3784
+      ],
+      [
+        0.683,
+        0.4177
+      ],
+      [
+        0.7,
+        0.46
+      ],
+      [
+        0.717,
+        0.5054
+      ],
+      [
+        0.733,
+        0.554
+      ],
+      [
+        0.75,
+        0.6061
+      ],
+      [
+        0.767,
+        0.6618
+      ],
+      [
+        0.783,
+        0.7213
+      ],
+      [
+        0.8,
+        0.7847
+      ],
+      [
+        0.817,
+        0.8521
+      ],
+      [
+        0.833,
+        0.9238
+      ],
+      [
+        0.85,
+        1.0
+      ]
+    ],
+    "equal_mass_inner_triple": [
+      [
+        0.6,
+        0.031
+      ],
+      [
+        0.633,
+        0.0385
+      ],
+      [
+        0.667,
+        0.0473
+      ],
+      [
+        0.7,
+        0.0575
+      ],
+      [
+        0.733,
+        0.0693
+      ],
+      [
+        0.767,
+        0.0827
+      ],
+      [
+        0.8,
+        0.0981
+      ],
+      [
+        0.833,
+        0.1155
+      ],
+      [
+        0.867,
+        0.1351
+      ],
+      [
+        0.9,
+        0.1571
+      ],
+      [
+        0.933,
+        0.1817
+      ],
+      [
+        0.967,
+        0.2091
+      ],
+      [
+        1.0,
+        0.2395
+      ],
+      [
+        1.033,
+        0.273
+      ],
+      [
+        1.067,
+        0.31
+      ],
+      [
+        1.1,
+        0.3506
+      ],
+      [
+        1.133,
+        0.3951
+      ],
+      [
+        1.167,
+        0.4436
+      ],
+      [
+        1.2,
+        0.4965
+      ],
+      [
+        1.233,
+        0.5541
+      ],
+      [
+        1.267,
+        0.6164
+      ],
+      [
+        1.3,
+        0.6839
+      ],
+      [
+        1.333,
+        0.7568
+      ],
+      [
+        1.367,
+        0.8354
+      ],
+      [
+        1.4,
+        0.9199
+      ]
+    ]
+  },
+  "figure_bytes": 141274
+}
