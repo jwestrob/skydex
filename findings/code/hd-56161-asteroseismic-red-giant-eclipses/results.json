@@ -1,0 +1,140 @@
+{
+  "target": {
+    "name": "HD 56161",
+    "hip": "HIP 35017",
+    "nsv": "NSV 3484",
+    "tic": 98385772,
+    "gaia_dr4_source_id": "5605917350563237760",
+    "ra_deg": 108.65245,
+    "dec_deg": -30.654676,
+    "parallax_mas": 7.5345,
+    "parallax_error_mas": 0.1965,
+    "distance_pc": 132.7,
+    "phot_g_mean_mag": 6.737,
+    "bp_rp": 0.965,
+    "ruwe_dr4": 15.77,
+    "ruwe_dr3": 8.24,
+    "dr3_rv_amp_kms": 62.0,
+    "dr3_rv_transits": 28,
+    "sum_neighbor_flux_60as_pct": 0.5641
+  },
+  "eclipses": [
+    {
+      "sector": 33,
+      "source": "TESScut FFI",
+      "t0_btjd": 2207.9254229972676,
+      "t0_err_min": 0.612105052660436,
+      "depth_pct": 4.700404670425037,
+      "depth_err_pct": 0.01122199678724001,
+      "t14_hr": 20.210554622840352,
+      "t23_hr": 4.847248460528959,
+      "pixel_sep_px": 0.154,
+      "dipole_ratio": 0.0
+    },
+    {
+      "sector": 88,
+      "source": "TESScut FFI",
+      "t0_btjd": 3701.640780856592,
+      "t0_err_min": 0.31579613792527667,
+      "depth_pct": 4.92746356451825,
+      "depth_err_pct": 0.006126366968807292,
+      "t14_hr": 20.428504022367644,
+      "t23_hr": 4.993969420781651,
+      "pixel_sep_px": 0.116,
+      "dipole_ratio": 0.0001
+    },
+    {
+      "sector": 108,
+      "source": "SPOC 2-min SAP",
+      "t0_btjd": 4299.082869294775,
+      "t0_err_min": 0.260199765899583,
+      "depth_pct": 4.8139316405619645,
+      "depth_err_pct": 0.005018970802414077,
+      "t14_hr": 20.386756190381533,
+      "t23_hr": 4.935930958310859,
+      "pixel_sep_px": 0.12,
+      "dipole_ratio": 0.0007
+    }
+  ],
+  "intervals": {
+    "dt_s33_to_s88_d": 1493.71536,
+    "dt_s88_to_s108_d": 597.44209,
+    "ratio": 2.50018,
+    "baseline_yr": 5.73
+  },
+  "allowed_periods": [
+    {
+      "n_s88_s108": 2,
+      "n_s33_s88": 5,
+      "period_d": 298.72104,
+      "s33_etv_min": -158.6,
+      "conflicting_flat_sectors": [],
+      "allowed": 1
+    },
+    {
+      "n_s88_s108": 4,
+      "n_s33_s88": 10,
+      "period_d": 149.36052,
+      "s33_etv_min": -158.6,
+      "conflicting_flat_sectors": [],
+      "allowed": 1
+    }
+  ],
+  "flat_control_sectors": [
+    {
+      "sector": 7,
+      "source": "TESScut",
+      "t_start": 1491.66,
+      "t_end": 1516.08,
+      "max_drop_pct": 0.1
+    },
+    {
+      "sector": 34,
+      "source": "TESScut",
+      "t_start": 2228.76,
+      "t_end": 2254.06,
+      "max_drop_pct": 0.55
+    },
+    {
+      "sector": 61,
+      "source": "TESScut",
+      "t_start": 2962.8,
+      "t_end": 2988.23,
+      "max_drop_pct": 0.36
+    },
+    {
+      "sector": 87,
+      "source": "TESScut",
+      "t_start": 3663.05,
+      "t_end": 3689.94,
+      "max_drop_pct": 0.44
+    },
+    {
+      "sector": 109,
+      "source": "SPOC",
+      "t_start": 4318.56,
+      "t_end": 4345.28,
+      "max_drop_pct": 0.09
+    },
+    {
+      "sector": 110,
+      "source": "TESScut",
+      "t_start": 4345.5,
+      "t_end": 4370.67,
+      "max_drop_pct": 0.32
+    },
+    {
+      "sector": 111,
+      "source": "TESScut",
+      "t_start": 4370.89,
+      "t_end": 4377.7,
+      "max_drop_pct": 99.04
+    }
+  ],
+  "asteroseismology": {
+    "n_spoc_sectors": 2,
+    "nu_max_uhz": 127.2,
+    "power_excess_ratio": 3.6,
+    "seismic_logg": 3.01
+  }
+}
