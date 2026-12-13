@@ -1,0 +1,664 @@
+---
+parent: two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly
+id: bd09-2310-3body-etv-confirmation
+title: 6.1-year TESS eclipse timings dynamically confirm BD-09 2310 as a bound 3-body triple
+kind: follow-up
+author: Jacob West-Roberts (@jwestrob)
+date: '2026-12-12'
+summary: 200 TESS eclipse timings (2019–2025) confirm BD-09 2310's 16.3-hr binary is gravitationally bound to Gaia DR4's 58.81-d orbit (fixed-orbit χ² 3702→1050, F=247, p=2.4e-54; 0/200 control orbits match).
+reproduce:
+  command: python3 findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/code/bd09-2310-3body-etv-confirmation/analyze.py
+  files:
+  - path: findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/code/bd09-2310-3body-etv-confirmation/analyze.py
+    label: End-to-end 4-sector TESS eclipse timing, fixed Gaia DR4 Borkovits fit, S34 TPF check, and controls
+  - path: findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/code/bd09-2310-3body-etv-confirmation/results.json
+    label: Machine-readable ETV fit statistics and control outcomes
+  - path: findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/code/bd09-2310-3body-etv-confirmation/etvs_4sector.csv
+    label: All 200 measured primary and secondary eclipse midtimes (Sectors 7, 34, 61, 88)
+  data_inputs: Public NASA MAST TESS light curves (S7 QLP, S34 SPOC LC+TPF, S61 TESS-SPOC, S88 TESScut) and ESA Gaia DR4 TAP.
+plot:
+  mode: phase
+  title: 'BD-09 2310: 6.1-year eclipse timings folded on fixed Gaia DR4 58.81-d orbit'
+  x_label: Outer orbital phase relative to Gaia DR4 periastron
+  y_label: Eclipse arrival time offset (min)
+  series:
+  - label: 2019 & 2023 (S7, S61 apastron)
+    color: '#94a3b8'
+    style: points
+    points:
+    - - 0.4403
+      - 2.478
+      - 0.518
+    - - 0.4461
+      - 3.906
+      - 0.561
+    - - 0.4519
+      - 2.692
+      - 0.502
+    - - 0.4577
+      - 4.907
+      - 0.56
+    - - 0.4634
+      - 3.578
+      - 0.526
+    - - 0.4692
+      - 5.12
+      - 0.587
+    - - 0.475
+      - 1.681
+      - 0.61
+    - - 0.4807
+      - 3.322
+      - 0.553
+    - - 0.4865
+      - 3.713
+      - 0.607
+    - - 0.4923
+      - 4.493
+      - 0.556
+    - - 0.4981
+      - 3.079
+      - 0.496
+    - - 0.5039
+      - 5.001
+      - 0.56
+    - - 0.5096
+      - 3.579
+      - 0.585
+    - - 0.5154
+      - 4.45
+      - 0.535
+    - - 0.5212
+      - 2.216
+      - 0.482
+    - - 0.527
+      - 4.784
+      - 0.582
+    - - 0.5385
+      - 3.629
+      - 0.545
+    - - 0.5443
+      - 1.932
+      - 0.566
+    - - 0.55
+      - 2.818
+      - 0.605
+    - - 0.5558
+      - 1.218
+      - 0.514
+    - - 0.5616
+      - 3.636
+      - 0.53
+    - - 0.5673
+      - 1.198
+      - 0.58
+    - - 0.5731
+      - 3.332
+      - 0.507
+    - - 0.5789
+      - 1.61
+      - 0.493
+    - - 0.5847
+      - 3.703
+      - 0.543
+    - - 0.5905
+      - 2.255
+      - 0.545
+    - - 0.5962
+      - 2.499
+      - 0.541
+    - - 0.602
+      - 1.467
+      - 0.511
+    - - 0.6078
+      - 2.518
+      - 0.526
+    - - 0.6135
+      - 1.323
+      - 0.513
+    - - 0.6193
+      - 3.059
+      - 0.515
+    - - 0.6251
+      - 1.328
+      - 0.527
+    - - -0.3402
+      - 3.301
+      - 0.62
+    - - -0.3345
+      - 3.07
+      - 0.554
+    - - -0.3287
+      - 0.238
+      - 0.618
+    - - -0.3229
+      - 1.276
+      - 0.58
+    - - -0.3172
+      - 1.471
+      - 0.478
+    - - -0.3114
+      - 2.734
+      - 0.6
+    - - -0.3056
+      - 0.945
+      - 0.504
+    - - -0.2998
+      - 2.664
+      - 0.572
+    - - -0.2941
+      - 1.162
+      - 0.461
+    - - -0.2883
+      - 1.195
+      - 0.525
+    - - -0.2825
+      - 0.764
+      - 0.62
+    - - -0.2767
+      - 1.843
+      - 0.484
+    - - -0.271
+      - -0.554
+      - 0.644
+    - - -0.2652
+      - 1.878
+      - 0.421
+    - - -0.2594
+      - 0.378
+      - 0.637
+    - - -0.2537
+      - 0.227
+      - 0.608
+    - - -0.2479
+      - -0.285
+      - 0.487
+    - - -0.2421
+      - 1.874
+      - 0.578
+    - - -0.2363
+      - -0.94
+      - 0.639
+    - - -0.2306
+      - 1.732
+      - 0.517
+    - - -0.2248
+      - -0.265
+      - 0.582
+    - - -0.219
+      - 1.962
+      - 0.589
+    - - -0.2132
+      - -0.46
+      - 0.579
+    - - -0.2075
+      - 1.763
+      - 0.718
+    - - -0.2017
+      - -0.859
+      - 0.609
+    - - -0.1959
+      - 1.123
+      - 0.556
+    - - -0.1902
+      - -1.493
+      - 0.669
+    - - -0.1844
+      - -0.368
+      - 0.508
+    - - -0.1786
+      - 0.173
+      - 0.553
+    - - -0.1728
+      - 1.495
+      - 0.671
+    - - -0.1671
+      - -1.128
+      - 0.545
+    - - -0.1613
+      - -0.524
+      - 0.55
+    - - -0.1555
+      - -4.038
+      - 0.658
+  - label: 2021 periastron (S34 SPOC)
+    color: '#2876be'
+    style: points
+    points:
+    - - -0.0556
+      - -0.639
+      - 0.395
+    - - -0.0498
+      - -2.628
+      - 0.438
+    - - -0.044
+      - -1.407
+      - 0.444
+    - - -0.0383
+      - -2.716
+      - 0.441
+    - - -0.0325
+      - -1.403
+      - 0.458
+    - - -0.0267
+      - -2.17
+      - 0.449
+    - - -0.0209
+      - -1.309
+      - 0.433
+    - - -0.0152
+      - -3.162
+      - 0.445
+    - - -0.0094
+      - -0.371
+      - 0.409
+    - - -0.0036
+      - -3.355
+      - 0.491
+    - - 0.0022
+      - -0.684
+      - 0.448
+    - - 0.0079
+      - -1.94
+      - 0.385
+    - - 0.0137
+      - 0.123
+      - 0.416
+    - - 0.0195
+      - -0.436
+      - 0.475
+    - - 0.0253
+      - 0.938
+      - 0.411
+    - - 0.031
+      - -0.692
+      - 0.469
+    - - 0.0368
+      - 0.97
+      - 0.452
+    - - 0.0426
+      - 0.315
+      - 0.441
+    - - 0.0484
+      - 1.138
+      - 0.418
+    - - 0.0541
+      - 0.311
+      - 0.486
+    - - 0.0599
+      - 2.556
+      - 0.392
+    - - 0.0657
+      - 0.88
+      - 0.463
+    - - 0.0715
+      - 2.124
+      - 0.389
+    - - 0.0772
+      - 0.063
+      - 0.441
+    - - 0.083
+      - 2.879
+      - 0.395
+    - - 0.0888
+      - -0.218
+      - 0.461
+    - - 0.0946
+      - 2.927
+      - 0.394
+    - - 0.1003
+      - 0.238
+      - 0.468
+    - - 0.1061
+      - 2.644
+      - 0.414
+    - - 0.1119
+      - 0.293
+      - 0.535
+    - - 0.1177
+      - 2.511
+      - 0.449
+    - - 0.1234
+      - 0.293
+      - 0.482
+    - - 0.1292
+      - 2.629
+      - 0.47
+    - - 0.135
+      - 2.695
+      - 0.495
+    - - 0.1408
+      - 3.514
+      - 0.411
+    - - 0.1755
+      - 4.749
+      - 0.441
+    - - 0.1812
+      - 1.522
+      - 0.468
+    - - 0.187
+      - 4.337
+      - 0.411
+    - - 0.1928
+      - 2.82
+      - 0.485
+    - - 0.1986
+      - 3.974
+      - 0.427
+    - - 0.2043
+      - 2.853
+      - 0.489
+    - - 0.2101
+      - 4.544
+      - 0.407
+    - - 0.2158
+      - 1.601
+      - 0.492
+    - - 0.2216
+      - 3.65
+      - 0.436
+    - - 0.2274
+      - 2.86
+      - 0.481
+    - - 0.2332
+      - 4.431
+      - 0.371
+    - - 0.2389
+      - 2.175
+      - 0.45
+    - - 0.2448
+      - 4.992
+      - 0.472
+    - - 0.2505
+      - 2.14
+      - 0.478
+    - - 0.2563
+      - 5.332
+      - 0.39
+    - - 0.262
+      - 2.435
+      - 0.496
+    - - 0.2678
+      - 3.644
+      - 0.447
+    - - 0.2736
+      - 2.607
+      - 0.424
+    - - 0.2794
+      - 5.542
+      - 0.449
+    - - 0.2851
+      - 2.292
+      - 0.436
+    - - 0.291
+      - 5.666
+      - 0.488
+    - - 0.2967
+      - 1.609
+      - 0.455
+    - - 0.3025
+      - 5.255
+      - 0.474
+    - - 0.3082
+      - 2.422
+      - 0.46
+    - - 0.314
+      - 3.859
+      - 0.412
+    - - 0.3198
+      - 1.633
+      - 0.492
+    - - 0.3256
+      - 5.625
+      - 0.514
+    - - 0.3313
+      - 3.186
+      - 0.481
+    - - 0.3371
+      - 4.847
+      - 0.399
+    - - 0.3429
+      - 3.136
+      - 0.498
+    - - 0.3487
+      - 3.833
+      - 0.398
+    - - 0.3545
+      - 3.834
+      - 0.479
+    - - 0.3602
+      - 2.788
+      - 0.507
+    - - 0.366
+      - 1.316
+      - 0.437
+  - label: 2025 periastron (S88, +25 orbits)
+    color: '#db693b'
+    style: points
+    points:
+    - - -0.1563
+      - -2.54
+      - 0.582
+    - - -0.1505
+      - -0.304
+      - 0.594
+    - - -0.1447
+      - -2.777
+      - 0.605
+    - - -0.1389
+      - -0.46
+      - 0.638
+    - - -0.1332
+      - -2.242
+      - 0.611
+    - - -0.1274
+      - -0.395
+      - 0.559
+    - - -0.1216
+      - -2.647
+      - 0.543
+    - - -0.1158
+      - -1.105
+      - 0.615
+    - - -0.1101
+      - -3.69
+      - 0.603
+    - - -0.1043
+      - 0.57
+      - 0.594
+    - - -0.0927
+      - 0.502
+      - 0.663
+    - - -0.087
+      - -2.761
+      - 0.534
+    - - -0.0812
+      - 0.15
+      - 0.613
+    - - -0.0754
+      - -2.765
+      - 0.553
+    - - -0.0696
+      - -1.927
+      - 0.593
+    - - -0.0639
+      - -3.121
+      - 0.557
+    - - -0.0581
+      - -1.616
+      - 0.55
+    - - -0.0523
+      - -2.675
+      - 0.564
+    - - -0.0465
+      - -1.13
+      - 0.6
+    - - -0.0408
+      - -2.668
+      - 0.554
+    - - -0.035
+      - -0.555
+      - 0.604
+    - - -0.0292
+      - -3.513
+      - 0.571
+    - - -0.0234
+      - -1.349
+      - 0.611
+    - - -0.0177
+      - -2.507
+      - 0.544
+    - - -0.0119
+      - -0.105
+      - 0.63
+    - - -0.0061
+      - -1.931
+      - 0.535
+    - - -0.0004
+      - -2.052
+      - 0.643
+    - - 0.0054
+      - -1.324
+      - 0.589
+    - - 0.0112
+      - -1.75
+      - 0.732
+    - - 0.017
+      - -1.037
+      - 0.57
+    - - 0.0285
+      - -0.851
+      - 0.587
+    - - 0.0344
+      - 2.785
+      - 0.654
+    - - 0.0401
+      - -0.138
+      - 0.524
+    - - 0.0459
+      - 1.805
+      - 0.614
+    - - 0.0516
+      - -1.184
+      - 0.724
+    - - 0.0574
+      - 1.934
+      - 0.513
+    - - 0.0632
+      - 0.672
+      - 0.562
+    - - 0.069
+      - 3.332
+      - 0.626
+    - - 0.0747
+      - -2.039
+      - 0.632
+    - - 0.0806
+      - 3.22
+      - 0.621
+    - - 0.0863
+      - 1.306
+      - 0.578
+    - - 0.0921
+      - 3.845
+      - 0.628
+    - - 0.0979
+      - 1.176
+      - 0.58
+    - - 0.1036
+      - 2.091
+      - 0.685
+    - - 0.1094
+      - 1.542
+      - 0.584
+    - - 0.1152
+      - 4.176
+      - 0.656
+    - - 0.1209
+      - 0.336
+      - 0.817
+    - - 0.1267
+      - 1.777
+      - 0.756
+    - - 0.1325
+      - 2.12
+      - 0.595
+    - - 0.1383
+      - 4.156
+      - 0.598
+    - - 0.1441
+      - 2.973
+      - 0.547
+    - - 0.1556
+      - 2.072
+      - 0.595
+    - - 0.1614
+      - 4.799
+      - 0.597
+    - - 0.1672
+      - 1.272
+      - 0.594
+    - - 0.1729
+      - 2.812
+      - 0.738
+    - - 0.1787
+      - 1.35
+      - 0.633
+    - - 0.1845
+      - 4.939
+      - 0.606
+    - - 0.1903
+      - 2.615
+      - 0.568
+    - - 0.1961
+      - 5.626
+      - 0.676
+    - - 0.2018
+      - 2.206
+      - 0.598
+    - - 0.2076
+      - 3.978
+      - 0.621
+    - - 0.2134
+      - 3.818
+      - 0.613
+    - - 0.2192
+      - 4.8
+      - 0.585
+    - - 0.2249
+      - 2.118
+      - 0.531
+    - - 0.2307
+      - 4.104
+      - 0.796
+    - - 0.2364
+      - 1.555
+      - 0.673
+images:
+  figure: findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/assets/bd09-2310-3body-etv-confirmation/figure.webp
+  figure_caption: 'Left: 200 primary and secondary eclipse midtimes (2019–2025) folded on the fixed Gaia DR4 outer orbit (P = 58.8091 d, e = 0.5165), showing the sharp periastron kick in both 2021 and 2025 (F = 247, p = 2.4e-54). Right: Sector 34 2-minute inner eclipsing binary folded on the true 0.67918-day orbital period.'
+coords:
+  ra_deg: 119.600711
+  dec_deg: -9.926794
+evidence:
+- label: Data checked
+  value: TESS Sectors 7 (QLP), 34 (SPOC LC+TPF), 61 (TESS-SPOC), 88 (TESScut), spanning 6.1 yr + Gaia DR4 NSS
+- label: Fixed DR4 ETV fit
+  value: 'N = 200 eclipses: χ² 3702.2 → 1050.5 (F = 247.4, p = 2.44e-54); reversed sign χ² = 3702.2'
+- label: Primary / secondary split
+  value: Primary-only F = 441.5 (p = 9.5e-50); secondary-only F = 334.3 (p = 1.9e-43)
+- label: 200-orbit control & pixels
+  value: 0/200 random outer orbits beat Gaia DR4 (best χ² = 1393.3); S34 2D TPF diff 0.083 px on star
+---
+
+## Findings
+- **Context:** The parent entry notes that **BD-09 2310** (`TIC 95244521`, `Gaia DR4 3038922973781177984` — listed in El-Badry et al. 2026, `arXiv:2608.06453`, Table 6 as a surviving compact-object candidate) is *"almost certainly an eclipsing hierarchical triple (0.68-d eclipses in Gaia DR4 and TESS)."* To rule out a chance line-of-sight blend and test physical gravitational coupling directly, we timed all `200` eclipses (`102` primary, `98` secondary) on the true inner orbital period `P_in = 0.67917785 d` (`16.30 hr`; Gaia DR4 `vari_eclipsing_binary` reports the half-period alias `0.3396 d`) across four TESS sectors spanning 6.1 years (`S7` 2019, `S34` 2021, `S61` 2023, `S88` 2025, capturing two periastron passages 25 outer orbits apart).
+- **Direct 3-body timing confirmation on the fixed Gaia DR4 orbit:** Fixing `(P_out, e_out, ω_3, T_p)` strictly to Gaia DR4 (`P = 58.809121 d`, `e = 0.5165`, `ω = 87.49°`, `i = 80.80°`) and fitting only the Borkovits (2015) light-travel-time (`A_ltte`) and quadrupole periastron kick (`A_dyn`) amplitudes drops `χ²` from `3702.2` (`dof = 197`, linear null RMS `2.24 min`) to `1050.5` (`dof = 196`, RMS `1.23 min`): **`F = 247.4`, `p = 2.44e-54`**. Allowing `P_out` to vary freely recovers `P_out = 58.8108 ± 0.0367 d`, matching Gaia DR4 (`58.8091 d`) within `+0.05σ` and El-Badry et al. (2026)'s FEROS+GALAH spectroscopic orbit (`58.856 ± 0.031 d`) within `0.9σ`.
+- **Component amplitudes & mass consistency:** The fixed-orbit fit detects both the anti-phase light-travel delay (`A_ltte = 2.173 ± 0.124 min`) and the quadrupolar periastron timing kick (`A_dyn = +1.268 ± 0.083 min`, `>15σ`). Comparing `A_ltte` against Gaia DR4's `a_3 sin i / c = 1.850 min` yields a dynamical mass ratio `q_ETV = M_3 / (M_1 + M_2) = 1.18 ± 0.07` (slightly elevated above Gaia DR4's `nss_masses` `m_1 / m_2 = 0.84` due to partial covariance between `A_ltte`, `A_dyn`, and starspot timing jitter across epochs, as seen in the primary/secondary split).
+- **Controls & 2D pixel check:**
+  - *Sign reversal:* Flipping the orbital delay sign yields `χ² = 3702.2` (zero improvement over the linear null).
+  - *Primary vs. secondary split:* Fitting primary (`3.45%`) and secondary (`2.62%`) eclipses separately confirms both minima exhibit the exact same periastron kick — primary-only `χ²` drops `1898.1 → 189.6` (`F = 441.5`, `p = 9.50e-50`); secondary-only `χ²` drops `1804.1 → 222.4` (`F = 334.3`, `p = 1.85e-43`), with the excess residual scatter in the combined fit (`χ² = 1050.5` vs. `190 + 222 = 412`) reflecting a ~1-minute starspot O'Connell phase shift between 2021 and 2025.
+  - *200-orbit randomized control:* Testing `200` random outer orbits (`25–150 d`, excluding `56.8–60.8 d`) produces a best `χ² = 1393.3` (`0/200` beat Gaia DR4).
+  - *Localization:* Sector 34 SPOC 2D TPF difference imaging centers the eclipse monopole (`+168.3 / -0.5 e⁻/s`) at `0.083 px` (`1.7"`) from BD-09 2310, with total Gaia neighbor flux within `60"` of `1.14%` (brightest `G = 16.30`).
+
+![BD-09 2310 6.1-year 3-body ETVs and inner binary light curve](assets/bd09-2310-3body-etv-confirmation/figure.webp)
