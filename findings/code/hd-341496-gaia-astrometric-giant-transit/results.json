@@ -1,0 +1,92 @@
+{
+  "target": "HD 341496",
+  "tic": 310929324,
+  "gaia_dr4_source_id": "4575900183419417856",
+  "ra_deg": 270.303314,
+  "dec_deg": 20.937325,
+  "g_mag": 8.177,
+  "bp_rp": 1.132,
+  "parallax_mas": 3.1728,
+  "distance_pc": 315.2,
+  "gaia_dr4_orbit": {
+    "solution_type": "AstroSpectroSB1",
+    "period_d": 263.557743,
+    "period_err_d": 0.044684,
+    "t_periastron_btjd": 833.515,
+    "t_periastron_err_d": 0.28,
+    "eccentricity": 0.3245,
+    "eccentricity_err": 0.0019,
+    "inclination_deg": 92.21,
+    "inclination_err_deg": 0.68,
+    "arg_periastron_deg": 55.68,
+    "k1_kms": 19.39,
+    "k1_err_kms": 0.09,
+    "m1_msun": 2.041,
+    "m1_lo": 1.955,
+    "m1_hi": 2.13,
+    "m2_msun": 1.214,
+    "m2_lo": 1.184,
+    "m2_hi": 1.245,
+    "fluxratio_g": 0.0526
+  },
+  "transit_s80": {
+    "t_mid_btjd": 3482.3143,
+    "dr4_predicted_btjd": 3481.5732,
+    "dr4_predicted_err_d": 0.5678,
+    "oc_d": 0.7411,
+    "oc_sigma": 1.31,
+    "depth_pdc_pct": 2.15,
+    "depth_sap_pct": 2.02,
+    "fwhm_duration_d": 1.891,
+    "t14_duration_d": 2.214,
+    "t23_totality_d": 1.25,
+    "ingress_dur_hr": 12.0,
+    "egress_dur_hr": 11.14,
+    "r1_central_chord_rsun": 7.1,
+    "r2_central_chord_rsun": 1.98
+  },
+  "pixel_and_controls": {
+    "s80_tesscut_centroid_sep_px": 0.348,
+    "s80_tesscut_peak_pos_eps": 853.1,
+    "s80_tesscut_peak_neg_eps": -155.6,
+    "s80_crowdsap": 0.9769,
+    "n_gaia_neighbors_60arcsec": 33,
+    "brightest_neighbor_g": 14.54,
+    "brightest_neighbor_sep_arcsec": 59.7,
+    "total_neighbor_flux_pct_within_60arcsec": 0.9583,
+    "sector_controls": [
+      {
+        "sector": 40,
+        "prov": "QLP",
+        "t_min": 2390.85,
+        "t_max": 2418.8,
+        "out_of_transit_p005_pct": -0.102,
+        "out_of_transit_p995_pct": 0.102
+      },
+      {
+        "sector": 53,
+        "prov": "QLP",
+        "t_min": 2744.07,
+        "t_max": 2768.85,
+        "out_of_transit_p005_pct": -0.098,
+        "out_of_transit_p995_pct": 0.085
+      },
+      {
+        "sector": 79,
+        "prov": "TESS-SPOC",
+        "t_min": 3452.54,
+        "t_max": 3479.68,
+        "out_of_transit_p005_pct": -0.088,
+        "out_of_transit_p995_pct": 0.095
+      },
+      {
+        "sector": 80,
+        "prov": "TESS-SPOC",
+        "t_min": 3479.9,
+        "t_max": 3506.34,
+        "out_of_transit_p005_pct": -0.339,
+        "out_of_transit_p995_pct": 0.429
+      }
+    ]
+  }
+}
