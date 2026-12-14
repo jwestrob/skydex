@@ -1,0 +1,17 @@
+name,category,subclass,ra_deg,dec_deg,sep_arcsec,allwise_w1_w2,gaia_dr3_max_pm_sig,note
+WISE J055147.83-462953.6,BENCHMARK_RECOVERY,confirmed_lens,87.94935,-46.49826,0.71,1.199,,MUSE-NFM confirmed lensed quasar absent from ECLIPSE DR1
+HE 0512-3329,BENCHMARK_RECOVERY,confirmed_lens,78.54541,-33.43961,0.60,1.577,,"Published lensed quasar (Gregg+2000 z=1.569; Euclid fit 0.60"" vs 0.64"" HST) absent from ECLIPSE DR1"
+DES J040710.22-500600.9,BENCHMARK_RECOVERY,confirmed_lens,61.79282,-50.10043,1.72,1.173,,STRIDES/DES confirmed lensed quasar (z=1.515) absent from ECLIPSE DR1
+Gaia DR3 1651684065143424384,BENCHMARK_RECOVERY,confirmed_lens,268.48458,73.56468,1.92,0.853,,HST Gap Program 17308 confirmed lensed quasar absent from ECLIPSE DR1
+PS J0401-2514,BENCHMARK_RECOVERY,confirmed_lens,60.45044,-25.24392,1.38,1.049,,Pan-STARRS confirmed lensed quasar (z=1.320) absent from ECLIPSE DR1
+DES J0326-4950,BENCHMARK_RECOVERY,confirmed_lens,51.72857,-49.83375,1.64,1.036,,DES confirmed lensed quasar (z=1.720) absent from ECLIPSE DR1
+WGD J0334-4535,BENCHMARK_RECOVERY,lens_candidate,53.67230,-45.06425,2.44,1.394,,Agnello+2018 lens candidate absent from ECLIPSE DR1
+DES J054430.63-592238.7,BENCHMARK_RECOVERY,lens_candidate,86.12761,-59.37716,1.26,1.422,,Agnello+2018 lens candidate (z=1.319) absent from ECLIPSE DR1
+DES J021722.30-551042.2,BENCHMARK_RECOVERY,lens_candidate,34.34305,-55.17840,1.08,1.184,,DES lens candidate (z=1.080) absent from ECLIPSE DR1
+DES J045152.71-534504.9,BENCHMARK_RECOVERY,lens_candidate,72.96961,-53.75136,0.84,1.009,,DES lens candidate (z=1.210) absent from ECLIPSE DR1
+ESI J044652-310215,BENCHMARK_RECOVERY,hst_qso_galaxy,71.71799,-31.03839,3.54,0.958,,KODIAQ/HST-archived QSO (z=1.915) with nearby galaxy absent from ECLIPSE DR1
+Gaia DR3 4818607067325339520,REJECTED_GAIA_PM,qso_plus_star,72.77278,-37.41549,2.09,1.227,8.4,"Southern component 4818607067324400256 moves at pmRA=+2.90+/-0.35 mas/yr (8.3s; RUWE=1.06, IPDfmp=0, PSS=1.00) despite defl_excess_snr_h=40.6"
+DESI 39633425254059903,REJECTED_GAIA_PM,qso_plus_star,268.85784,63.25107,2.25,1.221,10.2,"Secondary 1439644587760945536 moves at 3.71 mas/yr (10.2s; RUWE=1.00, IPDfmp=0, PSS=1.00); also Delchambre+2019 Grade C"
+SDSS J151811.21+422239.4,REJECTED_GAIA_PM,qso_plus_star,229.54655,42.37779,1.64,0.881,15.7,"Secondary 1392637480667354624 moves at pmDE=-6.31+/-0.40 mas/yr (15.7s; RUWE=1.05, IPDfmp=0)"
+2QZ J235652.3-313515,REJECTED_GAIA_PM,qso_plus_star,359.21796,-31.58747,0.93,0.871,7.1,"Primary 2314599966494006912 (SIMBAD star) moves at pmRA=+3.35+/-0.49 mas/yr (6.9s; total 7.1s, RUWE=1.42, IPDfmp=7)"
+WISE J180912.31+662153.3,REJECTED_IMPOSTER,star_pair_on_galaxy,272.30083,66.36476,3.61,0.354,,Blue star pair (Y-H=-0.40/-0.51; W1-W2=+0.354) straddling a background galaxy (defl_snr=65.5)
