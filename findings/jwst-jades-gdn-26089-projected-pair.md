@@ -282,7 +282,7 @@ reproduce:
   data_inputs: "Public DJA v4.6 NIRSpec spectra jades-gdn2-v4_{g140m-f070lp,g235m-f170lp,g395m-f290lp,prism-clear}_1181_26089.spec.fits from JWST PID 01181 (jw01181-o005 and jw01181-o006, 42 constituent exposures verified MAST isRestricted=False)."
 credit:
   observed_by: "JWST JADES team (PID 01181, PI Daniel J. Eisenstein); reduced in DAWN JWST Archive v4.6 (G. Brammer / Cosmic Dawn Center)"
-  measured_by: "Jacob West-Roberts"
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
   found_by: "Foreground z = 1.484 component identified by Jacob West-Roberts; background z = 1.995 redshift first measured by TKRS (Wirth et al. 2004) and cataloged in GOODS, 3D-HST, HDUV, and JADES"
 data:
   survey: "JWST NIRSpec MSA (JADES GOODS-N, PID 01181)"
