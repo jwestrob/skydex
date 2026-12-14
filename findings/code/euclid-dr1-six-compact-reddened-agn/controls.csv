@@ -1,0 +1,8 @@
+name,group,vis_minus_h,allwise_w1_w2,note
+EUCL J041648.67-453924.5,reference_elliptical_9a2,1.55,0.052,Track 9A-2 red elliptical host reference
+EUCL J035219.52-502450.6,reference_elliptical_9a2,1.18,0.239,Track 9A-2 red elliptical host reference
+EUCL J033605.47-293144.2,reference_elliptical_9a2,1.22,0.238,Track 9A-2 red elliptical host reference
+EUCL J040248.79-494731.4,reference_elliptical_9a2,1.29,0.273,Track 9A-2 red elliptical host reference
+DESI J0957+0145,reference_elliptical_9a2,1.45,0.335,Track 9A-2 benchmark elliptical reference
+EUCL J0326-4950_ref,reference_elliptical_9a2,1.61,0.172,Track 9A-2 rejected red elliptical host (9A2_DEEP_R34_ARC)
+EUCL J053442.44-595314.9,no_midir_agn_signature,2.407,0.614,"Rejected Track 9B-1 candidate (W1-W2=0.614, W3 SNR=-1.0)"
