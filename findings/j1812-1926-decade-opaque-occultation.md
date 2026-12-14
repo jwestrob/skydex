@@ -14,7 +14,7 @@ discoverer: Jacob West-Roberts (@jwestrob)
 discovered_date: '2026-12-13'
 credit:
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 viewer: data-plot
 images:
   cutout: null
