@@ -9,7 +9,10 @@ status: candidate
 kind: reddened-agn-candidate
 moving: false
 
-discoverer: Jacob West-Roberts
+discoverer: "Jacob West-Roberts (@jwestrob)"
+credit:
+  discovered_by: "Jacob West-Roberts (@jwestrob)"
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 discovered_date: "2026-12-13"
 data_source: "ESA Euclid DR1 (VIS, NIR-Y, NIR-J, NIR-H mosaics, MER 2xFWHM PSF-matched photometry, and NISP SPE; DOI 10.57780/esa-d079c51), AllWISE, RACS-DR1, and Legacy Surveys DR9/DR10"
 data_credit: "Data from ESA Euclid/Euclid Consortium/NASA/DR1-2026"
