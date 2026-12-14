@@ -17,7 +17,7 @@ discovered_date: '2026-12-13'
 credit:
   observed_by: ESA Gaia Mission (DR4), ZTF, and ROSAT archival X-ray catalog
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 data:
   survey: Gaia DR4 NSS and ZTF
   release: Gaia DR4 nss_two_body_orbit, nss_masses, and gaia_source

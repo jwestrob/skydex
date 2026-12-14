@@ -17,7 +17,7 @@ discovered_date: '2026-12-13'
 credit:
   observed_by: ESA Gaia Mission (DR4) and Zwicky Transient Facility (ZTF)
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 data:
   survey: Gaia DR4 NSS VIM and ZTF
   release: Gaia DR4 nss_vim_fl, vari_summary, and gaia_source paired with IRSA ZTF light curves
