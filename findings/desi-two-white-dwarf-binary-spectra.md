@@ -13,7 +13,7 @@ discovered_date: '2026-12-13'
 credit:
   observed_by: DESI Collaboration (DESI DR1), ESA Gaia, Legacy Survey DR10, and Subaru HSC DR3
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 data:
   survey: DESI DR1 (iron)
   release: DESI DR1 public healpix coadd and individual-exposure cframe spectra, Gaia DR3, Subaru HSC DR3

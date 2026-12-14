@@ -13,7 +13,7 @@ discovered_date: '2026-12-13'
 credit:
   observed_by: DESI Collaboration (DESI DR1), Subaru HSC SSP (DR3), and ZTF
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 data:
   survey: DESI DR1, Subaru HSC DR3, and ZTF
   release: DESI DR1 (iron) main/dark healpix 27056, Subaru HSC DR3, and ZTF DR22 via SNAD

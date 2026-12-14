@@ -13,7 +13,7 @@ discovered_date: '2026-12-13'
 credit:
   observed_by: ESA Gaia Mission (DR4 and DR3), Pan-STARRS1 DR2, Legacy Survey DR10, ZTF, and USNO-B1.0
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 data:
   survey: Gaia DR4, Legacy Survey DR10, Pan-STARRS1 DR2, and ZTF
   release: Gaia DR4 gaia_source, spurious_signal, and ap_xp paired with Legacy DR10, PS1 DR2, and ZTF DR22

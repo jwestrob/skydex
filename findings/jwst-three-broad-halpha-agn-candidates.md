@@ -107,7 +107,7 @@ reproduce:
   data_inputs: "Public DJA v4.6 NIRSpec spectra from JWST PID 01635 (jw01635-o054, jw01635-o056) and PID 07076 EMBER (jw07076-o019, jw07076-o016), all 37 constituent exposures verified MAST isRestricted=False."
 credit:
   observed_by: "JWST PID 01635 (PI Crystal Linn Martin) and PID 07076 EMBER (PI Hollis Akins); reduced in DAWN JWST Archive v4.6 (G. Brammer / Cosmic Dawn Center)"
-  measured_by: "Jacob West-Roberts"
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
   found_by: "COSMOS2020 707998 broad Hα identified by Jacob West-Roberts (photometry Weaver+2022); EMBER UDS 5845 and 16536 follow photometric little red dot selections by Kokorev+2024, Fudamoto+2024, Kocevski+2025, and Leung+2025 plus DJA curator comment 'broadened Halpha' on EMBER UDS 16536"
 data:
   survey: "JWST NIRSpec MSA (PID 01635, PID 07076 EMBER)"

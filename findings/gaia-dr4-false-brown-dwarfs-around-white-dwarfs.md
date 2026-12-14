@@ -17,7 +17,7 @@ discovered_date: '2026-12-13'
 credit:
   observed_by: ESA Gaia Mission (DR4), 2MASS, AllWISE, CatWISE2020, and archival white-dwarf spectroscopy
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 data:
   survey: Gaia DR4, CatWISE2020, AllWISE, and 2MASS
   release: Gaia DR4 gaia_exoplanet_candidates, nss_two_body_orbit, and nss_masses

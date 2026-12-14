@@ -17,7 +17,7 @@ discovered_date: '2026-12-13'
 credit:
   observed_by: ESA Gaia Mission (DR4) and NASA TESS Mission (SPOC and TESS-SPOC)
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
 data:
   survey: Gaia DR4 NSS and TESS
   release: Gaia DR4 nss_two_body_orbit and public TESS SPOC / TESS-SPOC light curves (Sectors 1 to 90)

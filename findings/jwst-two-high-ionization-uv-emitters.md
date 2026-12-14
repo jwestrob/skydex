@@ -105,7 +105,7 @@ reproduce:
   data_inputs: "Public DJA v4.6 G140M/F070LP spectra j1148-eilers-v4_g140m-f070lp_3117_9314.spec.fits (PID 03117, jw03117-o002) and diver-gdn-01b-v4_g140m-f070lp_8018_1087388.spec.fits (PID 08018, jw08018-o001), all 30 constituent exposures verified MAST isRestricted=False."
 credit:
   observed_by: "JWST PID 03117 (PI Anna-Christina Eilers) and PID 08018 DIVER (PI Xiaojing Lin); reduced in DAWN JWST Archive v4.6 (G. Brammer / Cosmic Dawn Center)"
-  measured_by: "Jacob West-Roberts"
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
   found_by: "J1148 Field 9314 annotated 'strong FUV lines' in DJA v4.6; FRESCO-GN-9771 discovered by Matthee et al. (2024), PRISM C III] reported by Torralba et al. (2025), DIVER Lyα by Zhu, Ma et al. (2026); G140M N IV] and O III] measurements by Jacob West-Roberts"
 data:
   survey: "JWST NIRSpec MSA (PID 03117, PID 08018 DIVER)"

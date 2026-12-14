@@ -245,7 +245,7 @@ reproduce:
   data_inputs: "Public DAWN JWST Archive (DJA) v4.6 NIRSpec PRISM spectrum capers-cos19-v4_prism-clear_6368_8201.spec.fits from JWST PID 06368 (CAPERS, jw06368-o019, 12 exposures, 24 detector records, all MAST isRestricted=False)."
 credit:
   observed_by: "JWST CAPERS team (PID 06368, PI Mark Dickinson); COSMOS-Web/PRIMER NIRCam mosaic; reduced in DAWN JWST Archive v4.6 (G. Brammer / Cosmic Dawn Center)"
-  measured_by: "Jacob West-Roberts"
+  measured_by: "Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Claude, Codex)"
   found_by: "Flagged as an HST grism dwarf interloper by Ishikawa et al. (2022, ApJ, 936, 167) and annotated 'Star dwarf' in DJA v4.6; JWST PRISM mid-T characterization by Jacob West-Roberts"
 data:
   survey: "JWST NIRSpec MSA (CAPERS, PID 06368)"
