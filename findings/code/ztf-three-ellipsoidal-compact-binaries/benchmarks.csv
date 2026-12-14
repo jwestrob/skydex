@@ -1,0 +1,16 @@
+record_id,name,gaia_source_id,ra_deg,dec_deg,period_min,category,notes
+BM-01,ZTF J1539+5027,1402814555998561280,234.8825,50.4606,6.913,BLIND_RECOVERY_BENCHMARK,Known eclipsing double white dwarf LISA verification binary (Burdge et al. 2019); blindly recovered in ZTF
+BM-02,ZTF J2243+5242,2002025204609851648,340.9288,52.7016,8.799,BLIND_RECOVERY_BENCHMARK,Known eclipsing double white dwarf LISA binary (Burdge et al. 2020); blindly recovered in ZTF
+BM-03,ZTF J1901+5309,2134541781964072320,285.3578,53.1582,40.602,BLIND_RECOVERY_BENCHMARK,Known eclipsing double white dwarf (Coughlin et al. 2020); blindly recovered in ZTF
+BM-04,ZTF J2130+4420,1970951356755394688,322.7363,44.3462,39.340,BLIND_RECOVERY_BENCHMARK,Known Roche-filling hot subdwarf plus white dwarf binary (Kupfer et al. 2020); blindly recovered in ZTF and TESS
+BM-05,CD-30 11223,6172784245432412544,212.8174,-30.8842,70.530,BLIND_RECOVERY_BENCHMARK,"Known detached, tidally distorted hot subdwarf plus white dwarf binary (~80-85% Roche fill, Geier et al. 2013; Gaia M_G=4.55); blindly recovered in TESS"
+BM-06,ES Cet,2462596293177188480,30.2233,-9.4139,10.337,BLIND_RECOVERY_BENCHMARK,Known ultracompact AM CVn binary (Warner & Woudt 2002); blindly recovered in ZTF and TESS
+BM-07,AM CVn,1519860699806445184,188.7276,37.6289,17.521,BLIND_RECOVERY_BENCHMARK,Prototype AM CVn binary; blindly recovered in TESS at dominant 17.521 min superhump (17.146 min orbital also detected)
+KN-01,ZTF J0526+5934,282679289838317184,81.5433,59.5792,20.506,BLIND_RECOVERY_KNOWN_EXTRA,Known ultracompact binary (Kosakowski et al. 2023); blindly recovered in ZTF at 10.253 min dominant wave
+NB-01,"Gaia DR3 2005492067865440896 (3.60"" neighbor of 200549)",2005492067865440896,332.731809,54.605143,69.924,NEIGHBOR_BLEND_NULL,"Gaia DR3 neighbor at 3.595"" (G=19.74, 1226 ZTF epochs): scaled SNR 2.18 sigma at f_dom and 1.11 sigma at f_orb (null)"
+NB-02,"Gaia DR3 2005492067875234176 (6.07"" neighbor of 200549)",2005492067875234176,332.730539,54.602869,69.924,NEIGHBOR_BLEND_NULL,"Gaia DR3 neighbor at 6.069"" (G=17.39, 1968 ZTF epochs): scaled SNR 1.33 sigma at f_dom and 1.61 sigma at f_orb (null)"
+NB-03,"Gaia DR3 2005492067877089664 (6.62"" neighbor of 200549)",2005492067877089664,332.729600,54.606330,69.924,NEIGHBOR_BLEND_NULL,"Gaia DR3 neighbor at 6.620"" (G=19.31, 1771 ZTF epochs): scaled SNR 0.71 sigma at f_dom and 2.58 sigma at f_orb (null)"
+NB-04,"Gaia DR3 2005492067875233152 (6.99"" neighbor of 200549)",2005492067875233152,332.728480,54.602968,69.924,NEIGHBOR_BLEND_NULL,"Gaia DR3 neighbor at 6.993"" (G=19.69, 1399 ZTF epochs): scaled SNR 0.94 sigma at f_dom and 1.63 sigma at f_orb (null)"
+RJ-01,SDSS J103104.59-021315.9,3829727651153506176,157.7691,-2.2211,197.480,REJECTED_OUTSIDE_WINDOW,Double-eclipsing hot subdwarf binary whose true orbital period exceeds the 120 min search window
+RJ-02,TIC 624056565,6601637959581737088,342.4979,-34.3318,12.754,REJECTED_ROCHE_PULSATOR,Photometric radius exceeds Roche lobe by 3.84x at 12.75 min; rejected as a blue large-amplitude or hot subdwarf pulsator
+RJ-03,Gaia DR4 6897274241047663232,6897274241047663232,319.9927,-12.2286,13.653,REJECTED_LOW_AMPLITUDE_WD,"1.8% modulation is 16x larger than tidal distortion allowed for a cool 7,500 K white dwarf; rejected"
