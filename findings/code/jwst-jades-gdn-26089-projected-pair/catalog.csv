@@ -1,0 +1,28 @@
+disperser,filter,dja_file,n_exposures,total_exptime_s,component,z_nom,line,rest_wave_um,obs_wave_um,z_meas,flux_1e18,flux_err_1e18,snr_1d,y_2d_arcsec,y_2d_err_arcsec,is_blend,in_nominal_band,notes
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,foreground,1.4840,Hb,0.48627,1.2078,1.4839,2.29,0.41,5.6,+0.0294,0.0329,false,true,
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,foreground,1.4840,[OIII]4959,0.49603,1.2322,1.4841,2.96,0.38,7.8,+0.0559,0.0204,false,true,Tight +/-0.004 um window masking neighboring [OIII]5007 (1.2438 um); joint doublet fit gives 2.55+/-0.31
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,foreground,1.4840,[OIII]5007,0.50082,1.2438,1.4836,8.10,0.39,20.5,+0.0631,0.0077,false,true,
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,foreground,1.4840,Ha,0.65646,1.6307,1.4841,9.13,0.54,16.8,+0.0388,0.0095,false,false,Above nominal F070LP 1.27 um science edge; wavelength confirmed in G235M and/or PRISM
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,background,1.9941,[OII]3727,0.37285,1.1163,1.9939,9.27,0.56,16.4,-0.0142,0.0100,false,true,
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,background,1.9941,Hb,0.48627,1.4560,1.9943,1.80,0.44,4.1,+0.0496,0.0467,false,false,Above nominal F070LP 1.27 um science edge; wavelength confirmed in G235M and/or PRISM
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,background,1.9941,[OIII]4959,0.49603,1.4852,1.9941,3.35,0.42,7.9,+0.0240,0.0227,false,false,Above nominal F070LP 1.27 um science edge; wavelength confirmed in G235M and/or PRISM
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,background,1.9941,[OIII]5007,0.50082,1.4997,1.9945,11.43,0.51,22.6,-0.0211,0.0078,false,false,Above nominal F070LP 1.27 um science edge; wavelength confirmed in G235M and/or PRISM
+G140M,F070LP,jades-gdn2-v4_g140m-f070lp_1181_26089.spec.fits,6,6127.3,background,1.9941,Ha,0.65646,1.9655,1.9942,11.86,0.56,21.2,-0.0206,0.0085,false,false,Above nominal F070LP 1.27 um science edge; wavelength confirmed in G235M and/or PRISM
+G235M,F170LP,jades-gdn2-v4_g235m-f170lp_1181_26089.spec.fits,6,6127.3,foreground,1.4840,Ha,0.65646,1.6302,1.4833,7.02,0.87,8.1,+0.0595,0.0176,false,false,Just below nominal F170LP 1.66 um cut-on; wavelength confirmed in G140M and PRISM
+G235M,F170LP,jades-gdn2-v4_g235m-f170lp_1181_26089.spec.fits,6,6127.3,foreground,1.4840,HeI1083,1.08333,2.6903,1.4833,1.09,0.25,4.4,+0.0247,0.0403,false,true,
+G235M,F170LP,jades-gdn2-v4_g235m-f170lp_1181_26089.spec.fits,6,6127.3,background,1.9941,Ha,0.65646,1.9655,1.9941,10.74,0.38,28.6,+0.0244,0.0059,false,true,
+G235M,F170LP,jades-gdn2-v4_g235m-f170lp_1181_26089.spec.fits,6,6127.3,background,1.9941,[SIII]9531,0.95332,2.8547,1.9945,2.02,0.26,7.8,+0.0103,0.0210,false,true,
+G395M,F290LP,jades-gdn2-v4_g395m-f290lp_1181_26089.spec.fits,6,6127.3,foreground,1.4840,PaA,1.87561,4.6587,1.4838,0.88,0.23,3.9,+0.0395,0.0369,false,true,
+G395M,F290LP,jades-gdn2-v4_g395m-f290lp_1181_26089.spec.fits,6,6127.3,background,1.9941,[SIII]9531,0.95332,2.8548,1.9946,1.77,0.37,4.7,+0.0508,0.0369,false,false,
+G395M,F290LP,jades-gdn2-v4_g395m-f290lp_1181_26089.spec.fits,6,6127.3,background,1.9941,HeI1083,1.08333,3.2433,1.9938,0.60,0.17,3.5,-0.0357,0.0556,false,true,
+G395M,F290LP,jades-gdn2-v4_g395m-f290lp_1181_26089.spec.fits,6,6127.3,background,1.9941,PaB,1.28216,3.8390,1.9942,0.78,0.15,5.3,+0.0492,0.0306,false,true,
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,foreground,1.4840,Hb+[OIII]4959/5007,0.50082,1.2249,1.4457,10.74,0.60,17.9,+0.0571,0.0069,true,true,Blended at PRISM resolution; resolved individually in G140M
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,foreground,1.4840,Ha,0.65646,1.6228,1.4721,6.84,0.49,14.1,+0.0845,0.0139,false,true,
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,foreground,1.4840,HeI1083+[SIII]9069_blend,1.08333,2.7229,1.5134,1.68,0.17,10.0,+0.0310,0.0169,true,true,Blended with background [SIII]9069 (2.716 um); excluded from foreground line count and centroid average
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,foreground,1.4840,PaA,1.87561,4.6616,1.4854,0.84,0.10,8.1,+0.0609,0.0218,false,true,
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,background,1.9941,[OII]3727,0.37285,1.1223,2.0101,10.20,0.63,16.2,-0.0000,0.0101,false,true,
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,background,1.9941,Hb+[OIII]4959/5007,0.50082,1.5026,2.0002,19.50,0.55,35.5,-0.0139,0.0049,true,true,Blended at PRISM resolution; resolved individually in G140M
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,background,1.9941,Ha,0.65646,1.9730,2.0055,12.92,0.37,34.8,-0.0003,0.0048,false,true,
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,background,1.9941,[SIII]9531,0.95332,2.8600,2.0001,1.60,0.16,10.2,-0.0129,0.0152,false,true,
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,background,1.9941,HeI1083,1.08333,3.2491,1.9992,1.16,0.12,9.4,+0.0142,0.0165,false,true,
+PRISM,CLEAR,jades-gdn2-v4_prism-clear_1181_26089.spec.fits,12,12254.7,background,1.9941,PaB,1.28216,3.8463,1.9999,0.89,0.10,8.6,+0.0032,0.0197,false,true,

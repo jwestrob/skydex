@@ -1,0 +1,5 @@
+disperser,dja_file,line,obs_wave_um,pix_disp_kms,dv_kms,dv_err_kms,dx_pix,trough_snr
+G235M,jades-gds-wide-v4_g235m-f170lp_1180_15357.spec.fits,[OIII]4959,2.506,120.8,325.1,12.3,2.69,5.9
+G235M,jades-gds-wide-v4_g235m-f170lp_1180_15357.spec.fits,[OIII]5007,2.531,119.6,308.7,3.1,2.58,14.5
+G235M,jades-gds-wide-v4_g235m-f170lp_1180_15357.spec.fits,Ha,3.318,91.2,250.3,5.8,2.74,5.8
+G395M,jades-gds-wide-v4_g395m-f290lp_1180_15357.spec.fits,Ha,3.318,154.0,438.2,9.4,2.84,8.6
