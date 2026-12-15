@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory, DECam
+# submitter
+! name J. West-Roberts
+# observers
+! name D. Lang
+! name R. Zhou
+! name S. Sheppard
+! name S. Mau
+! name D. Tucker
+! name C. Martinez-Vasquez
+# measurers
+! name J. West-Roberts
+# telescope
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# software
+! astrometry Gaia DR3 local median WCS translation
+! photometry Aperture photometry calibrated to PS1 DR2
+permID |provID     |trkSub |mode|stn |obsTime                 |ra         |dec        |rmsRA |rmsDec|astCat |mag  |rmsMag|band|photCat|exp |remarks
+       |           | JWR01A|CCD |W84 |2017-03-03T06:45:42.898Z|193.5965537| +0.2145991| 0.070| 0.070|Gaia3  |23.35| 0.186|   r|PS1_DR2|  79|Archival DECam exp 625410 S10 (79s r filter, PROPID 2014B-0404, PS1 DR2 r zero point)
+       |           | JWR01B|CCD |W84 |2017-03-25T06:39:17.999Z|193.2008560| +0.3977529| 0.060| 0.066|Gaia3  |23.26| 0.096|   r|PS1_DR2| 600|Archival DECam exp 633587 S31 (600s VR filter, PROPID 2017A-0367, PS1 DR2 r zero point)
+       |           | JWR01B|CCD |W84 |2017-03-25T06:49:46.046Z|193.2007401| +0.3977512| 0.104| 0.104|Gaia3  |23.07| 0.151|   r|PS1_DR2| 600|Archival DECam exp 633588 N15 (600s VR filter, PROPID 2017A-0367, PS1 DR2 r zero point)
+       |           | JWR01B|CCD |W84 |2017-03-25T07:08:48.646Z|193.2004842| +0.3979150| 0.066| 0.067|Gaia3  |23.13| 0.094|   r|PS1_DR2| 600|Archival DECam exp 633589 N15 (600s VR filter, PROPID 2017A-0367, PS1 DR2 r zero point)
+       |           | JWR01C|CCD |W84 |2019-02-25T09:26:39.370Z|196.6233162| -1.1920359| 0.082| 0.082|Gaia3  |22.94| 0.237|   i|PS1_DR2|  90|Archival DECam exp 827491 S11 (90s i filter, PROPID 2019A-0305, PS1 DR2 i zero point)
+       |           | JWR01D|CCD |W84 |2024-03-19T08:23:02.270Z|203.6341882| -4.4047381| 0.046| 0.046|Gaia3  |23.09| 0.095|   r|PS1_DR2| 250|Archival DECam exp 1283702 N27 (250s VR filter, PROPID 2024A-463033, PS1 DR2 r zero point)

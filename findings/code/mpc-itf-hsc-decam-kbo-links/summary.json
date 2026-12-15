@@ -1,0 +1,1014 @@
+{
+  "package_id": "mpc-itf-hsc-decam-kbo-links",
+  "date_verified_utc": "2026-12-15",
+  "integrator": {
+    "model": "Sun + 8 major planets + Pluto + 1PN general relativity (JPL DE440s SPK; SciPy DOP853 rtol=1e-12, atol=1e-13)",
+    "optimizer": "Centered finite-difference Jacobian (eps_pos=1e-6 AU, eps_vel=1e-8 AU/day) with SciPy TRF (xtol=ftol=gtol=1e-14) and SVD covariance",
+    "jpl_horizons_12yr_benchmark": {
+      "136199_Eris_T09": {
+        "n_epochs": 13,
+        "span": "2015-01-01 to 2027-01-01",
+        "rms_mas": 0.003,
+        "max_mas": 0.006,
+        "per_epoch_sep_mas": {
+          "2015-01-01": 0.002,
+          "2016-01-01": 0.001,
+          "2017-01-01": 0.002,
+          "2018-01-01": 0.001,
+          "2019-01-01": 0.002,
+          "2020-01-01": 0.003,
+          "2021-01-01": 0.001,
+          "2022-01-01": 0.002,
+          "2023-01-01": 0.004,
+          "2024-01-01": 0.005,
+          "2025-01-01": 0.003,
+          "2026-01-01": 0.006,
+          "2027-01-01": 0.005
+        }
+      },
+      "90377_Sedna_X05": {
+        "n_epochs": 13,
+        "span": "2015-01-01 to 2027-01-01",
+        "rms_mas": 0.002,
+        "max_mas": 0.003,
+        "per_epoch_sep_mas": {
+          "2015-01-01": 0.002,
+          "2016-01-01": 0.001,
+          "2017-01-01": 0.001,
+          "2018-01-01": 0.0,
+          "2019-01-01": 0.0,
+          "2020-01-01": 0.002,
+          "2021-01-01": 0.001,
+          "2022-01-01": 0.003,
+          "2023-01-01": 0.001,
+          "2024-01-01": 0.003,
+          "2025-01-01": 0.002,
+          "2026-01-01": 0.003,
+          "2027-01-01": 0.003
+        }
+      }
+    }
+  },
+  "catalog_and_novelty_checks_2026_12_15": {
+    "live_mpc_wamo": "All 6 Subaru T09 tracklets (30 active rows: 11 for lead + 19 for second candidate; plus 4 deleted H245122 and 5 deleted H204800 rows excluded) returned status='I' and iau_desig=null on 2026-12-15, matching itf.txt.gz verbatim.",
+    "mpc_catalogs": {
+      "mpcorb_daily_distant": "34,162 outer/high-eccentricity orbits checked at representative opposition epochs within 300\". Zero identity matches. Two unrelated known classical KBOs lie near the 5' boundary of H371151+H301222+H204800: 2017 BN235 (291\") and 2017 BW236 (295\").",
+      "cometels": {
+        "H371171+H287096+H245122": {
+          "orbitsift_n_checked": 457,
+          "orbitsift_matches": [],
+          "cometels_n_propagated": 983,
+          "cometels_closest": {
+            "desig": "0420P",
+            "year": "2019",
+            "sep_arcsec": 5456.3
+          }
+        },
+        "H371151+H301222+H204800": {
+          "orbitsift_n_checked": 457,
+          "orbitsift_matches": [],
+          "cometels_n_propagated": 983,
+          "cometels_closest": {
+            "desig": "PK26P010",
+            "year": "2018",
+            "sep_arcsec": 3153.1
+          }
+        }
+      }
+    },
+    "imcce_skybot_180as": "Checked across 2016-2024 Subaru and key DECam epochs; zero matching TNOs (nearest hits are unrelated Main Belt asteroids >= 38\" away moving 14-29\"/hr).",
+    "gaia_dr3_5as": "0 Gaia DR3 stars within 5\" across all checked Subaru and DECam epochs.",
+    "skydex_and_orbitsift": "0 matches in OrbitSift (457 GCT orbits checked with exact a_au, i_deg, node_deg) and 0 identity matches in 157 moving Skydex entries (check_finding.py notes one unrelated centaur 2004-tz387-recovery 99.5' and 2,544 days away)."
+  },
+  "objects": [
+    {
+      "designation": "H371171+H287096+H245122",
+      "itf_tracklets_T09": [
+        "H371171",
+        "H287096",
+        "H245122"
+      ],
+      "archival_tracklets_W84": [
+        "JWR01A",
+        "JWR01B",
+        "JWR01C",
+        "JWR01D"
+      ],
+      "n_obs": 17,
+      "n_nights": 7,
+      "n_oppositions": 4,
+      "years": [
+        2016,
+        2017,
+        2019,
+        2024
+      ],
+      "arc_days": 2905.8866,
+      "arc_years": 7.96,
+      "observatories": [
+        "T09",
+        "W84"
+      ],
+      "state_barycentric_icrf_j2000": {
+        "epoch_tdb_jd": 2457870.900471,
+        "units": "AU, AU/day (ICRF equatorial J2000, Solar System barycenter)",
+        "state_vector": [
+          -38.21327149179818,
+          -8.891527741134313,
+          0.1941450828117361,
+          0.0007087899859375518,
+          -0.002586566672430811,
+          -0.0012432992056160192
+        ],
+        "cov_unit_svd": [
+          [
+            4.202342166891316e-05,
+            9.781516036196759e-06,
+            -3.2342239069943635e-07,
+            -1.6303190240931318e-09,
+            2.790127653789028e-09,
+            1.4322771978758025e-09
+          ],
+          [
+            9.781516036196759e-06,
+            2.279226682463874e-06,
+            -7.527236555387755e-08,
+            -3.7558845364110545e-10,
+            6.498112946483313e-10,
+            3.336091943614353e-10
+          ],
+          [
+            -3.2342239069943635e-07,
+            -7.527236555387753e-08,
+            4.789960495777233e-09,
+            1.4192940002075912e-11,
+            -2.0850717282029215e-11,
+            -1.19772029569191e-11
+          ],
+          [
+            -1.6303190240931318e-09,
+            -3.7558845364110545e-10,
+            1.4192940002075912e-11,
+            5.76544641240906e-13,
+            8.490078471018911e-14,
+            -2.6075090812400765e-14
+          ],
+          [
+            2.790127653789028e-09,
+            6.498112946483312e-10,
+            -2.0850717282029215e-11,
+            8.49007847101891e-14,
+            2.626416040917646e-13,
+            1.0628191493758255e-13
+          ],
+          [
+            1.4322771978758023e-09,
+            3.3360919436143526e-10,
+            -1.19772029569191e-11,
+            -2.607509081240077e-14,
+            1.0628191493758255e-13,
+            5.4674069553109314e-14
+          ]
+        ]
+      },
+      "orbit_barycentric_j2000_ecliptic": {
+        "epoch_tdb_jd": 2457870.900471,
+        "epoch_tdb_mjd": 57870.400471,
+        "a_au": 46.54561,
+        "e": 0.161338,
+        "inc_deg": 5.78029,
+        "node_deg": 81.9226,
+        "peri_deg": 125.4355,
+        "M_deg": 348.9073,
+        "q_au": 39.03602,
+        "Q_au": 54.05519,
+        "n_deg_per_day": 0.0031058263,
+        "period_yr": 317.35,
+        "tisserand_neptune": 3.0892,
+        "sigma_formal_0p15_arcsec": {
+          "a": 0.006283,
+          "e": 9.1e-05,
+          "i": 6.8e-05,
+          "node": 0.001737,
+          "peri": 0.017266,
+          "M": 0.013153,
+          "q": 0.001103,
+          "Q": 0.011519,
+          "P_yr": 0.064254
+        },
+        "sigma_empirical": {
+          "a": 0.003414,
+          "e": 4.9e-05,
+          "i": 3.7e-05,
+          "node": 0.000944,
+          "peri": 0.009383,
+          "M": 0.007147,
+          "q": 0.0006,
+          "Q": 0.006259,
+          "P_yr": 0.034917
+        }
+      },
+      "orbit_heliocentric_j2000_ecliptic": {
+        "epoch_tdb_jd": 2457870.900471,
+        "a_au": 46.95631,
+        "e": 0.168571,
+        "inc_deg": 5.77762,
+        "node_deg": 81.9924,
+        "peri_deg": 125.0449,
+        "M_deg": 349.3146,
+        "q_au": 39.04085,
+        "Q_au": 54.87178,
+        "n_deg_per_day": 0.0030631133,
+        "period_yr": 321.77
+      },
+      "perihelion_timing": {
+        "heliocentric_perihelion_tdb": "2026-07-22",
+        "heliocentric_min_r_au": 39.0327,
+        "barycentric_min_tdb": "2027-02-07",
+        "barycentric_min_r_au": 39.036
+      },
+      "fit_quality": {
+        "nbody_rms_1d_arcsec": 0.07397,
+        "nbody_rms_2d_arcsec": 0.10461,
+        "nbody_rms_ra_arcsec": 0.07904,
+        "nbody_rms_dec_arcsec": 0.06853,
+        "nbody_max_err_arcsec": 0.2466,
+        "solver_step_invariance_2027_04_15": {
+          "shift_0p2x_arcsec": 0.0,
+          "shift_5x_arcsec": 0.0,
+          "maj_0p2x_arcsec": 0.354,
+          "maj_1x_arcsec": 0.354,
+          "maj_5x_arcsec": 0.354
+        },
+        "station_offset_W84_minus_T09": {
+          "mean_W84_minus_T09_dra_arcsec": 0.0469,
+          "mean_W84_minus_T09_ddec_arcsec": -0.064
+        },
+        "photometry_bowell1989_G0p15": {
+          "formula": "Full Bowell et al. (1989) IAU H-G phase law with W = exp(-90.56 * tan(alpha/2)^2) low-phase blending",
+          "per_band_summary": {
+            "g": {
+              "n": 4,
+              "H_median": 8.538,
+              "H_mean": 8.538,
+              "H_sample_std": 0.058,
+              "H_min": 8.488,
+              "H_max": 8.588
+            },
+            "i": {
+              "n": 8,
+              "H_median": 7.108,
+              "H_mean": 7.082,
+              "H_sample_std": 0.155,
+              "H_min": 6.908,
+              "H_max": 7.23
+            },
+            "r": {
+              "n": 5,
+              "H_median": 7.216,
+              "H_mean": 7.246,
+              "H_sample_std": 0.105,
+              "H_min": 7.145,
+              "H_max": 7.368
+            }
+          },
+          "illustrative_diameter_km_pV_0p20_to_0p04_Vr_0p25": [
+            95.5,
+            213.4
+          ],
+          "illustrative_diameter_km_pV_0p20_to_0p04_Vr_0p50": [
+            85.1,
+            190.2
+          ]
+        }
+      },
+      "cold_start_looo_holdouts": {
+        "2016": {
+          "n_hold": 4,
+          "train_rms_1d_arcsec": 0.0699,
+          "all_hold_med_sep_arcsec": 0.169,
+          "all_hold_max_sep_arcsec": 0.253,
+          "first_obs_utc": "2016-04-04T11:06:24.192Z",
+          "first_obs_sep_arcsec": 0.253,
+          "first_obs_pred_1sig_maj_arcsec": 0.112,
+          "first_obs_pred_1sig_min_arcsec": 0.066,
+          "first_obs_mahal_pred_plus_0p15": 1.36
+        },
+        "2017": {
+          "n_hold": 7,
+          "train_rms_1d_arcsec": 0.0472,
+          "all_hold_med_sep_arcsec": 0.12,
+          "all_hold_max_sep_arcsec": 0.29,
+          "first_obs_utc": "2017-03-03T06:45:42.898Z",
+          "first_obs_sep_arcsec": 0.073,
+          "first_obs_pred_1sig_maj_arcsec": 0.145,
+          "first_obs_pred_1sig_min_arcsec": 0.055,
+          "first_obs_mahal_pred_plus_0p15": 0.38
+        },
+        "2019": {
+          "n_hold": 5,
+          "train_rms_1d_arcsec": 0.0721,
+          "all_hold_med_sep_arcsec": 0.185,
+          "all_hold_max_sep_arcsec": 0.282,
+          "first_obs_utc": "2019-02-25T09:26:39.370Z",
+          "first_obs_sep_arcsec": 0.281,
+          "first_obs_pred_1sig_maj_arcsec": 0.176,
+          "first_obs_pred_1sig_min_arcsec": 0.055,
+          "first_obs_mahal_pred_plus_0p15": 1.24
+        },
+        "2024": {
+          "n_hold": 1,
+          "train_rms_1d_arcsec": 0.068,
+          "all_hold_med_sep_arcsec": 1.933,
+          "all_hold_max_sep_arcsec": 1.933,
+          "first_obs_utc": "2024-03-19T08:23:02.270Z",
+          "first_obs_sep_arcsec": 1.933,
+          "first_obs_pred_1sig_maj_arcsec": 1.557,
+          "first_obs_pred_1sig_min_arcsec": 0.216,
+          "first_obs_mahal_pred_plus_0p15": 1.3
+        }
+      },
+      "decam_archival_recoveries": [
+        {
+          "trkSub": "JWR01A",
+          "utc_iso": "2017-03-03T06:45:42.898Z",
+          "expnum": 625410,
+          "ccd": "S10",
+          "filter": "r",
+          "exposure_s": 79.0,
+          "propid": "2014B-0404",
+          "observer": "Dustin Lang, Rongpu Zhou",
+          "archive_file": "c4d_170303_064713_ooi_r_vx.fits.fz",
+          "md5sum": "af37ac599a15e23d2e1c27e252d51466",
+          "hdr_fwhm_arcsec": 1.0,
+          "edge_dist_px": 572.4,
+          "bad_px_in_9x9": 0,
+          "ap_snr_raw": 7.03,
+          "ap_snr_empirical": 6.13,
+          "rmsRA_arcsec": 0.07,
+          "rmsDec_arcsec": 0.07,
+          "rmsMag": 0.186,
+          "gaia_stars": 81,
+          "gaia_med_dra_arcsec": -0.0357,
+          "gaia_med_ddec_arcsec": -0.0177,
+          "ps1_band": "r",
+          "ps1_stars": 78,
+          "ps1_mag": 23.35,
+          "dr10_forced_snr": {
+            "g": -1.8,
+            "r": -2.08,
+            "z": -2.81
+          },
+          "shifted_null_gt5_dr10lt3p5": "0/36",
+          "emp_noise_scale_4k": 1.146
+        },
+        {
+          "trkSub": "JWR01B",
+          "utc_iso": "2017-03-25T06:39:17.999Z",
+          "expnum": 633587,
+          "ccd": "S31",
+          "filter": "VR",
+          "exposure_s": 600.0,
+          "propid": "2017A-0367",
+          "observer": "S. Sheppard",
+          "archive_file": "c4d_170325_064508_ooi_VR_vx.fits.fz",
+          "md5sum": "8b7e9ee937b2217bc47608b3e05a7fe5",
+          "hdr_fwhm_arcsec": 1.77,
+          "edge_dist_px": 932.2,
+          "bad_px_in_9x9": 0,
+          "ap_snr_raw": 16.92,
+          "ap_snr_empirical": 12.53,
+          "rmsRA_arcsec": 0.06,
+          "rmsDec_arcsec": 0.066,
+          "rmsMag": 0.096,
+          "gaia_stars": 61,
+          "gaia_med_dra_arcsec": -0.0068,
+          "gaia_med_ddec_arcsec": -0.0229,
+          "ps1_band": "r",
+          "ps1_stars": 46,
+          "ps1_mag": 23.26,
+          "dr10_forced_snr": {
+            "g": 0.32,
+            "r": 1.18,
+            "z": 0.36
+          },
+          "shifted_null_gt5_dr10lt3p5": "1/36",
+          "emp_noise_scale_4k": 1.35
+        },
+        {
+          "trkSub": "JWR01B",
+          "utc_iso": "2017-03-25T06:49:46.046Z",
+          "expnum": 633588,
+          "ccd": "N15",
+          "filter": "VR",
+          "exposure_s": 600.0,
+          "propid": "2017A-0367",
+          "observer": "S. Sheppard",
+          "archive_file": "c4d_170325_065536_ooi_VR_v1.fits.fz",
+          "md5sum": "f85cc52300fca32ba29b28a8277ba5de",
+          "hdr_fwhm_arcsec": 1.86,
+          "edge_dist_px": 437.0,
+          "bad_px_in_9x9": 0,
+          "ap_snr_raw": 10.34,
+          "ap_snr_empirical": 7.63,
+          "rmsRA_arcsec": 0.104,
+          "rmsDec_arcsec": 0.104,
+          "rmsMag": 0.151,
+          "gaia_stars": 71,
+          "gaia_med_dra_arcsec": -0.0046,
+          "gaia_med_ddec_arcsec": -0.0165,
+          "ps1_band": "r",
+          "ps1_stars": 53,
+          "ps1_mag": 23.07,
+          "dr10_forced_snr": {
+            "g": 0.32,
+            "r": -0.37,
+            "z": 0.23
+          },
+          "shifted_null_gt5_dr10lt3p5": "0/36",
+          "emp_noise_scale_4k": 1.355
+        },
+        {
+          "trkSub": "JWR01B",
+          "utc_iso": "2017-03-25T07:08:48.646Z",
+          "expnum": 633589,
+          "ccd": "N15",
+          "filter": "VR",
+          "exposure_s": 600.0,
+          "propid": "2017A-0367",
+          "observer": "S. Sheppard",
+          "archive_file": "c4d_170325_071438_ooi_VR_v1.fits.fz",
+          "md5sum": "e775819f33b3f7733e61ac25e8c3b405",
+          "hdr_fwhm_arcsec": 1.82,
+          "edge_dist_px": 431.4,
+          "bad_px_in_9x9": 0,
+          "ap_snr_raw": 16.18,
+          "ap_snr_empirical": 11.87,
+          "rmsRA_arcsec": 0.066,
+          "rmsDec_arcsec": 0.067,
+          "rmsMag": 0.094,
+          "gaia_stars": 69,
+          "gaia_med_dra_arcsec": -0.0118,
+          "gaia_med_ddec_arcsec": -0.0088,
+          "ps1_band": "r",
+          "ps1_stars": 52,
+          "ps1_mag": 23.13,
+          "dr10_forced_snr": {
+            "g": -1.74,
+            "r": -0.35,
+            "z": 0.98
+          },
+          "shifted_null_gt5_dr10lt3p5": "0/36",
+          "emp_noise_scale_4k": 1.363
+        },
+        {
+          "trkSub": "JWR01C",
+          "utc_iso": "2019-02-25T09:26:39.370Z",
+          "expnum": 827491,
+          "ccd": "S11",
+          "filter": "i",
+          "exposure_s": 90.0,
+          "propid": "2019A-0305",
+          "observer": "Sid Mau, Douglas Tucker, Clara Martinez-Vasquez",
+          "archive_file": "c4d_190225_092554_ooi_i_v1.fits.fz",
+          "md5sum": "300189f729d15ef43f32138494713c26",
+          "hdr_fwhm_arcsec": 0.89,
+          "edge_dist_px": 398.8,
+          "bad_px_in_9x9": 0,
+          "ap_snr_raw": 5.15,
+          "ap_snr_empirical": 4.63,
+          "rmsRA_arcsec": 0.082,
+          "rmsDec_arcsec": 0.082,
+          "rmsMag": 0.237,
+          "gaia_stars": 75,
+          "gaia_med_dra_arcsec": -0.015,
+          "gaia_med_ddec_arcsec": -0.0221,
+          "ps1_band": "i",
+          "ps1_stars": 70,
+          "ps1_mag": 22.94,
+          "dr10_forced_snr": {
+            "g": 2.6,
+            "r": 1.02,
+            "z": 2.45
+          },
+          "shifted_null_gt5_dr10lt3p5": "0/36",
+          "emp_noise_scale_4k": 1.113
+        },
+        {
+          "trkSub": "JWR01D",
+          "utc_iso": "2024-03-19T08:23:02.270Z",
+          "expnum": 1283702,
+          "ccd": "N27",
+          "filter": "VR",
+          "exposure_s": 250.0,
+          "propid": "2024A-463033",
+          "observer": "Scott Sheppard",
+          "archive_file": "c4d_240319_082057_ooi_VR_v1.fits.fz",
+          "md5sum": "c6a64b733ffbe32d8b37f5c256703cf2",
+          "hdr_fwhm_arcsec": 1.2,
+          "edge_dist_px": 424.3,
+          "bad_px_in_9x9": 0,
+          "ap_snr_raw": 16.52,
+          "ap_snr_empirical": 12.08,
+          "rmsRA_arcsec": 0.046,
+          "rmsDec_arcsec": 0.046,
+          "rmsMag": 0.095,
+          "gaia_stars": 67,
+          "gaia_med_dra_arcsec": -0.1331,
+          "gaia_med_ddec_arcsec": -0.1609,
+          "ps1_band": "r",
+          "ps1_stars": 64,
+          "ps1_mag": 23.09,
+          "dr10_forced_snr": {
+            "g": 3.42,
+            "r": 2.45,
+            "z": 0.78
+          },
+          "shifted_null_gt5_dr10lt3p5": "0/36",
+          "emp_noise_scale_4k": 1.368
+        }
+      ],
+      "recovery_ephemeris_2026_2028_geocentric_500": [
+        {
+          "utc": "2026-12-15T00:00:00Z",
+          "ra_deg": 208.0844,
+          "dec_deg": -6.56586,
+          "r_helio_au": 39.033,
+          "delta_au": 39.599,
+          "phase_deg": 1.17,
+          "r_mag_pred": 23.3,
+          "sig_maj_arcsec": 0.345,
+          "sig_min_arcsec": 0.167,
+          "pa_deg": 115.4
+        },
+        {
+          "utc": "2027-02-15T00:00:00Z",
+          "ra_deg": 208.49093,
+          "dec_deg": -6.60287,
+          "r_helio_au": 39.033,
+          "delta_au": 38.579,
+          "phase_deg": 1.29,
+          "r_mag_pred": 23.26,
+          "sig_maj_arcsec": 0.374,
+          "sig_min_arcsec": 0.174,
+          "pa_deg": 114.1
+        },
+        {
+          "utc": "2027-04-15T00:00:00Z",
+          "ra_deg": 207.61662,
+          "dec_deg": -6.21977,
+          "r_helio_au": 39.034,
+          "delta_au": 38.036,
+          "phase_deg": 0.15,
+          "r_mag_pred": 23.09,
+          "sig_maj_arcsec": 0.354,
+          "sig_min_arcsec": 0.179,
+          "pa_deg": 114.2
+        },
+        {
+          "utc": "2027-06-15T00:00:00Z",
+          "ra_deg": 206.58929,
+          "dec_deg": -5.90634,
+          "r_helio_au": 39.034,
+          "delta_au": 38.467,
+          "phase_deg": 1.25,
+          "r_mag_pred": 23.25,
+          "sig_maj_arcsec": 0.366,
+          "sig_min_arcsec": 0.181,
+          "pa_deg": 113.6
+        },
+        {
+          "utc": "2028-02-15T00:00:00Z",
+          "ra_deg": 209.97545,
+          "dec_deg": -7.25695,
+          "r_helio_au": 39.037,
+          "delta_au": 38.611,
+          "phase_deg": 1.31,
+          "r_mag_pred": 23.26,
+          "sig_maj_arcsec": 0.475,
+          "sig_min_arcsec": 0.192,
+          "pa_deg": 113.9
+        },
+        {
+          "utc": "2028-04-15T00:00:00Z",
+          "ra_deg": 209.10487,
+          "dec_deg": -6.87988,
+          "r_helio_au": 39.038,
+          "delta_au": 38.041,
+          "phase_deg": 0.16,
+          "r_mag_pred": 23.1,
+          "sig_maj_arcsec": 0.45,
+          "sig_min_arcsec": 0.197,
+          "pa_deg": 114.0
+        }
+      ],
+      "intra_night_motion_2017_03_25": {
+        "expnums": [
+          633587,
+          633588,
+          633589
+        ],
+        "span_min": 29.51,
+        "dra_cosdec_arcsec": -1.338,
+        "ddec_arcsec": 0.584,
+        "total_arcsec": 1.46
+      },
+      "apparition_night_pattern": "1/3/2/1 (2016/2017/2019/2024; meets MPC 3-night-in-one-apparition rule conditional on W84 archival acceptance)",
+      "shifted_aperture_control_at_snr5": {
+        "triggers_dr10_lt_3p5": "1/216",
+        "detail": "1 of 216 fixed shifted apertures (EXPNUM 633587 at 50\", S/N=5.53) passed the max(DR10 g,r,z) < 3.5 rule with DR10 z = +3.38. Three 2017-03-25 CCDs share common sky fields."
+      },
+      "excluded_and_supplementary_frames": [
+        {
+          "frame": "2016-03-01 DECam z 80s EXPNUM 521806 N19",
+          "detail": "Omitted: aperture S/N 4.75 with DR10 z = +3.68 at target position (may include DECaLS/DELVE epoch contribution or a faint background source)."
+        },
+        {
+          "frame": "2021-03-18 DECam i 90s EXPNUM 974646 S7",
+          "detail": "Omitted (below S/N 5.0 threshold): aperture S/N 4.54, PS1 i = 22.88, DR10 g=-2.19, r=+1.11, z=-0.32. Including it raises RMS_1D from 0.074\" to 0.095\" with a 0.34\" residual and 2.43-sigma holdout discrepancy, while reducing the blind 2024 holdout offset from 1.93\" to 0.27\"."
+        }
+      ]
+    },
+    {
+      "designation": "H371151+H301222+H204800",
+      "itf_tracklets_T09": [
+        "H371151",
+        "H301222",
+        "H204800"
+      ],
+      "archival_tracklets_W84": [
+        "JWR02A"
+      ],
+      "n_obs": 20,
+      "n_nights": 5,
+      "n_oppositions": 3,
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "arc_days": 768.6618,
+      "arc_years": 2.1,
+      "observatories": [
+        "T09",
+        "W84"
+      ],
+      "state_barycentric_icrf_j2000": {
+        "epoch_tdb_jd": 2457482.964949,
+        "units": "AU, AU/day (ICRF equatorial J2000, Solar System barycenter)",
+        "state_vector": [
+          -40.37343221452704,
+          -4.685854335079472,
+          -0.3717806723254915,
+          0.00032540097022484686,
+          -0.002503447099800956,
+          -0.0011581264930036735
+        ],
+        "cov_unit_svd": [
+          [
+            2.6404728534517974e-05,
+            3.054965745815168e-06,
+            2.237175432814951e-07,
+            -2.679392717132834e-07,
+            -3.8111540968800044e-08,
+            -5.478062839068237e-09
+          ],
+          [
+            3.054965745815168e-06,
+            3.5665043783347243e-07,
+            2.5903127764346406e-08,
+            -3.004758420620615e-08,
+            -4.273683452671429e-09,
+            -6.10894104711186e-10
+          ],
+          [
+            2.237175432814951e-07,
+            2.5903127764346406e-08,
+            4.925033690015827e-09,
+            -2.1498215016543583e-09,
+            -3.048474314725882e-10,
+            -5.0667828489390234e-11
+          ],
+          [
+            -2.679392717132834e-07,
+            -3.004758420620615e-08,
+            -2.1498215016543583e-09,
+            9.739546457694042e-09,
+            1.4407461022892683e-09,
+            2.2449453094532504e-10
+          ],
+          [
+            -3.8111540968800044e-08,
+            -4.273683452671429e-09,
+            -3.0484743147258815e-10,
+            1.4407461022892683e-09,
+            2.1329249269573056e-10,
+            3.326489407867984e-11
+          ],
+          [
+            -5.478062839068238e-09,
+            -6.10894104711186e-10,
+            -5.0667828489390234e-11,
+            2.2449453094532504e-10,
+            3.326489407867984e-11,
+            5.243913530863618e-12
+          ]
+        ]
+      },
+      "orbit_barycentric_j2000_ecliptic": {
+        "epoch_tdb_jd": 2457482.964949,
+        "epoch_tdb_mjd": 57482.464949,
+        "a_au": 43.15884,
+        "e": 0.058856,
+        "inc_deg": 2.54113,
+        "node_deg": 63.9345,
+        "peri_deg": 131.2695,
+        "M_deg": 352.0606,
+        "q_au": 40.61868,
+        "Q_au": 45.69899,
+        "n_deg_per_day": 0.0034784893,
+        "period_yr": 283.35,
+        "tisserand_neptune": 3.0863,
+        "sigma_formal_0p15_arcsec": {
+          "a": 0.012933,
+          "e": 0.000516,
+          "i": 0.000368,
+          "node": 0.012826,
+          "peri": 5.540516,
+          "M": 4.91095,
+          "q": 0.033765,
+          "Q": 0.011138,
+          "P_yr": 0.127359
+        },
+        "sigma_empirical": {
+          "a": 0.009705,
+          "e": 0.000387,
+          "i": 0.000276,
+          "node": 0.009625,
+          "peri": 4.157926,
+          "M": 3.685463,
+          "q": 0.025339,
+          "Q": 0.008359,
+          "P_yr": 0.095577
+        }
+      },
+      "orbit_heliocentric_j2000_ecliptic": {
+        "epoch_tdb_jd": 2457482.964949,
+        "a_au": 43.47841,
+        "e": 0.065582,
+        "inc_deg": 2.53957,
+        "node_deg": 63.9935,
+        "peri_deg": 130.0676,
+        "M_deg": 353.1735,
+        "q_au": 40.62699,
+        "Q_au": 46.32983,
+        "n_deg_per_day": 0.003437903,
+        "period_yr": 286.69
+      },
+      "perihelion_timing": null,
+      "fit_quality": {
+        "nbody_rms_1d_arcsec": 0.10378,
+        "nbody_rms_2d_arcsec": 0.14677,
+        "nbody_rms_ra_arcsec": 0.09848,
+        "nbody_rms_dec_arcsec": 0.10883,
+        "nbody_max_err_arcsec": 0.29186,
+        "solver_step_invariance_2027_04_15": {
+          "shift_0p2x_arcsec": 0.0,
+          "shift_5x_arcsec": 0.0,
+          "maj_0p2x_arcsec": 74.624,
+          "maj_1x_arcsec": 74.659,
+          "maj_5x_arcsec": 74.652
+        },
+        "station_offset_W84_minus_T09": {
+          "mean_W84_minus_T09_dra_arcsec": 0.0247,
+          "mean_W84_minus_T09_ddec_arcsec": 0.0493
+        },
+        "photometry_bowell1989_G0p15": {
+          "formula": "Full Bowell et al. (1989) IAU H-G phase law with W = exp(-90.56 * tan(alpha/2)^2) low-phase blending",
+          "per_band_summary": {
+            "g": {
+              "n": 6,
+              "H_median": 9.333,
+              "H_mean": 9.3,
+              "H_sample_std": 0.446,
+              "H_min": 8.733,
+              "H_max": 9.933
+            },
+            "i": {
+              "n": 8,
+              "H_median": 7.939,
+              "H_mean": 7.901,
+              "H_sample_std": 0.127,
+              "H_min": 7.703,
+              "H_max": 8.039
+            },
+            "r": {
+              "n": 6,
+              "H_median": 8.208,
+              "H_mean": 8.267,
+              "H_sample_std": 0.342,
+              "H_min": 7.814,
+              "H_max": 8.757
+            }
+          },
+          "illustrative_diameter_km_pV_0p20_to_0p04_Vr_0p25": [
+            60.5,
+            135.2
+          ],
+          "illustrative_diameter_km_pV_0p20_to_0p04_Vr_0p50": [
+            53.9,
+            120.5
+          ]
+        }
+      },
+      "cold_start_looo_holdouts": {
+        "2016": {
+          "n_hold": 11,
+          "train_rms_1d_arcsec": 0.0683,
+          "all_hold_med_sep_arcsec": 46.662,
+          "all_hold_max_sep_arcsec": 47.032,
+          "first_obs_utc": "2016-04-02T09:26:31.488Z",
+          "first_obs_sep_arcsec": 46.517,
+          "first_obs_pred_1sig_maj_arcsec": 74.03,
+          "first_obs_pred_1sig_min_arcsec": 0.143,
+          "first_obs_mahal_pred_plus_0p15": 1.14
+        },
+        "2017": {
+          "n_hold": 8,
+          "train_rms_1d_arcsec": 0.1172,
+          "all_hold_med_sep_arcsec": 15.344,
+          "all_hold_max_sep_arcsec": 15.537,
+          "first_obs_utc": "2017-02-02T14:51:43.200Z",
+          "first_obs_sep_arcsec": 8.689,
+          "first_obs_pred_1sig_maj_arcsec": 36.81,
+          "first_obs_pred_1sig_min_arcsec": 0.519,
+          "first_obs_mahal_pred_plus_0p15": 0.28
+        },
+        "2018": {
+          "n_hold": 1,
+          "train_rms_1d_arcsec": 0.1058,
+          "all_hold_med_sep_arcsec": 0.151,
+          "all_hold_max_sep_arcsec": 0.151,
+          "first_obs_utc": "2018-05-11T01:19:31.690Z",
+          "first_obs_sep_arcsec": 0.151,
+          "first_obs_pred_1sig_maj_arcsec": 8.637,
+          "first_obs_pred_1sig_min_arcsec": 0.15,
+          "first_obs_mahal_pred_plus_0p15": 0.49
+        }
+      },
+      "decam_archival_recoveries": [
+        {
+          "trkSub": "JWR02A",
+          "utc_iso": "2018-05-11T01:19:31.690Z",
+          "expnum": 744782,
+          "ccd": "S18",
+          "filter": "VR",
+          "exposure_s": 550.0,
+          "propid": "2018A-0393",
+          "observer": "Scott Sheppard",
+          "archive_file": "c4d_180511_011456_ooi_VR_v1.fits.fz",
+          "md5sum": "150dd9617d521c44828dc42dd5ab339b",
+          "hdr_fwhm_arcsec": 1.36,
+          "edge_dist_px": 79.8,
+          "bad_px_in_9x9": 0,
+          "ap_snr_raw": 8.53,
+          "ap_snr_empirical": 6.09,
+          "rmsRA_arcsec": 0.096,
+          "rmsDec_arcsec": 0.096,
+          "rmsMag": 0.183,
+          "gaia_stars": 88,
+          "gaia_med_dra_arcsec": -0.0403,
+          "gaia_med_ddec_arcsec": -0.0389,
+          "ps1_band": "r",
+          "ps1_stars": 69,
+          "ps1_mag": 23.98,
+          "dr10_forced_snr": {
+            "g": 1.8,
+            "r": -0.05,
+            "z": 0.04
+          },
+          "shifted_null_gt5_dr10lt3p5": "0/23",
+          "emp_noise_scale_4k": 1.401
+        }
+      ],
+      "recovery_ephemeris_2026_2028_geocentric_500": [
+        {
+          "utc": "2026-12-15T00:00:00Z",
+          "ra_deg": 201.71554,
+          "dec_deg": -7.29255,
+          "r_helio_au": 40.63,
+          "delta_au": 41.115,
+          "phase_deg": 1.2,
+          "r_mag_pred": 24.47,
+          "sig_maj_arcsec": 73.76,
+          "sig_min_arcsec": 0.584,
+          "pa_deg": 113.7
+        },
+        {
+          "utc": "2027-02-15T00:00:00Z",
+          "ra_deg": 201.92987,
+          "dec_deg": -7.33917,
+          "r_helio_au": 40.631,
+          "delta_au": 40.09,
+          "phase_deg": 1.17,
+          "r_mag_pred": 24.41,
+          "sig_maj_arcsec": 77.977,
+          "sig_min_arcsec": 0.609,
+          "pa_deg": 113.5
+        },
+        {
+          "utc": "2027-04-15T00:00:00Z",
+          "ra_deg": 200.99728,
+          "dec_deg": -6.95715,
+          "r_helio_au": 40.633,
+          "delta_au": 39.631,
+          "phase_deg": 0.07,
+          "r_mag_pred": 24.25,
+          "sig_maj_arcsec": 74.659,
+          "sig_min_arcsec": 0.625,
+          "pa_deg": 113.7
+        },
+        {
+          "utc": "2027-06-15T00:00:00Z",
+          "ra_deg": 200.08021,
+          "dec_deg": -6.6244,
+          "r_helio_au": 40.634,
+          "delta_au": 40.152,
+          "phase_deg": 1.27,
+          "r_mag_pred": 24.42,
+          "sig_maj_arcsec": 69.552,
+          "sig_min_arcsec": 0.626,
+          "pa_deg": 114.1
+        },
+        {
+          "utc": "2028-02-15T00:00:00Z",
+          "ra_deg": 203.27402,
+          "dec_deg": -7.9184,
+          "r_helio_au": 40.64,
+          "delta_au": 40.124,
+          "phase_deg": 1.19,
+          "r_mag_pred": 24.41,
+          "sig_maj_arcsec": 93.442,
+          "sig_min_arcsec": 0.665,
+          "pa_deg": 113.3
+        },
+        {
+          "utc": "2028-04-15T00:00:00Z",
+          "ra_deg": 202.33913,
+          "dec_deg": -7.53983,
+          "r_helio_au": 40.642,
+          "delta_au": 39.64,
+          "phase_deg": 0.06,
+          "r_mag_pred": 24.25,
+          "sig_maj_arcsec": 90.02,
+          "sig_min_arcsec": 0.682,
+          "pa_deg": 113.5
+        }
+      ],
+      "apparition_night_pattern": "2/2/1 (2016/2017/2018; 4 Subaru nights plus a single-frame 2018 DECam candidate recovery; requires one additional night in any apparition for routine MPC ITF-to-ITF acceptance)",
+      "static_sky_veto_2018_05_09": {
+        "frames": [
+          {
+            "expnum": 744039,
+            "date_obs_utc": "2018-05-09T00:50:14.420395",
+            "ccd": "S18",
+            "exptime_s": 600.0,
+            "ps1_zp_r": 31.28,
+            "lim5_r_empirical": 23.27,
+            "emp_noise_scale_4k": 1.278,
+            "fixed_may11_pos_raw_snr": -1.62,
+            "fixed_may11_pos_emp_snr": -1.27,
+            "expected_static_r2398_emp_snr": 2.6
+          },
+          {
+            "expnum": 744049,
+            "date_obs_utc": "2018-05-09T02:46:56.461456",
+            "ccd": "N29",
+            "exptime_s": 700.0,
+            "ps1_zp_r": 31.65,
+            "lim5_r_empirical": 23.64,
+            "emp_noise_scale_4k": 1.273,
+            "fixed_may11_pos_raw_snr": 0.37,
+            "fixed_may11_pos_emp_snr": 0.29,
+            "expected_static_r2398_emp_snr": 3.67
+          }
+        ],
+        "combined_static_r2398_rejection_sigma": 5.0
+      },
+      "shifted_aperture_control_at_snr5": {
+        "triggers_dr10_lt_3p5": "0/23",
+        "detail": "0 of 23 fixed shifted apertures on EXPNUM 744782 S18 reached S/N 5.0 (one-sided 95% CL upper limit 12.2% per fixed aperture). Independent static-source rejection is instead supplied by the 2018-05-09 fixed-sky veto."
+      },
+      "excluded_and_supplementary_frames": [
+        {
+          "frame": "2018-05-09 DECam VR 600s EXPNUM 744039 S18 and 700s EXPNUM 744049 N29",
+          "detail": "Shallower nights (empirical 5-sigma PS1 r limits 23.27 and 23.64 vs 24.24 on 2018-05-11). Not used as astrometric confirmations because a faint static neighbor sits 1.17\" cross-track from the moving position on N29. Used instead as a fixed-sky static-source veto at the 2018-05-11 coordinates."
+        },
+        {
+          "frame": "2018-05-12 DECam VR 480s",
+          "detail": "Predicted sky position fell inside an inter-CCD focal-plane gap."
+        }
+      ]
+    }
+  ]
+}

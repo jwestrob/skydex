@@ -1,0 +1,20 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory, DECam
+# submitter
+! name J. West-Roberts
+# observers
+! name S. Sheppard
+# measurers
+! name J. West-Roberts
+# telescope
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# software
+! astrometry Gaia DR3 local median WCS translation
+! photometry Aperture photometry calibrated to PS1 DR2
+permID |provID     |trkSub |mode|stn |obsTime                 |ra         |dec        |rmsRA |rmsDec|astCat |mag  |rmsMag|band|photCat|exp |remarks
+       |           | JWR02A|CCD |W84 |2018-05-11T01:19:31.690Z|188.5015925| -1.3695040| 0.096| 0.096|Gaia3  |23.98| 0.183|   r|PS1_DR2| 550|Archival DECam exp 744782 S18 (550s VR filter, PROPID 2018A-0393, PS1 DR2 r zero point)
