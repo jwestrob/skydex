@@ -54,7 +54,20 @@
     "split_phase_drift_cycles": 0.00136836,
     "split_phase_drift_sec": 26.96296968,
     "empirical_p_chance_highamp_cv": 0.00039,
-    "empirical_p_chance_all_cv": 0.00118
+    "empirical_p_chance_all_cv": 0.00118,
+    "ztf_r_total_cycles": 11855.03,
+    "period_g_blind_days": 1.245286,
+    "ztf_g_blind_fap": 0.1259,
+    "ztf_g_single_freq_p_at_r": 0.00012847667672123212,
+    "ztf_r_median_decline_mag": 0.903188,
+    "split_phase_drift_sec_err": 184.89,
+    "double_period_odd_harmonic_p": 0.0002543128709063919,
+    "night_single_g_mag": 20.25369,
+    "night_single_g_err": 0.12872,
+    "night_paired_r_mag_8min": 19.68935,
+    "night_paired_g_minus_r": 0.56434,
+    "empirical_p_chance_268_fields_highamp_cv": 0.0993,
+    "empirical_p_chance_268_fields_all_cv": 0.2713
   },
   "swift_background_agn": {
     "swift_name": "2SXPS J190444.5-070739",
@@ -242,5 +255,5 @@
       ]
     ]
   },
-  "figure_bytes": 127616
+  "figure_bytes": 119204
 }

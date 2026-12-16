@@ -1,9 +1,9 @@
 ---
 id: psr-j1904-0708-black-widow-counterpart
-name: Gaia DR4 4205482687504597632 (Optical Counterpart Candidate to PSR J1904-0708 / 4FGL J1904.7-0708)
-short_description: Uncataloged 5.47-hr irradiated spider optical counterpart to FAST MSP PSR J1904-0708; rules out Swift AGN
-claim: 'Candidate optical black-widow spider counterpart to the single-epoch 2.06 ms FAST millisecond pulsar PSR J1904-0708 inside the 68% core of unassociated gamma-ray source 4FGL J1904.7-0708: Gaia DR4 4205482687504597632 (G = 20.00, BP-RP = 0.88, 0.58'' from the Fermi centroid) exhibits a phase-coherent P = 5.4735024 hr (0.228062600 d, FAP = 2.71e-94) single-peaked day-side irradiation light curve across 7.4 years of ZTF photometry (439 r, 96 g observations), holding phase to 27 s across 7,827 orbits with a >1.5 mag night-side drop and redder minimum color (1/32 g detections near minimum). Simultaneously, Gaia DR4 astrometry (zero proper motion, prob_agn = 0.9989) and an aperiodic 0.43-mag ZTF state jump establish that the archival Swift-XRT source 2SXPS J190444.5-070739 (Gaia DR4 4205482893680961024) is an unrelated background AGN.'
-claim_type: new discovery
+name: Gaia DR4 4205482687504597632 (Candidate 5.47-hr Optical Counterpart to PSR J1904-0708 / 4FGL J1904.7-0708)
+short_description: Candidate 5.47-hr optical variable (0.90-mag ZTF r swing) inside 4FGL J1904.7-0708; Swift source is a likely AGN
+claim: 'Candidate 5.4735-hour optical counterpart to the single-epoch 2.06 ms FAST millisecond pulsar PSR J1904-0708 inside the 68% core of unassociated gamma-ray source 4FGL J1904.7-0708. Across 439 ZTF r-band detections spanning 7.4 years (11,855 cycles), Gaia DR4 4205482687504597632 (G = 20.00, BP - RP = 0.88, 0.58'' from the Fermi centroid) shows a coherent weighted Lomb-Scargle period of P = 5.4735024 hr (0.22806260 d, FAP = 2.71e-94) with a 0.903-mag bright-to-faint median decline (Gaia trimmed G range 2.04 mag). The 96 ZTF g-band detections support modulation at the prespecified r-band frequency (single-frequency p = 1.28e-4) but do not peak there independently. Simultaneously, Gaia DR4 astrometry (near-zero proper motion, prob_agn = 0.9989) and a 0.430-mag ZTF r secular brightening between 2018 and 2019-2025 favor a background AGN for the archival Swift-XRT source 2SXPS J190444.5-070739 (Gaia DR4 4205482893680961024). Physical association with PSR J1904-0708, night-side reddening (catalog photometry lacks exposure-specific upper limits), and binary subtype remain unestablished; a magnetic CV or 10.947-hr ellipsoidal binary remains viable.'
+claim_type: candidate detection
 kind: spider-pulsar-binary
 moving: false
 known_host: false
@@ -11,7 +11,7 @@ discoverer: Jacob West-Roberts (@jwestrob)
 discovered_date: '2026-12-13'
 credit:
   discovered_by: Jacob West-Roberts (@jwestrob)
-  measured_by: Jacob West-Roberts (@jwestrob), with Antigravity (Google DeepMind) as analysis agent
+  measured_by: Jacob West-Roberts (@jwestrob), with AI agents (Antigravity / Gemini, Codex)
 viewer: data-plot
 images:
   cutout: null
@@ -22,7 +22,7 @@ images:
   - legacy
   - unwise
   figure: findings/assets/psr-j1904-0708-black-widow-counterpart/figure.webp
-  figure_caption: 'Left: Localization inside 4FGL J1904.7-0708 showing the Fermi 68%/95% error ellipses and FAST 3'' beam; the irradiated optical counterpart sits 0.58'' from the gamma-ray center, while archival Swift-XRT source 2SXPS J190444.5-070739 is a background AGN. Center: Phase-folded 7.4-year ZTF r and g curves at P = 5.4735024 hr showing symmetric day-side heating and night-side dropout. Right: Split-epoch 2018-2019 vs 2020-2025 stability (27 s drift over 7,827 orbits) contrasted with the aperiodic 0.43-mag secular state jump of the archival Swift AGN.'
+  figure_caption: '(a) Localization inside 4FGL J1904.7-0708 showing the Fermi 68% and 95% error ellipses and FAST 3'' beam; Gaia DR4 4205482687504597632 sits 0.58'' from the gamma-ray center, while archival Swift-XRT source 2SXPS J190444.5-070739 is a likely background AGN at 0.74''. (b) Phase-folded 7.4-year ZTF r (439 obs) and g (96 obs) detections and binned medians at P = 5.473502 hr showing a 0.903-mag bright-to-faint median decline in r. (c) Top: split-epoch ZTF r curves for early 306 vs. late 133 observations (phase offset 27 ± 185 s across the 7,827-cycle median gap). Bottom: 749 ZTF r detections and yearly medians for the archival Swift-XRT AGN showing a -0.430-mag median brightening after 2018.'
 coords:
   ra_deg: 286.197334
   dec_deg: -7.128334
@@ -36,29 +36,29 @@ identifiers:
 - PSR J1904-0708
 - PSO J286.1973-07.1283
 summary_rows:
-- label: Orbital period
-  value: 5.4735024 hr
-  dim: 0.2280626 d · ZTF r FAP 2.7e-94
-- label: 7.4-yr coherence
-  value: 27 s drift
-  dim: across 7,827 orbits (2018-2025)
-- label: Irradiation drop
-  value: '>1.5 mag (r -> g dropout)'
-  dim: peak r=19.60, g=20.23; 1/32 night g
-- label: Fermi/FAST offset
-  value: 0.58' from 4FGL
+- label: ZTF r period
+  value: 5.4735024 hr (0.2280626 d)
+  dim: 439 r obs · FAP 2.71e-94 · g at r freq p = 1.28e-4 (blind g peak 1.245 d)
+- label: Split-epoch phase
+  value: 27 ± 185 s offset
+  dim: early 306 vs late 133 r obs · median gap 7,827 cycles (total span 11,855 cycles)
+- label: Modulation depth
+  value: 0.903 mag ZTF r median decline
+  dim: bright r = 19.60, g = 20.23; faint r = 20.50; Gaia trimmed G range 2.04 mag
+- label: Fermi / FAST offset
+  value: 0.58' from 4FGL center
   dim: inside 68% core & FAST 3' beam
-- label: Empirical P_chance
-  value: 3.9e-4 (single source)
-  dim: 1.18e-3 all Gaia DR4 CVs at 4<=|b|<=10 deg
+- label: Local P_chance
+  value: 3.9e-4 (high-amp CV) / 1.18e-3 (all CV)
+  dim: single-field Poisson odds; ~10%–27% illustrative across 268 unassociated fields
 - label: Swift XRT source
-  value: Background AGN
-  dim: prob_agn=0.9989, zero PM, 0.43m ZTF jump
+  value: Likely background AGN
+  dim: prob_agn = 0.9989, near-zero PM, -0.430 mag ZTF r median shift after 2018
 viewer_data:
   plot:
     mode: scatter
     title: Phase-folded 7.4-year ZTF light curve (P = 5.4735024 hr)
-    x_label: Orbital phase (two cycles; day-side maximum at 0.5)
+    x_label: Orbital phase (two cycles; bright maximum at 0.5)
     y_label: Apparent ZTF magnitude (brighter downward)
     y_invert: true
     series:
@@ -151,10 +151,10 @@ viewer_data:
       - - 1.7083
         - 20.834
 known_check:
-  date: '2026-12-13'
+  date: '2026-12-15'
   sources:
   - SIMBAD
-  - 'ATel #17384'
+  - 'ATel #17384 & ATel #17387 (published 2025-09-11 for 2025-03-23 FAST epoch)'
   - ATNF Pulsar Catalogue
   - AAVSO VSX
   - Fermi 4FGL-DR4
@@ -162,14 +162,14 @@ known_check:
   - OpenAlex
   - arXiv
   - Skydex
-  result: 'ATel #17384 (March 2025) reports only the single-epoch FAST radio spin period (2.06 ms, DM = 87.15 pc cm^-3) for PSR J1904-0708 without an optical counterpart or orbital period. Gaia DR4 4205482687504597632 previously triggered an automated 2019 Gaia Science Alert (Gaia19byg / AT 2019gah; single ZTF alert ZTF22abnvzjo) misclassified as a tentative dwarf nova (VSX type UG:), with zero prior orbital period, zero arXiv papers, zero SIMBAD entries, zero Skydex matches, and zero prior association with 4FGL J1904.7-0708 or PSR J1904-0708.'
+  result: 'ATel #17384 and correction ATel #17387 (Fang et al., published 11 Sep 2025) report a single-epoch 23 March 2025 FAST radio detection of PSR J1904-0708 (P = 2.05794 ± 0.00003 ms, DM = 87.15 ± 0.05 pc cm^-3) and note an archival Swift-XRT source without an optical counterpart or orbital period. Gaia DR4 4205482687504597632 previously triggered an automated May 2019 Gaia Science Alert (Gaia19byg / AT 2019gah; single ZTF alert ZTF22abnvzjo) tentatively typed UG: in AAVSO VSX with zero prior orbital period, zero arXiv papers, zero SIMBAD entries, and zero prior association with 4FGL J1904.7-0708 or PSR J1904-0708.'
 reproduce:
   command: python3 findings/code/psr-j1904-0708-black-widow-counterpart/analyze.py
   files:
   - path: findings/code/psr-j1904-0708-black-widow-counterpart/analyze.py
     label: Standalone public-archive Gaia DR4 + HEASARC + SNAD ZTF reproduction script
   - path: findings/code/psr-j1904-0708-black-widow-counterpart/results.json
-    label: Verified Gaia DR4, ZTF periodogram, coherence, and Swift AGN measurements
+    label: Audited Gaia DR4, ZTF periodogram, split-epoch uncertainty, 2P harmonic test, and Swift AGN measurements
   - path: findings/code/psr-j1904-0708-black-widow-counterpart/ztf_spider.csv
     label: Clean 7.4-year SNAD ZTF r and g photometry for Gaia DR4 4205482687504597632
   - path: findings/code/psr-j1904-0708-black-widow-counterpart/ztf_swift_agn.csv
@@ -179,43 +179,45 @@ reproduce:
 
 ## Evidence
 
-Inside the 68% localization core of the bright, steady, spectrally curved unassociated gamma-ray source **4FGL J1904.7-0708** (`Signif_Avg = 24.9`, `Variability_Index = 22.7`, `PLEC_SigCurv = 6.69`, `b = -6.20 deg`), FAST reported a single-epoch radio detection of the 2.06 ms millisecond pulsar **PSR J1904-0708** (`DM = 87.15 pc cm^-3`, implying `d ~ 3 kpc`) within a 3' beam (ATel #17384), while noting the archival Swift-XRT source `2SXPS J190444.5-070739` as a potential counterpart.
+Inside the 68% localization core of the bright, steady, spectrally curved unassociated gamma-ray source **4FGL J1904.7-0708** (`Signif_Avg = 24.9`, `Variability_Index = 22.7`, `PLEC_SigCurv = 6.69`, `b = -6.20 deg`), FAST reported a single-epoch radio detection on 23 March 2025 of the millisecond pulsar **PSR J1904-0708** (`P = 2.05794 ± 0.00003 ms`, `DM = 87.15 ± 0.05 pc cm^-3`; Fang et al., ATel #17384 and ATel #17387, published 11 September 2025), noting an archival Swift-XRT X-ray source (`(1.0 ± 0.2)e-2 counts/s`, 34 photons) in the region.
 
-Cross-matching ESA Gaia DR4 variability tables and 7.4-year SNAD ZTF photometry across the entire 95% error ellipse resolves both sources cleanly:
+Cross-matching ESA Gaia DR4 variability tables and 7.4-year SNAD ZTF photometry across the 95% error ellipse separates two distinct optical sources inside the 68% core:
 
-1. **Optical black-widow counterpart candidate (`Gaia DR4 4205482687504597632` / `Gaia19byg` / `AT 2019gah`):** Located at `RA = 286.197334 deg, Dec = -7.128334 deg` (`0.58'` from the Fermi centroid, inside both the 68% Fermi core and FAST's 3' beam), this `G = 20.00` (`BP - RP = 0.88`, `RUWE = 1.033`) star previously triggered an automated May 2019 Gaia Science Alert (`Gaia19byg` / `AT 2019gah`, tentatively typed `UG:` in AAVSO VSX without a period or gamma-ray link). Gaia DR4 measures Galactic proper motion `(+2.17, -1.62) mas/yr`, parallax `+0.36 +/- 0.60 mas` (consistent with `d ~ 3 kpc`), large Gaia G-band swing (`trimmed_range_g = 2.04 mag`, `full_range = 2.91 mag`), and `prob_cv = 0.8895` (`prob_agn = 3.92e-05`).
-2. **Clockwork 5.47-hour irradiation waveform:** Across `7.4` years of SNAD ZTF data (`439` `r` and `96` `g` observations, MJD `58256`–`60960`), Lomb-Scargle analysis recovers a single razor-sharp period **`P = 5.4735024 hr`** (`0.228062600 d`, `FAP = 2.71e-94` in `r`), independently recovered in `g` at `0.228061880 d`. Splitting `r`-band observations into `2018-2019` (`306` pts) and `2020-2025` (`133` pts) — separated by `7,827` orbital cycles — preserves the semi-amplitude (`0.553` vs `0.557 mag`) with a phase drift of only `27.0 s`.
-3. **Day-side heating signature:** The folded curve peaks symmetrically at `r = 19.60`, `g = 20.23` (`g - r = +0.64`) and drops by `>1.5 mag` into a faint night-side trough (`r = 20.50` censored near the detection limit). Near orbital minimum, ZTF `r` records `32` detections while `g` records only `1/32` (`g > 21.5`, requiring a redder `g - r > +1.0` night side consistent with pulsar wind irradiation).
-4. **Disqualifying the archival Swift-XRT source (`2SXPS J190444.5-070739`):** Its `0.35"` optical match is `Gaia DR4 4205482893680961024` (`G = 19.77`, `0.74'` from the Fermi center), which shows zero proper motion (`-0.23, -0.18 mas/yr`), zero parallax (`-0.16 +/- 0.41 mas`), Gaia DR4 `prob_agn = 0.9989` (`prob_blazar = 0.765`), and an aperiodic `0.43-mag` secular brightening between 2018 and 2019-2025 across `749` ZTF `r` epochs.
+1. **Candidate optical counterpart (`Gaia DR4 4205482687504597632` / `Gaia19byg` / `AT 2019gah`):** Located at `RA = 286.197334 deg, Dec = -7.128334 deg` (`0.58'` from the Fermi centroid, inside both the 68% core and a 3' FAST beam centered on 4FGL), this `G = 20.00` (`BP - RP = 0.88`, `RUWE = 1.033`) star previously triggered an automated May 2019 Gaia Science Alert (`Gaia19byg` / `AT 2019gah`, tentatively typed `UG:` in AAVSO VSX without a period or gamma-ray link). Gaia DR4 measures Galactic proper motion `(+2.17, -1.62) mas/yr`, parallax `+0.36 ± 0.60 mas`, Gaia G-band variability `trimmed_range_g = 2.04 mag` (`full_range = 2.91 mag`), and classifier probabilities `prob_cv = 0.8895` and `prob_agn = 3.92e-05`.
+2. **Coherent 5.4735-hour ZTF r-band modulation:** Across 7.4 years of SNAD ZTF photometry (`439` `r` detections spanning MJD `58256.46`–`60960.15`, `11,855` cycles; `96` `g` detections spanning MJD `58259.42`–`60944.20`), weighted Lomb-Scargle analysis in `r` recovers **`P_r = 5.4735024 hr`** (`0.22806260 d`, `FAP = 2.71e-94`). A blind Lomb-Scargle search on the 96 `g` detections peaks at `1.2453 d` (`FAP = 0.126`) rather than `5.47 hr`; at the prespecified `r`-band frequency, `g` supports modulation with single-frequency `p = 1.28e-4`. Splitting `r` into the early 306 detections (2018–2019 plus two May 2020 points) and late 133 detections (2020–2025, separated by a median gap of `1,785.05 d` = `7,827` cycles) yields consistent semi-amplitudes (`0.553` vs. `0.557 mag`) and a phase offset of `27 ± 185 s` (fixed-period uncertainty).
+3. **Measured ZTF amplitude and color limitation:** The folded `r` light curve has a bright-window (`phi in [0.40, 0.60]`) median of `r = 19.598` (`g = 20.234`) and a faint-window (`|phi| <= 0.12`) median of `r = 20.502`, giving a measured **`0.903 mag`** bright-to-faint median decline (`1.060 mag` across plotted `r`-bin medians). Within `±0.12` cycles of minimum, the SNAD catalog contains `32` `r` detections and `1` `g` detection without exposure-specific upper limits; that lone `g` detection (`20.254 ± 0.129` at MJD `58342.3178`) paired with an `r` detection 8.4 minutes later (`19.689 ± 0.098`) gives `g - r ≈ 0.56 ± 0.16`, consistent with the bright-window color (`0.64`). Night-side reddening and any `>1.5 mag` ZTF drop are therefore unestablished without forced photometry.
+4. **Likely background AGN for the archival Swift-XRT source (`2SXPS J190444.5-070739`):** Its `0.35"` optical match is `Gaia DR4 4205482893680961024` (`G = 19.77`, `0.74'` from the Fermi center), which shows near-zero proper motion (`-0.23, -0.18 mas/yr`), parallax `-0.16 ± 0.41 mas`, Gaia DR4 `prob_agn = 0.9989` (`prob_blazar = 0.765`), and a `-0.430 mag` median brightening in ZTF `r` from `19.830` in 2018 (288 detections) to `19.400` in 2019–2025 (461 detections), with no convincing periodic signal at `5.47 hr`.
 
 ## Measured
 
-- **Optical counterpart (`Gaia DR4 4205482687504597632`):** `P_r = 0.228062600 d` (`5.4735024 hr`), `P_g = 0.228061880 d`, `FAP = 2.71e-94`, split-epoch phase drift `27.0 s` over `7,827` orbits, `r_peak = 19.60`, `g_peak = 20.23`, night-side `g` dropout `1/32`, offset `0.58'` from `4FGL J1904.7-0708`.
-- **Empirical chance-alignment rate:** Across 268 unassociated 4FGL-DR4 ellipses (`2.648 deg^2`), Gaia DR4 contains only 3 `CV`-classified stars with `trimmed_range_g > 0.8 mag` (this target, confirmed spider `4FGL J1838.2+3223`, and southern candidate `4FGL J1905.2-5120`). Using the mid-latitude (`4 <= |b| <= 10 deg`) density (`1.32 deg^-2` high-amplitude `CV`, `3.95 deg^-2` all `CV`), the single-source Poisson probability inside `r = 0.58'` is `P_chance = 3.9e-4` (`1.18e-3` for all `CV`s).
-- **Archival Swift source (`Gaia DR4 4205482893680961024`):** `prob_agn = 0.9989`, `prob_blazar = 0.765`, zero proper motion, `0.43-mag` aperiodic ZTF brightening.
+- **Optical variable (`Gaia DR4 4205482687504597632`):** `P_r = 0.22806260 d` (`5.4735024 hr`, `FAP = 2.71e-94` across `439` `r` obs / `11,855` cycles), blind `g`-band peak `1.2453 d` (`FAP = 0.126`), `g` single-frequency modulation at `f_r` `p = 1.28e-4`, split-epoch phase offset `27 ± 185 s` across the `7,827`-cycle median gap, `r_bright = 19.598`, `g_bright = 20.234`, `r_faint = 20.502` (`0.903 mag` decline), Gaia `trimmed_range_g = 2.04 mag`, offset `0.584'` from `4FGL J1904.7-0708`.
+- **Double-period harmonic check (`2P = 10.947 hr`):** A weighted 6-harmonic F-test on ZTF `r` comparing even harmonics (`[2, 4, 6]`) against full harmonics (`[1..6]`) yields `p = 2.54e-4`, indicating statistically significant asymmetry between alternating cycles at `2P` while leaving ellipsoidal modulation at `2P` viable pending spectroscopy.
+- **Local versus survey-wide chance-alignment odds:** Using mid-latitude (`4 <= |b| <= 10 deg`) Gaia DR4 `CV` densities (`1.32 deg^-2` for `trimmed_range_g > 0.8 mag`, `3.95 deg^-2` all `CV`), the single-field Poisson probability inside `r = 0.584'` is `P_chance = 3.9e-4` (`1.18e-3` all `CV`). Because the parent search scanned 268 unassociated 4FGL fields, naive survey-wide trials without conditioning on confirmed FAST pulsars yield illustrative rates of `10%` (high-amplitude `CV`) and `27%` (all `CV`).
+- **Archival Swift source (`Gaia DR4 4205482893680961024`):** `prob_agn = 0.9989`, `prob_blazar = 0.765`, near-zero proper motion, `-0.430 mag` ZTF `r` median shift (`2018` vs. `2019–2025`).
 
 ## Inferred
 
-The strictly phase-coherent `5.4735 hr` single-peaked day-side heating curve, deep `>1.5 mag` optical amplitude, redder night-side color, Galactic kinematics, and `0.58'` coincidence inside the 68% core of a curved, steady Fermi-LAT source hosting the confirmed 2.06 ms FAST pulsar `PSR J1904-0708` match a black-widow millisecond pulsar binary whose low-mass companion is strongly irradiated by the pulsar wind.
+The phase-coherent `5.4735 hr` optical modulation, `0.903 mag` ZTF `r` decline (`2.04 mag` Gaia trimmed `G` range), Galactic proper motion, and `0.58'` position inside the 68% core of a curved, steady Fermi-LAT source hosting the confirmed 2.06 ms FAST pulsar `PSR J1904-0708` make `Gaia DR4 4205482687504597632` a candidate spider millisecond pulsar companion (black widow or redback; photometry provides no companion mass to distinguish subtypes), while Gaia astrometry and classification favor a background AGN for `2SXPS J190444.5-070739`.
 
 ## Confidence
 
-High for the `5.4735 hr` irradiated compact-binary identification and for ruling out `2SXPS J190444.5-070739` as a background AGN; physical association with `PSR J1904-0708` remains a candidate pending radio orbital timing at `P_b = 5.4735024 hr`.
+The `5.4735 hr` ZTF `r` periodicity and the AGN classification of `2SXPS J190444.5-070739` reproduce directly from the attached CSVs and Gaia DR4 catalog. Physical association with `PSR J1904-0708`, night-side reddening, and binary class remain unestablished; a magnetic cataclysmic variable (AM Her / polar), an ellipsoidal binary at `2P = 10.947 hr`, or chance alignment remain viable alternatives pending radio timing, forced photometry, or spectroscopy.
 
 ## Left out
 
-Three Southern-sky Track 6A candidates lying outside the ZTF declination footprint (`4FGL J1905.2-5120`, `4FGL J1526.6-3810`, `4FGL J0718.8-5004`) were held back from this submission pending ground-based multi-band time-series photometry.
+Three Southern-sky candidates lying outside the ZTF declination footprint (`4FGL J1905.2-5120`, `4FGL J1526.6-3810`, `4FGL J0718.8-5004`) were excluded from this submission pending ground-based multi-band time-series photometry.
 
 ## Similar known objects
 
-The exact same Fermi-LAT x Gaia DR4 x ZTF pipeline independently recovered confirmed spider pulsar controls `4FGL J2054.2+6904` (`PSO J313.4958+69.0888`, Karpova et al. 2023, recovered at `P = 7.4666 hr`), `4FGL J1838.2+3223` (`ZTF J1838+3224`, recovered at `nr95 = 0.05` in Gaia DR4's `CV` class), and `4FGL J0653.8-1330` (`P = 6.3599 hr`), while cleanly rejecting ordinary W UMa contact binaries with flat phase-folded colors.
+The same Fermi-LAT x Gaia DR4 x ZTF pipeline recovered confirmed spider pulsar controls `4FGL J2054.2+6904` (`PSO J313.4958+69.0888`, `P = 7.4666 hr`), `4FGL J1838.2+3223` (`ZTF J1838+3224`), and `4FGL J0653.8-1330` (`P = 6.3599 hr`).
 
 ## What would change this
 
-1. Searching archival or new FAST radio timing observations of `PSR J1904-0708` specifically at `P_b = 0.2280626 d` (`5.4735024 hr`) directly confirms or refutes the binary association.
-2. Phase-resolved optical spectroscopy near day-side maximum (`r = 19.60`) measures the companion radial velocity semi-amplitude `K_2` and neutron star mass.
-3. A short Chandra or XMM-Newton exposure separates soft intrabinary-shock X-rays at the pulsar position from the `42"`-distant Swift AGN.
+1. Searching archival or new FAST radio observations of `PSR J1904-0708` for binary acceleration or orbital timing modulation at `P_b = 0.2280626 d` (`5.4735024 hr`, or `2P = 10.9470 hr`) directly confirms or refutes the association.
+2. ZTF forced photometry (including exposure-specific upper limits) across orbital minimum tests true night-side depth and color evolution.
+3. Phase-resolved optical spectroscopy near bright maximum (`r ≈ 19.6`) measures the companion radial velocity semi-amplitude `K_2` and tests for emission lines diagnostic of a magnetic CV versus an irradiated pulsar companion.
+4. A short Chandra or XMM-Newton exposure separates any soft intrabinary-shock X-rays at `Gaia DR4 4205482687504597632` from the `42"`-distant Swift AGN.
 
-## Notes
+## Corrections
 
-Reproduces directly from live public ESA Gaia DR4, HEASARC, and SNAD ZTF APIs via `python3 findings/code/psr-j1904-0708-black-widow-counterpart/analyze.py`.
+- `2026-12-15`: Independent Codex audit of the attached ZTF CSVs and analysis script tightened six claims from the initial `2026-12-13` submission: (1) noted that blind ZTF `g` Lomb-Scargle peaks at `1.245 d` (`FAP = 0.126`) rather than `5.47 hr`, replacing the narrow-window `g` period claim with the single-frequency test at `f_r` (`p = 1.28e-4`); (2) replaced `>1.5 mag` ZTF drop and `1/32` night-side reddening claims with the measured `0.903 mag` ZTF `r` median decline and documented that the lone night-side `g` detection matches bright-window color and lacks forced-photometry upper limits; (3) added the `±185 s` fixed-period uncertainty to the `27 s` split-epoch phase offset, clarified that `7,827` cycles is the median gap (`11,855` total cycles) and that the early split includes two May 2020 points; (4) added the `2P = 10.947 hr` harmonic F-test (`p = 2.54e-4`) and explicitly noted magnetic CV and `2P` ellipsoidal alternatives plus black-widow vs. redback mass ambiguity; (5) distinguished local single-field `P_chance` from illustrative 268-field trials (`10%`–`27%`); and (6) corrected the ATel #17384 / #17387 publication date to 11 Sep 2025 (for the 23 Mar 2025 FAST observation) and replaced `figure.webp` with an updated pure-white plot removing unverified depth/color annotations.
